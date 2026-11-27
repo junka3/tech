@@ -140,6 +140,46 @@ pre{border: 1px solid #303030}
     
     <div class="mdui-card-primary mdui-ripple">
     <div class="mdui-card-primary-title">
+        <a role="heading" aria-level="1" class="u-url p-name mdui-text-color-theme-text" href="/tech/2014/02/204/">NSStringをdoubleにキャストする方法</a>
+        <a class="p-author h-card" style="display:none" href="https://junka.net/tech">Junka</a>
+        
+    </div>
+    <div class="mdui-card-primary-subtitle mdui-typo">
+        <div> <a class="mdui-text-color-theme-text category-link" href="/tech/categories/sm-app/">sm-app</a>><a class="mdui-text-color-theme-text category-link" href="/tech/categories/sm-app/iOS/">iOS</a>><a class="mdui-text-color-theme-text category-link" href="/tech/categories/%E3%83%A1%E3%83%A2/">メモ</a></div>
+        <time class="dt-published" mdui-tooltip="{content:'投稿日：2014-02-25 06:17<br>編集日：2024-04-17 03:54'}" datetime="2014-02-25T09:17:42.000Z">2014-02-25</time>
+        
+        
+        <span>-</span>
+        <span><a class="tag-none-link" href="/tech/tags/NSString/" rel="tag">NSString</a> <a class="tag-none-link" href="/tech/tags/double/" rel="tag">double</a> <a class="tag-none-link" href="/tech/tags/objective-c/" rel="tag">objective-c</a> <a class="tag-none-link" href="/tech/tags/%E3%82%AD%E3%83%A3%E3%82%B9%E3%83%88/" rel="tag">キャスト</a> <a class="tag-none-link" href="/tech/tags/%E6%96%B9%E6%B3%95/" rel="tag">方法</a></span>
+        
+    </div>
+</div>
+
+    
+    
+    <div class="mdui-divider"></div>
+    <div class="mdui-card-content mdui-typo">
+        
+        <div class="p-summary" style="display:none"></div>
+        <main class="e-content"><p>掲題通り。<br>普通の？クラスのキャストだと↓こんな感じだけど、NSStringをdoubleとかfloatにキャストしたい場合はどうするんだろう？  </p>
+<pre class="language-c" data-language="c"><code class="language-c">CustomUIViewClass <span class="token operator">*</span>hoge <span class="token operator">=</span> <span class="token punctuation">(</span>CustomUIViewClass <span class="token operator">*</span><span class="token punctuation">)</span><span class="token punctuation">[</span>self<span class="token punctuation">.</span>subviews objectAtIndex<span class="token operator">:</span><span class="token number">0</span><span class="token punctuation">]</span><span class="token punctuation">;</span>  </code></pre>
+<p>ググッた結果、NSStringのメソッドdoubleValueを使うらしい。  </p>
+<pre class="language-c" data-language="c"><code class="language-c"><span class="token keyword">double</span> hoge <span class="token operator">=</span> <span class="token punctuation">[</span>@<span class="token string">"12.345"</span> doubleValue<span class="token punctuation">]</span><span class="token punctuation">;</span>  </code></pre>
+<p>CGFloatやfloatならfloatValue  </p>
+<pre class="language-c" data-language="c"><code class="language-c">CGFloat hoge <span class="token operator">=</span> <span class="token punctuation">[</span>@<span class="token string">"12.345"</span> floatValue<span class="token punctuation">]</span><span class="token punctuation">;</span>  </code></pre>
+<p>NSStringクラスのヘッダファイルを見たら、他にもintValueとかintegerValueとか色々あったよ。</p>
+</main>
+        
+    </div>
+    
+</article>
+
+    
+        <article class="h-entry mdui-card mdui-hoverable mdui-shadow-1 mdui-m-y-2" style="opacity: 1; border-radius: 4px"
+>
+    
+    <div class="mdui-card-primary mdui-ripple">
+    <div class="mdui-card-primary-title">
         <a role="heading" aria-level="1" class="u-url p-name mdui-text-color-theme-text" href="/tech/2014/02/202/">カスタムUIViewクラスの初期化処理</a>
         <a class="p-author h-card" style="display:none" href="https://junka.net/tech">Junka</a>
         
@@ -602,47 +642,6 @@ scrollPoint <span class="token operator">=</span> <span class="token function">C
 <p>かなり以前に手に入れてたんだけど、いまいち使いにくくて放置してた。  </p>
 <p>バージョンアップしてどう変わったのかな？と思ってやってみたテストだよ。  </p>
 <p>使いやすくなってる気がするけど、記事入力周りに不具合があるような。</p>
-</main>
-        
-    </div>
-    
-</article>
-
-    
-        <article class="h-entry mdui-card mdui-hoverable mdui-shadow-1 mdui-m-y-2" style="opacity: 1; border-radius: 4px"
->
-    
-    <div class="mdui-card-primary mdui-ripple">
-    <div class="mdui-card-primary-title">
-        <a role="heading" aria-level="1" class="u-url p-name mdui-text-color-theme-text" href="/tech/2010/10/65/">Stringからhtmlタグを消し去りたい</a>
-        <a class="p-author h-card" style="display:none" href="https://junka.net/tech">Junka</a>
-        
-    </div>
-    <div class="mdui-card-primary-subtitle mdui-typo">
-        <div> <a class="mdui-text-color-theme-text category-link" href="/tech/categories/AS3/">AS3</a></div>
-        <time class="dt-published" mdui-tooltip="{content:'投稿日：2010-10-14 09:48<br>編集日：2024-04-17 03:54'}" datetime="2010-10-14T12:48:14.000Z">2010-10-14</time>
-        
-        
-        <span>-</span>
-        <span><a class="tag-none-link" href="/tech/tags/AS3/" rel="tag">AS3</a> <a class="tag-none-link" href="/tech/tags/String/" rel="tag">String</a> <a class="tag-none-link" href="/tech/tags/TextField/" rel="tag">TextField</a> <a class="tag-none-link" href="/tech/tags/html/" rel="tag">html</a> <a class="tag-none-link" href="/tech/tags/%E3%82%BF%E3%82%B0/" rel="tag">タグ</a></span>
-        
-    </div>
-</div>
-
-    
-    
-    <div class="mdui-divider"></div>
-    <div class="mdui-card-content mdui-typo">
-        
-        <div class="p-summary" style="display:none"></div>
-        <main class="e-content"><p>掲題のとおりです。どうにかしたい。  </p>
-<p>正規表現組んでも良いけど、そんなことしなくてもちょう簡単に消し去る方法があります。  </p>
-<p>いや、知ってる人は知ってると思うけど。  </p>
-<p>正解は以下。tempTextが、htmlタグを含むStringだと思ってくれ。  </p>
-<pre class="language-as3" data-language="as3"><code class="language-as3">var tf:TextField&#x3D;new TextField();  
-tf.htmlText&#x3D;tempText;  
-var newText:String&#x3D;tf.text;  </code></pre>
-<p>以上。</p>
 </main>
         
     </div>

@@ -140,6 +140,47 @@ pre{border: 1px solid #303030}
     
     <div class="mdui-card-primary mdui-ripple">
     <div class="mdui-card-primary-title">
+        <a role="heading" aria-level="1" class="u-url p-name mdui-text-color-theme-text" href="/tech/2010/10/65/">Stringからhtmlタグを消し去りたい</a>
+        <a class="p-author h-card" style="display:none" href="https://junka.net/tech">Junka</a>
+        
+    </div>
+    <div class="mdui-card-primary-subtitle mdui-typo">
+        <div> <a class="mdui-text-color-theme-text category-link" href="/tech/categories/AS3/">AS3</a></div>
+        <time class="dt-published" mdui-tooltip="{content:'投稿日：2010-10-14 09:48<br>編集日：2024-04-17 03:54'}" datetime="2010-10-14T12:48:14.000Z">2010-10-14</time>
+        
+        
+        <span>-</span>
+        <span><a class="tag-none-link" href="/tech/tags/AS3/" rel="tag">AS3</a> <a class="tag-none-link" href="/tech/tags/String/" rel="tag">String</a> <a class="tag-none-link" href="/tech/tags/TextField/" rel="tag">TextField</a> <a class="tag-none-link" href="/tech/tags/html/" rel="tag">html</a> <a class="tag-none-link" href="/tech/tags/%E3%82%BF%E3%82%B0/" rel="tag">タグ</a></span>
+        
+    </div>
+</div>
+
+    
+    
+    <div class="mdui-divider"></div>
+    <div class="mdui-card-content mdui-typo">
+        
+        <div class="p-summary" style="display:none"></div>
+        <main class="e-content"><p>掲題のとおりです。どうにかしたい。  </p>
+<p>正規表現組んでも良いけど、そんなことしなくてもちょう簡単に消し去る方法があります。  </p>
+<p>いや、知ってる人は知ってると思うけど。  </p>
+<p>正解は以下。tempTextが、htmlタグを含むStringだと思ってくれ。  </p>
+<pre class="language-as3" data-language="as3"><code class="language-as3">var tf:TextField&#x3D;new TextField();  
+tf.htmlText&#x3D;tempText;  
+var newText:String&#x3D;tf.text;  </code></pre>
+<p>以上。</p>
+</main>
+        
+    </div>
+    
+</article>
+
+    
+        <article class="h-entry mdui-card mdui-hoverable mdui-shadow-1 mdui-m-y-2" style="opacity: 1; border-radius: 4px"
+>
+    
+    <div class="mdui-card-primary mdui-ripple">
+    <div class="mdui-card-primary-title">
         <a role="heading" aria-level="1" class="u-url p-name mdui-text-color-theme-text" href="/tech/2010/08/64/">【メモ】オブジェクト指向の必要性について</a>
         <a class="p-author h-card" style="display:none" href="https://junka.net/tech">Junka</a>
         
@@ -556,45 +597,6 @@ return retArr;
 <p><a href="/tech/2009/08/posttotwitter">前のエントリー</a>で、twitterにブログ更新を送信するMTプラグイン、PostToTwitterが思うように動いてくれない、と書きましたけれども。  </p>
 <p>「XML-RPC newPostメソッドを無視します。」にチェックを入れて設定したら、できました。  </p>
 <p>サーバーサイドスクリプトの知識はほとんど無いけれども、いろいろ試してみないとダメだなあ、と思いました。</p>
-</main>
-        
-    </div>
-    
-</article>
-
-    
-        <article class="h-entry mdui-card mdui-hoverable mdui-shadow-1 mdui-m-y-2" style="opacity: 1; border-radius: 4px"
->
-    
-    <div class="mdui-card-primary mdui-ripple">
-    <div class="mdui-card-primary-title">
-        <a role="heading" aria-level="1" class="u-url p-name mdui-text-color-theme-text" href="/tech/2009/08/55/">PostToTwitter、仕事サボってない？</a>
-        <a class="p-author h-card" style="display:none" href="https://junka.net/tech">Junka</a>
-        
-    </div>
-    <div class="mdui-card-primary-subtitle mdui-typo">
-        <div> <a class="mdui-text-color-theme-text category-link" href="/tech/categories/cms/">cms</a>><a class="mdui-text-color-theme-text category-link" href="/tech/categories/cms/MovableType/">MovableType</a></div>
-        <time class="dt-published" mdui-tooltip="{content:'投稿日：2009-08-21 02:55<br>編集日：2024-04-17 03:54'}" datetime="2009-08-21T05:55:33.000Z">2009-08-21</time>
-        
-        
-        <span>-</span>
-        <span><a class="tag-none-link" href="/tech/tags/MovableType/" rel="tag">MovableType</a> <a class="tag-none-link" href="/tech/tags/PlugIn/" rel="tag">PlugIn</a> <a class="tag-none-link" href="/tech/tags/PostToTwitter/" rel="tag">PostToTwitter</a> <a class="tag-none-link" href="/tech/tags/%E4%BB%95%E4%BA%8B/" rel="tag">仕事</a></span>
-        
-    </div>
-</div>
-
-    
-    
-    <div class="mdui-divider"></div>
-    <div class="mdui-card-content mdui-typo">
-        
-        <div class="p-summary" style="display:none"></div>
-        <main class="e-content"><p><a target="_blank" rel="noopener" href="http://labs.m-logic.jp/cat2/posttotwitter/">PostToTwitter</a>という、MTのプラグインを使って、<a href="/blog">メインブログ</a>の記事投稿を<a target="_blank" rel="noopener" href="https://twitter.com/junka_net">Twitter</a>に反映させるように設定したんだけど、うまく動いてくれないんですよこれが。  </p>
-<p>このプラグイン、最新バージョン1.2.0では、記事の公開ステータスを「下書き」から「公開」にするとTwitter投稿、という設定ができるんですが、わたしはほとんど下書きなどしないし、必要ないのでこのチェックは外してる。  </p>
-<p>にもかかわらず、普通に投稿した記事がTwitされない。  </p>
-<p>試しに、投稿済みの記事を一旦「下書き」に戻してから再び「公開」にしたら、Twitされた…  </p>
-<p>今夜あたり、こんな余計な機能が無い古いバージョンに戻してみるか、他のプラグインを探してみるかします。  </p>
-<p>ん、ブログエントリをTwitter投稿する外部サービスはいろいろあるみたいですけどね。なんとなく使いたくないです。使ったら負けだと思っている。できることならMT内で解決させたい。</p>
 </main>
         
     </div>
