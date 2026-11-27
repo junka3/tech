@@ -1,0 +1,585 @@
+<!DOCTYPE html>
+<html lang="ja" >
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-X1EME8NGYR"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-X1EME8NGYR');
+</script>
+    <meta charset="utf-8">
+<meta name="renderer" content="webkit">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5">
+
+
+    <link rel="dns-prefetch" //cdn.jsdelivr.net>
+
+
+
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/mdui@1.0.2/dist/css/mdui.min.css">
+
+
+
+    
+<link rel="stylesheet" href="/tech/css/prism-m.css">
+
+    
+
+
+
+<link rel="icon shortcut" href="/assets/images/favicon.ico">
+
+<meta name="theme-color" content="#3F51B5">
+
+
+<style>
+    html,body{scroll-behavior:smooth;min-height:100vh}
+    blockquote>strong>a{word-break:break-all}
+    .mdui-hoverable:hover,.mdui-hoverable:focus{-webkit-box-shadow:0 5px 5px -3px rgba(0,0,0,.2),0 8px 10px 1px rgba(0,0,0,.14),0 3px 14px 2px rgba(0,0,0,.12) !important;box-shadow:0 5px 5px -3px rgba(0,0,0,.2),0 8px 10px 1px rgba(0,0,0,.14),0 3px 14px 2px rgba(0,0,0,.12) !important;}
+    .mdui-card-primary-title a{text-decoration:none !important}
+    .page-number{display:none !important}
+    .mdui-container-fluid{transition:opacity .4s}
+    
+        body{background-color: #303030}
+pre{border: 1px solid #303030}
+.mdui-list-item-avatar{background-color: #fff}
+
+    
+</style>
+
+    
+    <title>カテゴリ: AS3 | なんでもやりたい</title>
+    <link rel="canonical" href="https://junka.net/tech/tech/categories/AS3/page/3/">
+    <meta property="og:type" content="website">
+<meta property="og:title" content="なんでもやりたい">
+<meta property="og:url" content="https://junka.net/tech/categories/AS3/page/3/index.html">
+<meta property="og:site_name" content="なんでもやりたい">
+<meta property="og:locale" content="ja_JP">
+<meta property="article:author" content="Junka">
+<meta name="twitter:card" content="summary">
+<meta name="generator" content="Hexo 7.1.1"></head>
+
+<body class="mdui-theme-primary-cyan mdui-theme-accent-light-green mdui-appbar-with-toolbar ">
+    <div class="mdui-theme-layout-dark">
+    <header id="appbar" class="mdui-appbar mdui-appbar-fixed mdui-shadow-0 mdui-appbar-scroll-hide">
+    <div class="mdui-toolbar">
+        <button mdui-drawer="{target: '.mdui-drawer'}" class="mdui-btn mdui-btn-icon mdui-ripple"><i class="mdui-icon material-icons">menu</i></button>
+        <a href="/tech/" class="mdui-typo-title">なんでもやりたい</a>
+        <div class="mdui-toolbar-spacer"></div>
+        
+        <a href="/tech/search/" class="mdui-btn mdui-btn-icon mdui-ripple"><i class="mdui-icon material-icons">search</i></a>
+        
+    </div>
+</header>
+    <aside class="mdui-drawer mdui-drawer-close">
+    <nav class="mdui-list" mdui-collapse="{accordion: true}">
+        <a href="https://junka.net/" class="mdui-list-item mdui-ripple h-card">
+            <div class="mdui-list-item-avatar">
+                
+                <img alt="Junka" class="u-photo" src="/assets/images/avatar.png" />
+                
+            </div>
+            <div class="mdui-list-item-content p-name">Junka</div>
+            <span style="display:none" class="u-url u-uid">https://junka.net/tech</span>
+        </a>
+        <div class="mdui-divider"></div>
+        
+        <a href="/tech/" class="mdui-list-item mdui-ripple">
+            <i class="mdui-list-item-icon mdui-icon material-icons">home</i>
+            <div class="mdui-list-item-content">ホーム</div>
+        </a>
+        
+        <div class="mdui-collapse-item">
+            <div class="mdui-collapse-item-header mdui-list-item mdui-ripple">
+                <i class="mdui-list-item-icon mdui-icon material-icons">inbox</i>
+                <div class="mdui-list-item-content">アーカイブ</div>
+                <i class="mdui-collapse-item-arrow mdui-icon material-icons">keyboard_arrow_down</i>
+            </div>
+            <div class="mdui-collapse-item-body mdui-list mdui-list-dense">
+                <a class="mdui-list-item mdui-ripple m-link" href="/tech/archives/2026/11/">11月 2026</a><a class="mdui-list-item mdui-ripple m-link" href="/tech/archives/2024/04/">4月 2024</a><a class="mdui-list-item mdui-ripple m-link" href="/tech/archives/2018/03/">3月 2018</a><a class="mdui-list-item mdui-ripple m-link" href="/tech/archives/2018/02/">2月 2018</a><a class="mdui-list-item mdui-ripple m-link" href="/tech/archives/2017/04/">4月 2017</a><a class="mdui-list-item mdui-ripple m-link" href="/tech/archives/2014/02/">2月 2014</a><a class="mdui-list-item mdui-ripple m-link" href="/tech/archives/2014/01/">1月 2014</a><a class="mdui-list-item mdui-ripple m-link" href="/tech/archives/2011/03/">3月 2011</a><a class="mdui-list-item mdui-ripple m-link" href="/tech/archives/2010/11/">11月 2010</a><a class="mdui-list-item mdui-ripple m-link" href="/tech/archives/2010/10/">10月 2010</a><a class="mdui-list-item mdui-ripple m-link" href="/tech/archives/2010/08/">8月 2010</a><a class="mdui-list-item mdui-ripple m-link" href="/tech/archives/2009/11/">11月 2009</a><a class="mdui-list-item mdui-ripple m-link" href="/tech/archives/2009/10/">10月 2009</a><a class="mdui-list-item mdui-ripple m-link" href="/tech/archives/2009/09/">9月 2009</a><a class="mdui-list-item mdui-ripple m-link" href="/tech/archives/2009/08/">8月 2009</a><a class="mdui-list-item mdui-ripple m-link" href="/tech/archives/2009/07/">7月 2009</a><a class="mdui-list-item mdui-ripple m-link" href="/tech/archives/2009/06/">6月 2009</a><a class="mdui-list-item mdui-ripple m-link" href="/tech/archives/2009/05/">5月 2009</a><a class="mdui-list-item mdui-ripple m-link" href="/tech/archives/2009/04/">4月 2009</a><a class="mdui-list-item mdui-ripple m-link" href="/tech/archives/2009/03/">3月 2009</a><a class="mdui-list-item mdui-ripple m-link" href="/tech/archives/2009/02/">2月 2009</a><a class="mdui-list-item mdui-ripple m-link" href="/tech/archives/2009/01/">1月 2009</a><a class="mdui-list-item mdui-ripple m-link" href="/tech/archives/2008/12/">12月 2008</a><a class="mdui-list-item mdui-ripple m-link" href="/tech/archives/2008/11/">11月 2008</a><a class="mdui-list-item mdui-ripple m-link" href="/tech/archives/2008/10/">10月 2008</a>
+            </div>
+        </div>
+        
+        <div class="mdui-collapse-item">
+            <div class="mdui-collapse-item-header mdui-list-item mdui-ripple">
+                <i class="mdui-list-item-icon mdui-icon material-icons">apps</i>
+                <div class="mdui-list-item-content">カテゴリ</div>
+                <i class="mdui-collapse-item-arrow mdui-icon material-icons">keyboard_arrow_down</i>
+            </div>
+            <div class="mdui-collapse-item-body mdui-list mdui-list-dense">
+                <a class="mdui-list-item mdui-ripple m-link" href="/tech/categories/AS2/">AS2</a><a class="mdui-list-item mdui-ripple m-link" href="/tech/categories/AS3/">AS3</a><a class="mdui-list-item mdui-ripple m-link" href="/tech/categories/CMS/">CMS</a><a class="mdui-list-item mdui-ripple m-link" href="/tech/categories/Flash/">Flash</a><a class="mdui-list-item mdui-ripple m-link" href="/tech/categories/JavaScript/">JavaScript</a><a class="mdui-list-item mdui-ripple m-link" href="/tech/categories/cms/">cms</a><a class="mdui-list-item mdui-ripple m-link" href="/tech/categories/cms/MovableType/">MovableType</a><a class="mdui-list-item mdui-ripple m-link" href="/tech/categories/cms/WordPress/">WordPress</a><a class="mdui-list-item mdui-ripple m-link" href="/tech/categories/info/">info</a><a class="mdui-list-item mdui-ripple m-link" href="/tech/categories/sm-app/">sm-app</a><a class="mdui-list-item mdui-ripple m-link" href="/tech/categories/sm-app/iOS/">iOS</a><a class="mdui-list-item mdui-ripple m-link" href="/tech/categories/web-develop/">web-develop</a><a class="mdui-list-item mdui-ripple m-link" href="/tech/categories/web-develop/perl/">perl</a><a class="mdui-list-item mdui-ripple m-link" href="/tech/categories/web%E3%83%87%E3%82%B6%E3%82%A4%E3%83%B3/">webデザイン</a><a class="mdui-list-item mdui-ripple m-link" href="/tech/categories/%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88/">イベント</a><a class="mdui-list-item mdui-ripple m-link" href="/tech/categories/%E3%83%91%E3%82%BD%E3%82%B3%E3%83%B3%E7%92%B0%E5%A2%83/">パソコン環境</a><a class="mdui-list-item mdui-ripple m-link" href="/tech/categories/%E3%83%A1%E3%83%A2/">メモ</a><a class="mdui-list-item mdui-ripple m-link" href="/tech/categories/%E9%9B%91%E8%AB%87/">雑談</a>
+            </div>
+        </div>
+        
+    </nav>
+    <div class="mdui-divider"></div>
+    <footer class="mdui-m-l-2 mdui-m-t-1 mdui-typo mdui-text-color-theme-disabled">
+        <p class="mdui-m-b-0">
+            other sites..<br>
+            - <a href="/" style="opacity:.54">順加の巣</a><br>
+            - <a href="/games/" style="opacity:.54">2コン</a><br>
+        </p>
+        <p class="mdui-m-b-0">
+            
+            ©
+            2026 Junka<br>
+            
+    </footer>
+</aside>
+
+    </div>
+    <div class="mdui-container-fluid mdui-theme-layout-dark mdui-center" style="max-width:1280px">
+        <section class="h-feed mdui-theme-layout-dark mdui-color-transparent">
+    <a href="https://junka.net/tech" class="p-name u-url" style="display:none">なんでもやりたい</a>
+    
+        <article class="h-entry mdui-card mdui-hoverable mdui-shadow-1 mdui-m-y-2" style="opacity: 1; border-radius: 4px"
+>
+    
+    <div class="mdui-card-primary mdui-ripple">
+    <div class="mdui-card-primary-title">
+        <a role="heading" aria-level="1" class="u-url p-name mdui-text-color-theme-text" href="/tech/2009/02/30/">SWFWheel</a>
+        <a class="p-author h-card" style="display:none" href="https://junka.net/tech">Junka</a>
+        
+    </div>
+    <div class="mdui-card-primary-subtitle mdui-typo">
+        <div> <a class="mdui-text-color-theme-text category-link" href="/tech/categories/AS3/">AS3</a>><a class="mdui-text-color-theme-text category-link" href="/tech/categories/Flash/">Flash</a></div>
+        <time class="dt-published" mdui-tooltip="{content:'投稿日：2009-02-19 01:32<br>編集日：2024-04-16 12:44'}" datetime="2009-02-18T16:32:27.000Z">2009-02-19</time>
+        
+        
+        <span>-</span>
+        <span><a class="tag-none-link" href="/tech/tags/SWFWheel/" rel="tag">SWFWheel</a> <a class="tag-none-link" href="/tech/tags/swfobject/" rel="tag">swfobject</a> <a class="tag-none-link" href="/tech/tags/%E3%83%90%E3%82%B0/" rel="tag">バグ</a></span>
+        
+    </div>
+</div>
+
+    
+    
+    <div class="mdui-divider"></div>
+    <div class="mdui-card-content mdui-typo">
+        
+        <div class="p-summary" style="display:none"></div>
+        <main class="e-content"><p>Macでもマウスホイールのイベントが使えるようにできる<a target="_blank" rel="noopener" href="http://www.libspark.org/wiki/SWFWheel">SWFWheel</a>を使ってみたのですが、Mac版Firefox（バージョンは2だった）で動作しなかったんですよねー。</p>
+<p>FlashをHTMLに貼る為のライブラリであるところのswfobjectを使ったら大丈夫だった。ってかそもそもswfobjectって結構標準的にみんな使ってるモノなんですねーHTMLコーディング最近全然やらなかったから知らなかった。</p>
+<p>というかコレ、バグ報告したほうがいいんだろうか？そもそもバグなのかどうか自信無いんですが。</p>
+</main>
+        
+    </div>
+    
+</article>
+
+    
+        <article class="h-entry mdui-card mdui-hoverable mdui-shadow-1 mdui-m-y-2" style="opacity: 1; border-radius: 4px"
+>
+    
+    <div class="mdui-card-primary mdui-ripple">
+    <div class="mdui-card-primary-title">
+        <a role="heading" aria-level="1" class="u-url p-name mdui-text-color-theme-text" href="/tech/2009/02/29/">イベントリスナー登録の場所</a>
+        <a class="p-author h-card" style="display:none" href="https://junka.net/tech">Junka</a>
+        
+    </div>
+    <div class="mdui-card-primary-subtitle mdui-typo">
+        <div> <a class="mdui-text-color-theme-text category-link" href="/tech/categories/AS3/">AS3</a></div>
+        <time class="dt-published" mdui-tooltip="{content:'投稿日：2009-02-12 11:47<br>編集日：2024-04-16 12:44'}" datetime="2009-02-12T14:47:16.000Z">2009-02-12</time>
+        
+        
+        <span>-</span>
+        <span><a class="tag-none-link" href="/tech/tags/AS3/" rel="tag">AS3</a></span>
+        
+    </div>
+</div>
+
+    
+    
+    <div class="mdui-divider"></div>
+    <div class="mdui-card-content mdui-typo">
+        
+        <div class="p-summary" style="display:none"></div>
+        <main class="e-content"><p>ASの話題なら写真やイラストをアップしなくて済むので楽だなあと思っている順加です。代わりにソースコードでもアップしろって感じですけどこんばんは。</p>
+<p>三月の頭に向けて新しいサービスをリリースするので、今追い込みをかけているところなのですが、いかんせん初めてやることばかり（そもそもAS3で作るのが初めてだった）なので、ちょっとした簡単そうなことでもつまづき転んでつまづき起き上がって作ってますよ。</p>
+<p>んで今日の落とし穴は、ドラッグできるムービークリップが重なりあっていた時に、片方のイベントリスナーをstageに設定していたからもう片方がドラッグできなくなっちゃってたよ、というもの。</p>
+<p>イベントリスナーをそれぞれドラッグするMCに変更してことなきを得た。</p>
+<p>気づいてしまえばすごく簡単なことだったんだけど、解せないのは、イベントリスナーをstageに登録していなかった方のムービークリップを、別のムービークリップに入れ子にした途端にドラッグできなくなってしまったということ。それまではどちらもドラッグできたんですけど。</p>
+<p>あれ、なんか変な説明？<br>まあいいか。</p>
+<p>イベントリスナーの管理をしっかりやりたいです。</p>
+<p>§</p>
+<p>関係ないけどここで耳寄り情報！<br><a target="_blank" rel="noopener" href="http://level0.kayac.com/2009/02/as3duplicatemovieclip.php">AS3でduplicateMovieClipできちゃう？ - _level0.KAYAC</a></p>
+<p>タイトル通りですが、これまでduplicateMovieClipしたいことが何度かあったけど諦め(?)てきたのでかなり嬉しい情報。やった！</p>
+</main>
+        
+    </div>
+    
+</article>
+
+    
+        <article class="h-entry mdui-card mdui-hoverable mdui-shadow-1 mdui-m-y-2" style="opacity: 1; border-radius: 4px"
+>
+    
+    <div class="mdui-card-primary mdui-ripple">
+    <div class="mdui-card-primary-title">
+        <a role="heading" aria-level="1" class="u-url p-name mdui-text-color-theme-text" href="/tech/2009/02/28/">習うより慣れろ</a>
+        <a class="p-author h-card" style="display:none" href="https://junka.net/tech">Junka</a>
+        
+    </div>
+    <div class="mdui-card-primary-subtitle mdui-typo">
+        <div> <a class="mdui-text-color-theme-text category-link" href="/tech/categories/AS3/">AS3</a></div>
+        <time class="dt-published" mdui-tooltip="{content:'投稿日：2009-02-10 11:59<br>編集日：2024-04-16 12:44'}" datetime="2009-02-10T14:59:02.000Z">2009-02-10</time>
+        
+        
+        <span>-</span>
+        <span><a class="tag-none-link" href="/tech/tags/AS3/" rel="tag">AS3</a> <a class="tag-none-link" href="/tech/tags/%E3%83%A1%E3%83%A2/" rel="tag">メモ</a> <a class="tag-none-link" href="/tech/tags/%E8%80%83%E5%AF%9F/" rel="tag">考察</a></span>
+        
+    </div>
+</div>
+
+    
+    
+    <div class="mdui-divider"></div>
+    <div class="mdui-card-content mdui-typo">
+        
+        <div class="p-summary" style="display:none"></div>
+        <main class="e-content"><p>AS3にもだいぶ慣れてきました（って前にも言ったか）。</p>
+<p>新しいことを覚える為にはまず、「習うより慣れろ」。当たり前のことだけど、いまこれを実感しています。</p>
+<p>今制作中のFlash新規案件がいよいよ佳境。<br>最近<a target="_blank" rel="noopener" href="http://www.libspark.org/wiki/Thread">そうめん(Thread)</a>の使い方に慣れてきて楽しいです。</p>
+<p>次は既存案件の引き継ぎがあって、これは人が書いたスクリプトに触れるので勉強になります。<br>かなり、複雑なんですけど。</p>
+<p>AS3始めたばかりの頃、複数のクラス間で変数を共有したい時どうするんだ！って半日ぐらい考えて自分で導き出した答えが、今回引き継いだFlashでも使われていたので、ちょっと安心しました。</p>
+<p>具体的には、全部のクラスをドキュメントクラスでnewする時に、ドキュメントクラス自身をオブジェクトとして渡すようにしておくという方法。これでドキュメントクラスの変数を共有できる。</p>
+<p>最初はaddEventListenerとかわけわかんなかったけど、何十、何百と書いてたら嫌でも覚えるよね。</p>
+</main>
+        
+    </div>
+    
+</article>
+
+    
+        <article class="h-entry mdui-card mdui-hoverable mdui-shadow-1 mdui-m-y-2" style="opacity: 1; border-radius: 4px"
+>
+    
+    <div class="mdui-card-primary mdui-ripple">
+    <div class="mdui-card-primary-title">
+        <a role="heading" aria-level="1" class="u-url p-name mdui-text-color-theme-text" href="/tech/2009/02/27/">賞金の正しい使い方</a>
+        <a class="p-author h-card" style="display:none" href="https://junka.net/tech">Junka</a>
+        
+    </div>
+    <div class="mdui-card-primary-subtitle mdui-typo">
+        <div> <a class="mdui-text-color-theme-text category-link" href="/tech/categories/AS3/">AS3</a></div>
+        <time class="dt-published" mdui-tooltip="{content:'投稿日：2009-02-08 10:19<br>編集日：2024-04-17 03:54'}" datetime="2009-02-08T13:19:40.000Z">2009-02-08</time>
+        
+        
+        <span>-</span>
+        <span><a class="tag-none-link" href="/tech/tags/AS3/" rel="tag">AS3</a> <a class="tag-none-link" href="/tech/tags/%E4%BD%BF%E3%81%84%E6%96%B9/" rel="tag">使い方</a> <a class="tag-none-link" href="/tech/tags/%E6%9B%B8%E7%B1%8D/" rel="tag">書籍</a> <a class="tag-none-link" href="/tech/tags/%E8%B3%9E%E9%87%91/" rel="tag">賞金</a></span>
+        
+    </div>
+</div>
+
+    
+    
+    <div class="mdui-divider"></div>
+    <div class="mdui-card-content mdui-typo">
+        
+        <div class="p-summary" style="display:none"></div>
+        <main class="e-content"><img src="/tech/assets/mt_tech/images/090208_as3.jpg" class="" width="400" title="大重美幸さんのAS3本" alt="大重美幸さんのAS3本">
+
+<p>賞金っつっても大した額じゃないんですが。<a href="/blog/2009/01/871">尾崎賞</a>でいただいた商品券を使って、AS3の本を買いました。</p>
+<p>詳細！ActionScript 3.0入門ノート2</p>
+<p>「…〜入門ノート」の続編で「2」となっています。前のも参考書としてかなり活用させていただいていたのだけど、かなり身に付いてきた感じなので「2」を買ってみました。</p>
+<p>もっと勉強するぞ〜</p>
+</main>
+        
+    </div>
+    
+</article>
+
+    
+        <article class="h-entry mdui-card mdui-hoverable mdui-shadow-1 mdui-m-y-2" style="opacity: 1; border-radius: 4px"
+>
+    
+    <div class="mdui-card-primary mdui-ripple">
+    <div class="mdui-card-primary-title">
+        <a role="heading" aria-level="1" class="u-url p-name mdui-text-color-theme-text" href="/tech/2009/02/26/">マウスホイールのイベントがFirefoxで2倍になる件</a>
+        <a class="p-author h-card" style="display:none" href="https://junka.net/tech">Junka</a>
+        
+    </div>
+    <div class="mdui-card-primary-subtitle mdui-typo">
+        <div> <a class="mdui-text-color-theme-text category-link" href="/tech/categories/AS3/">AS3</a></div>
+        <time class="dt-published" mdui-tooltip="{content:'投稿日：2009-02-03 11:25<br>編集日：2024-04-17 03:54'}" datetime="2009-02-03T14:25:46.000Z">2009-02-03</time>
+        
+        
+        <span>-</span>
+        <span><a class="tag-none-link" href="/tech/tags/2/" rel="tag">2</a> <a class="tag-none-link" href="/tech/tags/AS3/" rel="tag">AS3</a> <a class="tag-none-link" href="/tech/tags/Firefox/" rel="tag">Firefox</a> <a class="tag-none-link" href="/tech/tags/MouseEvent/" rel="tag">MouseEvent</a> <a class="tag-none-link" href="/tech/tags/source/" rel="tag">source</a> <a class="tag-none-link" href="/tech/tags/%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88/" rel="tag">イベント</a> <a class="tag-none-link" href="/tech/tags/%E3%83%9B%E3%82%A4%E3%83%BC%E3%83%AB/" rel="tag">ホイール</a> <a class="tag-none-link" href="/tech/tags/%E3%83%9E%E3%82%A6%E3%82%B9/" rel="tag">マウス</a> <a class="tag-none-link" href="/tech/tags/%E4%BB%B6/" rel="tag">件</a></span>
+        
+    </div>
+</div>
+
+    
+    
+    <div class="mdui-divider"></div>
+    <div class="mdui-card-content mdui-typo">
+        
+        <div class="p-summary" style="display:none"></div>
+        <main class="e-content"><p>レンジでお馴染みの<a target="_blank" rel="noopener" href="http://alug.blog.shinobi.jp/">Alu</a>さんがくだらない（と自ら書いてた）社内向けFlashを作っていたのですが、マウスホイールのイベントがFirefoxだと2倍になっちゃって困る（わたしはそんな現象あるなんて知らなかった）よ！ムキー！と言うので調べてみました。  </p>
+<p>IEとかチョロメとかは問題ないのですが、FirefoxだとMOUSE_WHEELイベントが2回ずつ発生するみたいです。それは困る。  </p>
+<p>超絶ググってたのですがなかなか情報見つからなくて、困った時のwithout日本語検索で見つけたのが<a target="_blank" rel="noopener" href="http://www.nabble.com/MouseEvent.MOUSE_WHEEL-fires-twice-in-Firefox-td20559416.html">ここ</a>。  </p>
+<p>わたしは簡単な英語しかわかりませんが、ASで何が書いてあるのかはわかるので、ASも言語なんだなあって実感しますね！  </p>
+<p>んでそれを元にこんなコードを書いてみました。  </p>
+<pre class="language-as3" data-language="as3"><code class="language-as3">stage.addEventListener(MouseEvent.MOUSE_WHEEL, wheelHandler);  
+var lastTimeWheel:Number &#x3D; 0;  
+function wheelHandler(e:MouseEvent) &#123;  
+var now:Number &#x3D; new Date().getTime();  
+if (now-lastTimeWheel) &#123;  
+&#x2F;&#x2F;ここに処理を入れればいいんだよ  
+trace(&quot;delta: &quot; + e.delta + &quot;tmillis: &quot; +(now-lastTimeWheel).toString());  
+&#125;  
+lastTimeWheel &#x3D; now ;  
+&#125;  </code></pre>
+<p>結果、上手くいったようです。わたしも勉強になりました。…φ(.. )  </p>
+<p>余談ですがそのFlash、落武者の作品ですか？の問いに対してソッコー否定されてました。落武者のサーバにアップされてましたけどね。</p>
+</main>
+        
+    </div>
+    
+</article>
+
+    
+        <article class="h-entry mdui-card mdui-hoverable mdui-shadow-1 mdui-m-y-2" style="opacity: 1; border-radius: 4px"
+>
+    
+    <div class="mdui-card-primary mdui-ripple">
+    <div class="mdui-card-primary-title">
+        <a role="heading" aria-level="1" class="u-url p-name mdui-text-color-theme-text" href="/tech/2008/12/21/">あれー？</a>
+        <a class="p-author h-card" style="display:none" href="https://junka.net/tech">Junka</a>
+        
+    </div>
+    <div class="mdui-card-primary-subtitle mdui-typo">
+        <div> <a class="mdui-text-color-theme-text category-link" href="/tech/categories/AS3/">AS3</a>><a class="mdui-text-color-theme-text category-link" href="/tech/categories/%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88/">イベント</a></div>
+        <time class="dt-published" mdui-tooltip="{content:'投稿日：2008-12-19 11:09<br>編集日：2024-04-17 03:54'}" datetime="2008-12-19T14:09:17.000Z">2008-12-19</time>
+        
+        
+        <span>-</span>
+        <span><a class="tag-none-link" href="/tech/tags/AS3/" rel="tag">AS3</a> <a class="tag-none-link" href="/tech/tags/Flash/" rel="tag">Flash</a> <a class="tag-none-link" href="/tech/tags/%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88%E3%83%AC%E3%83%9D%E3%83%BC%E3%83%88/" rel="tag">イベントレポート</a></span>
+        
+    </div>
+</div>
+
+    
+    
+    <div class="mdui-divider"></div>
+    <div class="mdui-card-content mdui-typo">
+        
+        <div class="p-summary" style="display:none"></div>
+        <main class="e-content"><p>先週のレポート、結局書いてないですが、そもそも野中さんのサイトに概要が<a target="_blank" rel="noopener" href="http://fumiononaka.com/Sample/F-site/FF081115.html">書いてあった</a>んですよね。<br>当日のスライドとサンプルも<a target="_blank" rel="noopener" href="http://fumiononaka.com/Sample/flash_oop/FO081211.html">先日アップされました</a>。</p>
+<p>自分でまとめることに意味がある気がしますけどね…(´・ω・`)</p>
+<p>§</p>
+<p>さて、今日は先週と全く同じ会場で別のフラッシュイベント。<a target="_blank" rel="noopener" href="http://www.libspark.org/">SPARK Project</a>の勉強会でした。<br>Adobe CS4日本語版の発売日ということもあり、Flash CS4の新機能紹介もあって興味津々。</p>
+<p>Flash CS4？　昨日注文しましたよ。</p>
+<img src="/tech/assets/mt_tech/images/081219_spark.jpg" class="" width="400" title="勉強会の収穫" alt="勉強会の収穫">  
+<p>↑んで、今日の収穫</p>
+<p>なぜか、クレイアニメの本をもらいました。<br>以上。</p>
+</main>
+        
+    </div>
+    
+</article>
+
+    
+        <article class="h-entry mdui-card mdui-hoverable mdui-shadow-1 mdui-m-y-2" style="opacity: 1; border-radius: 4px"
+>
+    
+    <div class="mdui-card-primary mdui-ripple">
+    <div class="mdui-card-primary-title">
+        <a role="heading" aria-level="1" class="u-url p-name mdui-text-color-theme-text" href="/tech/2008/12/20/">public!</a>
+        <a class="p-author h-card" style="display:none" href="https://junka.net/tech">Junka</a>
+        
+    </div>
+    <div class="mdui-card-primary-subtitle mdui-typo">
+        <div> <a class="mdui-text-color-theme-text category-link" href="/tech/categories/AS3/">AS3</a></div>
+        <time class="dt-published" mdui-tooltip="{content:'投稿日：2008-12-15 05:24<br>編集日：2024-04-16 12:44'}" datetime="2008-12-15T08:24:51.000Z">2008-12-15</time>
+        
+        
+        <span>-</span>
+        <span><a class="tag-none-link" href="/tech/tags/AS3/" rel="tag">AS3</a> <a class="tag-none-link" href="/tech/tags/%E3%82%BF%E3%82%A4%E3%83%A0%E3%83%A9%E3%82%A4%E3%83%B3/" rel="tag">タイムライン</a></span>
+        
+    </div>
+</div>
+
+    
+    
+    <div class="mdui-divider"></div>
+    <div class="mdui-card-content mdui-typo">
+        
+        <div class="p-summary" style="display:none"></div>
+        <main class="e-content"><p>タイムラインにクラスファイルを読み込むコードを書いたら、エラーが出てうまくいかなかった。</p>
+<p>パッケージ化してたらダメなのかと思ったりしたのだけど、気づいてみればクラスファイルにpublicが付いていないためだった。</p>
+<p>前にもコレやった気がするけど忘れてたょぅ。と思ってメモ。</p>
+<p>AS3、まだまだ慣れたとは言い難い。</p>
+</main>
+        
+    </div>
+    
+</article>
+
+    
+        <article class="h-entry mdui-card mdui-hoverable mdui-shadow-1 mdui-m-y-2" style="opacity: 1; border-radius: 4px"
+>
+    
+    <div class="mdui-card-primary mdui-ripple">
+    <div class="mdui-card-primary-title">
+        <a role="heading" aria-level="1" class="u-url p-name mdui-text-color-theme-text" href="/tech/2008/12/19/">Flash OOP 勉強会</a>
+        <a class="p-author h-card" style="display:none" href="https://junka.net/tech">Junka</a>
+        
+    </div>
+    <div class="mdui-card-primary-subtitle mdui-typo">
+        <div> <a class="mdui-text-color-theme-text category-link" href="/tech/categories/AS3/">AS3</a></div>
+        <time class="dt-published" mdui-tooltip="{content:'投稿日：2008-12-11 10:45<br>編集日：2024-04-16 12:44'}" datetime="2008-12-11T13:45:37.000Z">2008-12-11</time>
+        
+        
+        <span>-</span>
+        <span><a class="tag-none-link" href="/tech/tags/AS3/" rel="tag">AS3</a> <a class="tag-none-link" href="/tech/tags/%E3%82%AF%E3%82%B9%E3%83%BC%E3%83%AB/" rel="tag">クスール</a></span>
+        
+    </div>
+</div>
+
+    
+    
+    <div class="mdui-divider"></div>
+    <div class="mdui-card-content mdui-typo">
+        
+        <div class="p-summary" style="display:none"></div>
+        <main class="e-content"><p><a target="_blank" rel="noopener" href="http://www.flashoop.jp/2008/11/30_1.html">Flash OOPの勉強会</a>（主催：クスール）に行って、数学を勉強してきました。</p>
+<p>内容は、Matrixの話。</p>
+<p>Matrixってヘルプ読んでも全然わからなかったんだけど、つまりは数学の行列ということらしい。</p>
+<p><strong>行列ってなんだったっけ！</strong></p>
+<p>習った覚えはあるけど内容はすっかり忘れていたわたし。<br>でも今日の話を聞いたらなんとなくわかりました。</p>
+<p>多分、わかったつもりになっているだけなので、ここでまとめてしまいたいのだけど、ここ数日寝不足が続いていたので今日はもう早く寝て明日にしたいです。</p>
+<p>果たして明日で上手くまとめられるのだろうか…</p>
+</main>
+        
+    </div>
+    
+</article>
+
+    
+        <article class="h-entry mdui-card mdui-hoverable mdui-shadow-1 mdui-m-y-2" style="opacity: 1; border-radius: 4px"
+>
+    
+    <div class="mdui-card-primary mdui-ripple">
+    <div class="mdui-card-primary-title">
+        <a role="heading" aria-level="1" class="u-url p-name mdui-text-color-theme-text" href="/tech/2008/12/18/">最近覚えたこと</a>
+        <a class="p-author h-card" style="display:none" href="https://junka.net/tech">Junka</a>
+        
+    </div>
+    <div class="mdui-card-primary-subtitle mdui-typo">
+        <div> <a class="mdui-text-color-theme-text category-link" href="/tech/categories/AS3/">AS3</a></div>
+        <time class="dt-published" mdui-tooltip="{content:'投稿日：2008-12-10 12:22<br>編集日：2024-04-16 12:44'}" datetime="2008-12-09T15:22:33.000Z">2008-12-10</time>
+        
+        
+        <span>-</span>
+        <span><a class="tag-none-link" href="/tech/tags/AS3/" rel="tag">AS3</a></span>
+        
+    </div>
+</div>
+
+    
+    
+    <div class="mdui-divider"></div>
+    <div class="mdui-card-content mdui-typo">
+        
+        <div class="p-summary" style="display:none"></div>
+        <main class="e-content"><ul>
+<li>loadPolicyFileはルートディレクトリにポリシーファイルがある場合は無効。</li>
+<li>stageWidthとstage.widthは別物</li>
+<li>Rectangle(x,y,x2,y2)だと思っていたら正しくはRectangle(x,y,w,h)だった。</li>
+</ul>
+<p>以上の３本立てでお送りいたしました。</p>
+</main>
+        
+    </div>
+    
+</article>
+
+    
+        <article class="h-entry mdui-card mdui-hoverable mdui-shadow-1 mdui-m-y-2" style="opacity: 1; border-radius: 4px"
+>
+    
+    <div class="mdui-card-primary mdui-ripple">
+    <div class="mdui-card-primary-title">
+        <a role="heading" aria-level="1" class="u-url p-name mdui-text-color-theme-text" href="/tech/2008/12/16/">getChildByName</a>
+        <a class="p-author h-card" style="display:none" href="https://junka.net/tech">Junka</a>
+        
+    </div>
+    <div class="mdui-card-primary-subtitle mdui-typo">
+        <div> <a class="mdui-text-color-theme-text category-link" href="/tech/categories/AS3/">AS3</a></div>
+        <time class="dt-published" mdui-tooltip="{content:'投稿日：2008-12-05 11:20<br>編集日：2024-04-17 03:54'}" datetime="2008-12-05T14:20:54.000Z">2008-12-05</time>
+        
+        
+        <span>-</span>
+        <span><a class="tag-none-link" href="/tech/tags/AS3/" rel="tag">AS3</a> <a class="tag-none-link" href="/tech/tags/getChildByName/" rel="tag">getChildByName</a></span>
+        
+    </div>
+</div>
+
+    
+    
+    <div class="mdui-divider"></div>
+    <div class="mdui-card-content mdui-typo">
+        
+        <div class="p-summary" style="display:none"></div>
+        <main class="e-content"><p>attachMovieって結構使いません？  </p>
+<p>AS3からこれは使えなくなって、ライブラリでリンケージしたムービークリップをnewしてさらにaddChildしなければならなくなりました。</p>
+<p>んで、これだとインスタンス名が設定できないみたいで、この方法で配置したMCの関数やメソッドを呼びたいとか、変数を渡したいとかいう時にはどうしたらいいんですかと。  </p>
+<p>社長プロジェクトで作ったリアルタイムカウンターのflashアニメ、新たな数値を受け取ったら各自でアニメートする設定がしてある数字MCを上記の方法で生成しているんだけど、じゃあどうやって数値を渡しましょうかと。</p>
+<p>答えはウェブで！</p>
+<pre class="language-as3" data-language="as3"><code class="language-as3">var mc:MyMC &#x3D; new MyMC();&#x2F;&#x2F;MCをnewする  
+mc.name &#x3D; &quot;hoge&quot;;&#x2F;&#x2F;nameを設定  
+this.addChild(mc);&#x2F;&#x2F;表示リストにadd  
+var targetMC:MyMC&#x3D; getChildByName(&quot;hoge&quot;) as MyMC;  
+targetMC.countUp(n:Number);&#x2F;&#x2F;targetMCがさっきaddしたhogeということに  </code></pre>
+
+<p>つまりは名前(name)を付けてgetChildByName()で掘り起こせばよかったんですねー</p>
+</main>
+        
+    </div>
+    
+</article>
+
+    
+    
+        <nav class="mdui-theme-layout-dark mdui-color-transparent mdui-row mdui-row-gapless mdui-m-b-2 mdui-m-x-0">
+    <div class="mdui-col-xs-12 mdui-col-sm-6">
+        <a class="mdui-btn mdui-ripple mdui-float-left" rel="prev" href="/tech/categories/AS3/page/2/">
+        
+        <i class="mdui-icon mdui-icon-left material-icons">arrow_back</i>前のページ</a>
+    </div>
+    <div class="mdui-col-xs-12 mdui-col-sm-6">
+        <a class="mdui-btn mdui-ripple mdui-float-right" rel="next" href="/tech/categories/AS3/page/4/">
+        
+        <i class="mdui-icon mdui-icon-right material-icons">arrow_forward</i>次のページ</a>
+    </div>
+</nav>
+    
+</section>
+
+    </div>
+    <a href="#" class="mdui-fab mdui-fab-fixed mdui-hidden-xs0 mdui-color-theme-accent mdui-ripple"><i class="mdui-icon material-icons">keyboard_arrow_up</i></a>
+
+
+<script src="https://cdn.jsdelivr.net/npm/mdui@1.0.2/dist/js/mdui.min.js"></script>
+
+
+    <script src="/tech/js/s-hide-bt.js"></script>
+
+<script>
+    var $ = mdui.$;
+    function init(){
+        //
+    }
+    window.addEventListener("load", () => {
+        //
+        init()
+    }, {once: true});
+</script>
+
+</body>
+</html>
