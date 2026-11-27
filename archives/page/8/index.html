@@ -140,6 +140,54 @@ pre{border: 1px solid #303030}
     
     <div class="mdui-card-primary mdui-ripple">
     <div class="mdui-card-primary-title">
+        <a role="heading" aria-level="1" class="u-url p-name mdui-text-color-theme-text" href="/tech/2008/11/14/">StringをNumber型へ変換</a>
+        <a class="p-author h-card" style="display:none" href="https://junka.net/tech">Junka</a>
+        
+    </div>
+    <div class="mdui-card-primary-subtitle mdui-typo">
+        <div> <a class="mdui-text-color-theme-text category-link" href="/tech/categories/AS3/">AS3</a></div>
+        <time class="dt-published" mdui-tooltip="{content:'投稿日：2008-11-29 12:30<br>編集日：2024-04-17 04:10'}" datetime="2008-11-28T15:30:52.000Z">2008-11-29</time>
+        
+        
+        <span>-</span>
+        <span><a class="tag-none-link" href="/tech/tags/AS3/" rel="tag">AS3</a> <a class="tag-none-link" href="/tech/tags/Number/" rel="tag">Number</a> <a class="tag-none-link" href="/tech/tags/String/" rel="tag">String</a> <a class="tag-none-link" href="/tech/tags/%E3%82%AF%E3%82%B9%E3%83%BC%E3%83%AB/" rel="tag">クスール</a> <a class="tag-none-link" href="/tech/tags/%E5%9E%8B/" rel="tag">型</a> <a class="tag-none-link" href="/tech/tags/%E5%A4%89%E6%8F%9B/" rel="tag">変換</a></span>
+        
+    </div>
+</div>
+
+    
+    
+    <div class="mdui-divider"></div>
+    <div class="mdui-card-content mdui-typo">
+        
+        <div class="p-summary" style="display:none"></div>
+        <main class="e-content"><p>今日は面白そうだったので社長プロジェクト(?)をやっていたのだけど、AS3のヘンな所でハマってしまって、予想よりも時間がかかってしまった。</p>
+<p>それでも早いよ！って言われたけど、AS3がもっとわかってたらもっと早いですよ。精進しますね。</p>
+<p>で何かというと、String型の数値をNumber型に変換するところでつまづいてた。</p>
+<pre class="language-as3" data-language="as3"><code class="language-as3">var N:Number &#x3D; string as Number;</code></pre>
+
+<p>↑これだとだめなのね。結果は0になっちゃってた。</p>
+<pre class="language-as3" data-language="as3"><code class="language-as3">parseFloat(string);</code></pre>
+
+<p>↑こうしないと駄目でした。結構初歩かもしれないけど、最初どこがマズいのかわからなくて小一時間ハマった。</p>
+<p>AS3は、かなり細かいエラーが出るようになっているのだけど、エラーの内容がかなりわかりにくいというか、表現が曖昧なことがあったりで、慣れないとバグの箇所を特定するのも一苦労ですよ。ハァ。</p>
+<p>今回の落とし穴ではコード自体は間違ってないのでエラーすら出ないからさらに「？」マーク出まくったわけですけど。ビバtrace</p>
+<p>§</p>
+<p>さらにさらに初歩の話で思い出したこと。</p>
+<p>Numberの小数点以下を繰り上げるか切り捨てるかの関数Math.ceil()とMath.floor()。いつもどっちがどっちだっけーってなっちゃってたんだけど、「floor」が「床」でつまり切り捨て、「ceil」が「天井」でつまり繰り上げってコトだったのねー！</p>
+<p>ちなみにこの前のAS2OOP講座で知った話ですゎょ。</p>
+</main>
+        
+    </div>
+    
+</article>
+
+    
+        <article class="h-entry mdui-card mdui-hoverable mdui-shadow-1 mdui-m-y-2" style="opacity: 1; border-radius: 4px"
+>
+    
+    <div class="mdui-card-primary mdui-ripple">
+    <div class="mdui-card-primary-title">
         <a role="heading" aria-level="1" class="u-url p-name mdui-text-color-theme-text" href="/tech/2008/11/13/">順番に加えます。</a>
         <a class="p-author h-card" style="display:none" href="https://junka.net/tech">Junka</a>
         
