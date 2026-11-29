@@ -65,7 +65,7 @@ pre{border: 1px solid #303030}
 <meta property="og:locale" content="ja_JP">
 <meta property="og:image" content="https://junka.net/tech/assets/images/sns_card_tech.png">
 <meta property="article:published_time" content="2026-11-29T09:57:54.000Z">
-<meta property="article:modified_time" content="2026-11-29T10:08:35.445Z">
+<meta property="article:modified_time" content="2026-11-29T13:35:00.629Z">
 <meta property="article:author" content="Junka">
 <meta property="article:tag" content="Hexo">
 <meta property="article:tag" content="ogp">
@@ -154,7 +154,7 @@ pre{border: 1px solid #303030}
     </div>
     <div class="mdui-card-primary-subtitle mdui-typo">
         <div> <a class="mdui-text-color-theme-text category-link" href="/tech/categories/web-develop/">web-develop</a></div>
-        <time class="dt-published" mdui-tooltip="{content:'投稿日：2026-11-29 06:57<br>編集日：2026-11-29 07:08'}" datetime="2026-11-29T09:57:54.000Z">2026-11-29</time>
+        <time class="dt-published" mdui-tooltip="{content:'投稿日：2026-11-29 06:57<br>編集日：2026-11-29 10:35'}" datetime="2026-11-29T09:57:54.000Z">2026-11-29</time>
         
         
         <span>-</span>
@@ -206,11 +206,11 @@ pre{border: 1px solid #303030}
 <li>選択した画像のURLを絶対URLに変換</li>
 <li><code>open_graph()</code> に画像URLを渡す</li>
 </ol>
-<h3 id="3-Front-Matterで個別画像を指定できるようにする"><a href="#3-Front-Matterで個別画像を指定できるようにする" class="headerlink" title="3. Front Matterで個別画像を指定できるようにする"></a>3. Front <strong>Matterで個別画像を指定できるようにする</strong></h3><p>記事ごとにOGP画像を指定する場合は、Front Matterに <code>og_image</code> を追加します。</p>
-<pre class="language-none"><code class="language-none">---
-title: 記事タイトル
-og_image: &#x2F;images&#x2F;custom-ogp.png
----</code></pre>
+<h3 id="3-Front-Matterで個別画像を指定できるようにする"><a href="#3-Front-Matterで個別画像を指定できるようにする" class="headerlink" title="3. Front Matterで個別画像を指定できるようにする"></a>3. Front Matterで個別画像を指定できるようにする</h3><p>記事ごとにOGP画像を指定する場合は、Front Matterに <code>og_image</code> を追加します。</p>
+<pre class="language-markdown" data-language="markdown"><code class="language-markdown"><span class="token front-matter-block"><span class="token punctuation">---</span>
+<span class="token front-matter yaml language-yaml">title: 記事タイトル
+og_image: /images/custom-ogp.png</span>
+<span class="token punctuation">---</span></span></code></pre>
 
 <p><code>og_image</code> は今回独自に追加する項目であり、テーマ「M」の標準機能ではありません。</p>
 <p>また、既存の <code>thumbnail</code> も引き続き利用できます。</p>
