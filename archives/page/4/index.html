@@ -145,6 +145,43 @@ pre{border: 1px solid #303030}
     
     <div class="mdui-card-primary mdui-ripple">
     <div class="mdui-card-primary-title">
+        <a role="heading" aria-level="1" class="u-url p-name mdui-text-color-theme-text" href="/tech/2009/08/56/">PostToTwitterの、設定</a>
+        <a class="p-author h-card" style="display:none" href="https://junka.net/tech">Junka</a>
+        
+    </div>
+    <div class="mdui-card-primary-subtitle mdui-typo">
+        <div> <a class="mdui-text-color-theme-text category-link" href="/tech/categories/cms/">cms</a>><a class="mdui-text-color-theme-text category-link" href="/tech/categories/cms/MovableType/">MovableType</a></div>
+        <time class="dt-published" mdui-tooltip="{content:'投稿日：2009-08-22 01:29<br>編集日：2024-04-17 03:54'}" datetime="2009-08-21T16:29:20.000Z">2009-08-22</time>
+        
+        
+        <span>-</span>
+        <span><a class="tag-none-link" href="/tech/tags/MovableType/" rel="tag">MovableType</a> <a class="tag-none-link" href="/tech/tags/PlugIn/" rel="tag">PlugIn</a> <a class="tag-none-link" href="/tech/tags/PostToTwitter/" rel="tag">PostToTwitter</a> <a class="tag-none-link" href="/tech/tags/%E8%A8%AD%E5%AE%9A/" rel="tag">設定</a></span>
+        
+    </div>
+</div>
+
+    
+    
+    <div class="mdui-divider"></div>
+    <div class="mdui-card-content mdui-typo">
+        
+        <div class="p-summary" style="display:none"></div>
+        <main class="e-content"><img src="/tech/assets/mt_tech/images/090821_posttotwitter.jpg" class="" width="400" title="PostToTwitterの設定" alt="PostToTwitterの設定">  
+<p><a href="/tech/2009/08/posttotwitter">前のエントリー</a>で、twitterにブログ更新を送信するMTプラグイン、PostToTwitterが思うように動いてくれない、と書きましたけれども。  </p>
+<p>「XML-RPC newPostメソッドを無視します。」にチェックを入れて設定したら、できました。  </p>
+<p>サーバーサイドスクリプトの知識はほとんど無いけれども、いろいろ試してみないとダメだなあ、と思いました。</p>
+</main>
+        
+    </div>
+    
+</article>
+
+    
+        <article class="h-entry mdui-card mdui-hoverable mdui-shadow-1 mdui-m-y-2" style="opacity: 1; border-radius: 4px"
+>
+    
+    <div class="mdui-card-primary mdui-ripple">
+    <div class="mdui-card-primary-title">
         <a role="heading" aria-level="1" class="u-url p-name mdui-text-color-theme-text" href="/tech/2009/08/55/">PostToTwitter、仕事サボってない？</a>
         <a class="p-author h-card" style="display:none" href="https://junka.net/tech">Junka</a>
         
@@ -510,45 +547,6 @@ _tf.text&#x3D;&#39;ほげほげ&#39;;  </code></pre>
 <p>マルチブログだからダメなのかと思って、1個のブログしか編集権限を与えていないEye-Fi君専用アカウントまで作ったけどダメ。いったいなにがダメなんですか！！！！  </p>
 <p>だれかしりませんか。  </p>
 <p>と、ここで書いても誰も見てない気がするので意味無いんですけど。うわーん。</p>
-</main>
-        
-    </div>
-    
-</article>
-
-    
-        <article class="h-entry mdui-card mdui-hoverable mdui-shadow-1 mdui-m-y-2" style="opacity: 1; border-radius: 4px"
->
-    
-    <div class="mdui-card-primary mdui-ripple">
-    <div class="mdui-card-primary-title">
-        <a role="heading" aria-level="1" class="u-url p-name mdui-text-color-theme-text" href="/tech/2009/05/46/">Security.allowDomain()</a>
-        <a class="p-author h-card" style="display:none" href="https://junka.net/tech">Junka</a>
-        
-    </div>
-    <div class="mdui-card-primary-subtitle mdui-typo">
-        <div> <a class="mdui-text-color-theme-text category-link" href="/tech/categories/AS3/">AS3</a>><a class="mdui-text-color-theme-text category-link" href="/tech/categories/%E3%83%A1%E3%83%A2/">メモ</a></div>
-        <time class="dt-published" mdui-tooltip="{content:'投稿日：2009-05-22 12:38<br>編集日：2024-04-17 03:54'}" datetime="2009-05-21T15:38:18.000Z">2009-05-22</time>
-        
-        
-        <span>-</span>
-        <span><a class="tag-none-link" href="/tech/tags/AS3/" rel="tag">AS3</a> <a class="tag-none-link" href="/tech/tags/Security/" rel="tag">Security</a> <a class="tag-none-link" href="/tech/tags/allowDomain/" rel="tag">allowDomain</a> <a class="tag-none-link" href="/tech/tags/%E3%83%A1%E3%83%A2/" rel="tag">メモ</a></span>
-        
-    </div>
-</div>
-
-    
-    
-    <div class="mdui-divider"></div>
-    <div class="mdui-card-content mdui-typo">
-        
-        <div class="p-summary" style="display:none"></div>
-        <main class="e-content"><p>今日ハマっていたことをメモだ。  </p>
-<p>swfから別ドメインにあるswfを読み込んだりする時に、Security.allowDomainメソッドを呼び出したりしますが、swf読み込み元と、読み込まれる側の両方に記述しておく必要があるということ。  </p>
-<p>あれ、両方？読み込まれる側だけ記述した場合のことを確認してなかった！明日確認しようっと。  </p>
-<p>あと、相対パスで読み込みswfのurlを記述した場合、swfから見た相対パスではなく、読み込み元が埋め込まれたhtmlから見た相対パスになるということ。  </p>
-<p>それから、同じドメインでも、絶対パスで書いたならやっぱりSecurity.allowDomainメソッドを呼ぶ必要があるということ。  </p>
-<p>落とし穴がいっぱいあったなぁ…</p>
 </main>
         
     </div>

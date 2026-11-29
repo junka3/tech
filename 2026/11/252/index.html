@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="ja" >
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-X1EME8NGYR"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-X1EME8NGYR');
+</script>
+    <meta charset="utf-8">
+<meta name="renderer" content="webkit">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5">
+
+
+    <link rel="dns-prefetch" //cdn.jsdelivr.net>
+
+
+
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/mdui@1.0.2/dist/css/mdui.min.css">
+
+
+
+    
+<link rel="stylesheet" href="/tech/css/prism-m.css">
+
+    
+
+
+
+<link rel="icon shortcut" href="/assets/images/favicon.ico">
+
+<meta name="theme-color" content="#3F51B5">
+
+
+<style>
+    html,body{scroll-behavior:smooth;min-height:100vh}
+    blockquote>strong>a{word-break:break-all}
+    .mdui-hoverable:hover,.mdui-hoverable:focus{-webkit-box-shadow:0 5px 5px -3px rgba(0,0,0,.2),0 8px 10px 1px rgba(0,0,0,.14),0 3px 14px 2px rgba(0,0,0,.12) !important;box-shadow:0 5px 5px -3px rgba(0,0,0,.2),0 8px 10px 1px rgba(0,0,0,.14),0 3px 14px 2px rgba(0,0,0,.12) !important;}
+    .mdui-card-primary-title a{text-decoration:none !important}
+    .page-number{display:none !important}
+    .mdui-container-fluid{transition:opacity .4s}
+    
+        body{background-color: #303030}
+pre{border: 1px solid #303030}
+.mdui-list-item-avatar{background-color: #fff}
+
+    
+</style>
+
+    
+    <title>Hexoのtheme M でOGP画像を良い感じに設定する | なんでもやりたい</title>
+    <link rel="canonical" href="https://junka.net/tech/tech/2026/11/252/">
+
+
+
+<meta name="description" content="当ブログでOGP画像を設定した時のメモ">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Hexoのtheme M でOGP画像を良い感じに設定する">
+<meta property="og:url" content="https://junka.net/tech/2026/11/252/index.html">
+<meta property="og:site_name" content="なんでもやりたい">
+<meta property="og:description" content="当ブログでOGP画像を設定した時のメモ">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:image" content="https://junka.net/tech/assets/images/sns_card_tech.png">
+<meta property="article:published_time" content="2026-11-29T09:57:54.000Z">
+<meta property="article:modified_time" content="2026-11-29T10:02:17.423Z">
+<meta property="article:author" content="Junka">
+<meta property="article:tag" content="Hexo">
+<meta property="article:tag" content="ogp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://junka.net/tech/assets/images/sns_card_tech.png">
+<meta name="generator" content="Hexo 7.1.1"></head>
+
+<body class="mdui-theme-primary-cyan mdui-theme-accent-light-green mdui-appbar-with-toolbar ">
+    <div class="mdui-theme-layout-dark">
+    <header id="appbar" class="mdui-appbar mdui-appbar-fixed mdui-shadow-0 mdui-appbar-scroll-hide">
+    <div class="mdui-toolbar">
+        <button mdui-drawer="{target: '.mdui-drawer'}" class="mdui-btn mdui-btn-icon mdui-ripple"><i class="mdui-icon material-icons">menu</i></button>
+        <a href="/tech/" class="mdui-typo-title">なんでもやりたい</a>
+        <div class="mdui-toolbar-spacer"></div>
+        
+        <a href="/tech/search/" class="mdui-btn mdui-btn-icon mdui-ripple"><i class="mdui-icon material-icons">search</i></a>
+        
+    </div>
+</header>
+    <aside class="mdui-drawer mdui-drawer-close">
+    <nav class="mdui-list" mdui-collapse="{accordion: true}">
+        <a href="https://junka.net/" class="mdui-list-item mdui-ripple h-card">
+            <div class="mdui-list-item-avatar">
+                
+                <img alt="Junka" class="u-photo" src="/assets/images/avatar.png" />
+                
+            </div>
+            <div class="mdui-list-item-content p-name">Junka</div>
+            <span style="display:none" class="u-url u-uid">https://junka.net/tech</span>
+        </a>
+        <div class="mdui-divider"></div>
+        
+        <a href="/tech/" class="mdui-list-item mdui-ripple">
+            <i class="mdui-list-item-icon mdui-icon material-icons">home</i>
+            <div class="mdui-list-item-content">ホーム</div>
+        </a>
+        
+        <div class="mdui-collapse-item">
+            <div class="mdui-collapse-item-header mdui-list-item mdui-ripple">
+                <i class="mdui-list-item-icon mdui-icon material-icons">inbox</i>
+                <div class="mdui-list-item-content">アーカイブ</div>
+                <i class="mdui-collapse-item-arrow mdui-icon material-icons">keyboard_arrow_down</i>
+            </div>
+            <div class="mdui-collapse-item-body mdui-list mdui-list-dense">
+                <a class="mdui-list-item mdui-ripple m-link" href="/tech/archives/2026/11/">11月 2026</a><a class="mdui-list-item mdui-ripple m-link" href="/tech/archives/2024/04/">4月 2024</a><a class="mdui-list-item mdui-ripple m-link" href="/tech/archives/2018/03/">3月 2018</a><a class="mdui-list-item mdui-ripple m-link" href="/tech/archives/2018/02/">2月 2018</a><a class="mdui-list-item mdui-ripple m-link" href="/tech/archives/2017/04/">4月 2017</a><a class="mdui-list-item mdui-ripple m-link" href="/tech/archives/2014/02/">2月 2014</a><a class="mdui-list-item mdui-ripple m-link" href="/tech/archives/2014/01/">1月 2014</a><a class="mdui-list-item mdui-ripple m-link" href="/tech/archives/2011/03/">3月 2011</a><a class="mdui-list-item mdui-ripple m-link" href="/tech/archives/2010/11/">11月 2010</a><a class="mdui-list-item mdui-ripple m-link" href="/tech/archives/2010/10/">10月 2010</a><a class="mdui-list-item mdui-ripple m-link" href="/tech/archives/2010/08/">8月 2010</a><a class="mdui-list-item mdui-ripple m-link" href="/tech/archives/2009/11/">11月 2009</a><a class="mdui-list-item mdui-ripple m-link" href="/tech/archives/2009/10/">10月 2009</a><a class="mdui-list-item mdui-ripple m-link" href="/tech/archives/2009/09/">9月 2009</a><a class="mdui-list-item mdui-ripple m-link" href="/tech/archives/2009/08/">8月 2009</a><a class="mdui-list-item mdui-ripple m-link" href="/tech/archives/2009/07/">7月 2009</a><a class="mdui-list-item mdui-ripple m-link" href="/tech/archives/2009/06/">6月 2009</a><a class="mdui-list-item mdui-ripple m-link" href="/tech/archives/2009/05/">5月 2009</a><a class="mdui-list-item mdui-ripple m-link" href="/tech/archives/2009/04/">4月 2009</a><a class="mdui-list-item mdui-ripple m-link" href="/tech/archives/2009/03/">3月 2009</a><a class="mdui-list-item mdui-ripple m-link" href="/tech/archives/2009/02/">2月 2009</a><a class="mdui-list-item mdui-ripple m-link" href="/tech/archives/2009/01/">1月 2009</a><a class="mdui-list-item mdui-ripple m-link" href="/tech/archives/2008/12/">12月 2008</a><a class="mdui-list-item mdui-ripple m-link" href="/tech/archives/2008/11/">11月 2008</a><a class="mdui-list-item mdui-ripple m-link" href="/tech/archives/2008/10/">10月 2008</a>
+            </div>
+        </div>
+        
+        <div class="mdui-collapse-item">
+            <div class="mdui-collapse-item-header mdui-list-item mdui-ripple">
+                <i class="mdui-list-item-icon mdui-icon material-icons">apps</i>
+                <div class="mdui-list-item-content">カテゴリ</div>
+                <i class="mdui-collapse-item-arrow mdui-icon material-icons">keyboard_arrow_down</i>
+            </div>
+            <div class="mdui-collapse-item-body mdui-list mdui-list-dense">
+                <a class="mdui-list-item mdui-ripple m-link" href="/tech/categories/AS2/">AS2</a><a class="mdui-list-item mdui-ripple m-link" href="/tech/categories/AS3/">AS3</a><a class="mdui-list-item mdui-ripple m-link" href="/tech/categories/CMS/">CMS</a><a class="mdui-list-item mdui-ripple m-link" href="/tech/categories/Flash/">Flash</a><a class="mdui-list-item mdui-ripple m-link" href="/tech/categories/JavaScript/">JavaScript</a><a class="mdui-list-item mdui-ripple m-link" href="/tech/categories/cms/">cms</a><a class="mdui-list-item mdui-ripple m-link" href="/tech/categories/cms/MovableType/">MovableType</a><a class="mdui-list-item mdui-ripple m-link" href="/tech/categories/cms/WordPress/">WordPress</a><a class="mdui-list-item mdui-ripple m-link" href="/tech/categories/info/">info</a><a class="mdui-list-item mdui-ripple m-link" href="/tech/categories/sm-app/">sm-app</a><a class="mdui-list-item mdui-ripple m-link" href="/tech/categories/sm-app/iOS/">iOS</a><a class="mdui-list-item mdui-ripple m-link" href="/tech/categories/web-develop/">web-develop</a><a class="mdui-list-item mdui-ripple m-link" href="/tech/categories/web-develop/perl/">perl</a><a class="mdui-list-item mdui-ripple m-link" href="/tech/categories/web%E3%83%87%E3%82%B6%E3%82%A4%E3%83%B3/">webデザイン</a><a class="mdui-list-item mdui-ripple m-link" href="/tech/categories/%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88/">イベント</a><a class="mdui-list-item mdui-ripple m-link" href="/tech/categories/%E3%83%91%E3%82%BD%E3%82%B3%E3%83%B3%E7%92%B0%E5%A2%83/">パソコン環境</a><a class="mdui-list-item mdui-ripple m-link" href="/tech/categories/%E3%83%A1%E3%83%A2/">メモ</a><a class="mdui-list-item mdui-ripple m-link" href="/tech/categories/%E9%9B%91%E8%AB%87/">雑談</a>
+            </div>
+        </div>
+        
+    </nav>
+    <div class="mdui-divider"></div>
+    <footer class="mdui-m-l-2 mdui-m-t-1 mdui-typo mdui-text-color-theme-disabled">
+        <p class="mdui-m-b-0">
+            other sites..<br>
+            - <a href="/" style="opacity:.54">順加の巣</a><br>
+            - <a href="/games/" style="opacity:.54">2コン</a><br>
+        </p>
+        <p class="mdui-m-b-0">
+            
+            ©
+            2026 Junka<br>
+            
+    </footer>
+</aside>
+
+    </div>
+    <div class="mdui-container-fluid mdui-theme-layout-dark mdui-center" style="max-width:1280px">
+        <article class="h-entry mdui-card mdui-hoverable mdui-shadow-1 mdui-m-y-2" style="opacity: 1; border-radius: 4px"
+>
+    
+    <div class="mdui-card-primary mdui-ripple">
+    <div class="mdui-card-primary-title">
+        <a role="heading" aria-level="1" class="u-url p-name mdui-text-color-theme-text" >Hexoのtheme M でOGP画像を良い感じに設定する</a>
+        <a class="p-author h-card" style="display:none" href="https://junka.net/tech">Junka</a>
+        
+    </div>
+    <div class="mdui-card-primary-subtitle mdui-typo">
+        <div> <a class="mdui-text-color-theme-text category-link" href="/tech/categories/web-develop/">web-develop</a></div>
+        <time class="dt-published" mdui-tooltip="{content:'投稿日：2026-11-29 06:57<br>編集日：2026-11-29 07:02'}" datetime="2026-11-29T09:57:54.000Z">2026-11-29</time>
+        
+        
+        <span>-</span>
+        <span><a class="tag-none-link" href="/tech/tags/Hexo/" rel="tag">Hexo</a> <a class="tag-none-link" href="/tech/tags/ogp/" rel="tag">ogp</a></span>
+        
+    </div>
+</div>
+
+    
+    
+    <div class="mdui-divider"></div>
+    <div class="mdui-card-content mdui-typo">
+        
+        <div class="p-summary" style="display:none">当ブログでOGP画像を設定した時のメモ</div>
+        <main class="e-content"><p>このブログ（と、ゲームブログ「<a href="https://junka.net/games/">2コン</a>」）は「<a target="_blank" rel="noopener" href="https://github.com/kwaa/hexo-theme-m">M</a>」っていうテーマを使っています。<br>テーマ名が短すぎてテーマ一覧でヒットしないのが特徴です。</p>
+<p>今回はこのテーマでOGP画像を良い感じに設定したので、手順をメモしておく。</p>
+<h2 id="実装したい仕様"><a href="#実装したい仕様" class="headerlink" title="実装したい仕様"></a>実装したい仕様</h2><p>OGP画像の選択優先順位</p>
+<ol>
+<li><p>Front Matter の og_image<br>記事専用のOGP画像を明示的に指定した場合、最優先で採用。</p>
+</li>
+<li><p>Front Matter の thumbnail<br>og_image が未指定なら、記事のサムネイル画像を採用。</p>
+</li>
+<li><p>記事本文の最初の画像<br>上記2つが未指定なら、記事本文から最初の画像を取得。</p>
+</li>
+<li><p>サイト共通のOGP画像<br>記事内にも画像がない場合、共通画像を採用。</p>
+</li>
+</ol>
+<p>この仕様により、記事ごとにOGP画像を設定する手間を減らしながら、必要な記事だけ個別画像を指定できます。</p>
+<h2 id="作業内容"><a href="#作業内容" class="headerlink" title="作業内容"></a>作業内容</h2><h3 id="1-共通OGP画像を用意する"><a href="#1-共通OGP画像を用意する" class="headerlink" title="1. 共通OGP画像を用意する"></a>1. 共通OGP画像を用意する</h3><p>ブログ全体で使用するデフォルト画像を作成します。</p>
+<ul>
+<li><p>ファイル名：<code>sns_card_tech.png</code></p>
+</li>
+<li><p>配置場所：<code>source/assets/images/sns_card_tech.png</code></p>
+</li>
+<li><p>公開URL：<code>https://ドメイン/tech/assets/images/ogp.png</code></p>
+</li>
+</ul>
+<p>画像サイズは、SNSでの表示を考慮して <strong>1200 × 630px</strong> を基本とします。</p>
+<h3 id="2-OGP出力テンプレートを編集する"><a href="#2-OGP出力テンプレートを編集する" class="headerlink" title="2. OGP出力テンプレートを編集する"></a>2. OGP出力テンプレートを編集する</h3><p>編集対象は、テーマの次のファイルです。</p>
+<pre class="language-none"><code class="language-none">themes&#x2F;m&#x2F;layout&#x2F;_partial&#x2F;head.ejs</code></pre>
+
+<p>このファイルには、既存の <code>open_graph()</code> によるOGP出力処理があります。</p>
+<p>ここに画像選択処理を追加し、次の処理を行うようにします。</p>
+<ol>
+<li><code>page.og_image</code> を確認</li>
+<li>未指定なら <code>page.thumbnail</code> を確認</li>
+<li>どちらもなければ <code>page.content</code> から最初の画像を抽出</li>
+<li>それでも画像がなければ共通画像を使用</li>
+<li>選択した画像のURLを絶対URLに変換</li>
+<li><code>open_graph()</code> に画像URLを渡す</li>
+</ol>
+<h3 id="3-Front-Matterで個別画像を指定できるようにする"><a href="#3-Front-Matterで個別画像を指定できるようにする" class="headerlink" title="3. Front Matterで個別画像を指定できるようにする"></a>3. Front <strong>Matterで個別画像を指定できるようにする</strong></h3><p>記事ごとにOGP画像を指定する場合は、Front Matterに <code>og_image</code> を追加します。</p>
+<pre class="language-none"><code class="language-none">---
+title: 記事タイトル
+og_image: &#x2F;images&#x2F;custom-ogp.png
+---</code></pre>
+
+<p><code>og_image</code> は今回独自に追加する項目であり、theme mの標準機能ではありません。</p>
+<p>また、既存の <code>thumbnail</code> も引き続き利用できます。</p>
+<h3 id="4-サブディレクトリ環境に対応する"><a href="#4-サブディレクトリ環境に対応する" class="headerlink" title="4. サブディレクトリ環境に対応する"></a>4. サブディレクトリ環境に対応する</h3><p>今回、特に注意が必要だったのがURLの処理です。</p>
+<p>サイトが <code>/tech/</code> のようなサブディレクトリで運用されている場合、Hexoの <code>full_url_for()</code> に渡すパスによっては、URLに <code>/tech/</code> が二重に付いてしまいます。</p>
+<p>例えば、次のような問題です。</p>
+<div class="mdui-table-fluid mdui-shadow-0"><table class="mdui-table mdui-table-hoverable">
+<thead>
+<tr>
+<th>項目</th>
+<th>URL</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>正しいURL</td>
+<td><code>https://example.com/tech/assets/images/ogp.png</code></td>
+</tr>
+<tr>
+<td>誤ったURL</td>
+<td><code>https://example.com/tech/tech/assets/images/ogp.png</code></td>
+</tr>
+</tbody></table></div>
+<p>そのため、<code>config.root</code> を利用して、画像パスにルートパスが含まれている場合は重複部分を取り除いてから <code>full_url_for()</code> に渡す処理を追加します。</p>
+<p>この部分は、今回の実装で得られた重要なポイントです。</p>
+<h2 id="実際のコード"><a href="#実際のコード" class="headerlink" title="実際のコード"></a>実際のコード</h2><p>編集ファイル</p>
+<p><code>themes/m/layout/_partial/head.ejs</code></p>
+<p><code>open_graph()</code>関数の部分を以下のコードに差し替えます。</p>
+<pre class="language-javascript" data-language="javascript"><code class="language-javascript"><span class="token operator">&lt;</span><span class="token operator">%</span>
+  <span class="token comment">// OGP画像の選択</span>
+  <span class="token keyword">var</span> ogImage <span class="token operator">=</span> page<span class="token punctuation">.</span>og_image <span class="token operator">||</span> page<span class="token punctuation">.</span>thumbnail<span class="token punctuation">;</span>
+
+  <span class="token comment">// Front Matterに画像指定がなければ、記事本文の最初の画像を取得</span>
+  <span class="token keyword">if</span> <span class="token punctuation">(</span><span class="token operator">!</span>ogImage <span class="token operator">&amp;&amp;</span> page<span class="token punctuation">.</span>content<span class="token punctuation">)</span> <span class="token punctuation">&#123;</span>
+    <span class="token keyword">var</span> imgMatch <span class="token operator">=</span> page<span class="token punctuation">.</span>content<span class="token punctuation">.</span><span class="token function">match</span><span class="token punctuation">(</span>
+      <span class="token regex"><span class="token regex-delimiter">/</span><span class="token regex-source language-regex">&amp;lt;img\\b\[^&amp;gt;\]\*?\\bsrc\\s\*=\\s\*(?:"(\[^"\]+)"|'(\[^'\]+)')\[^>\]\*></span><span class="token regex-delimiter">/</span><span class="token regex-flags">i</span></span>
+    <span class="token punctuation">)</span><span class="token punctuation">;</span>
+
+    <span class="token keyword">if</span> <span class="token punctuation">(</span>imgMatch<span class="token punctuation">)</span> <span class="token punctuation">&#123;</span>
+      ogImage <span class="token operator">=</span> imgMatch\<span class="token punctuation">[</span><span class="token number">1</span>\<span class="token punctuation">]</span> <span class="token operator">||</span> imgMatch\<span class="token punctuation">[</span><span class="token number">2</span>\<span class="token punctuation">]</span><span class="token punctuation">;</span>
+    <span class="token punctuation">&#125;</span>
+  <span class="token punctuation">&#125;</span>
+
+  <span class="token comment">// 記事内にも画像がなければ共通画像を使用</span>
+  <span class="token keyword">if</span> <span class="token punctuation">(</span><span class="token operator">!</span>ogImage<span class="token punctuation">)</span> <span class="token punctuation">&#123;</span>
+    ogImage <span class="token operator">=</span> <span class="token string">'/assets/images/sns_card_tech.png'</span><span class="token punctuation">;</span>
+  <span class="token punctuation">&#125;</span>
+
+  <span class="token comment">// 絶対URLに変換（すでに絶対URLの場合はそのまま）</span>
+  <span class="token keyword">if</span> <span class="token punctuation">(</span><span class="token operator">!</span><span class="token operator">/</span><span class="token operator">^</span>https<span class="token operator">?</span><span class="token operator">:</span>\\<span class="token operator">/</span>\\<span class="token operator">/</span><span class="token operator">/</span>i<span class="token punctuation">.</span><span class="token function">test</span><span class="token punctuation">(</span>ogImage<span class="token punctuation">)</span><span class="token punctuation">)</span> <span class="token punctuation">&#123;</span>
+    <span class="token keyword">var</span> rootPath <span class="token operator">=</span> config<span class="token punctuation">.</span>root <span class="token operator">||</span> <span class="token string">'/'</span><span class="token punctuation">;</span>
+
+    <span class="token comment">// 先頭のルートパスを除去</span>
+    <span class="token keyword">if</span> <span class="token punctuation">(</span>rootPath <span class="token operator">!==</span> <span class="token string">'/'</span> <span class="token operator">&amp;&amp;</span> ogImage<span class="token punctuation">.</span><span class="token function">startsWith</span><span class="token punctuation">(</span>rootPath<span class="token punctuation">)</span><span class="token punctuation">)</span> <span class="token punctuation">&#123;</span>
+      ogImage <span class="token operator">=</span> ogImage<span class="token punctuation">.</span><span class="token function">slice</span><span class="token punctuation">(</span>rootPath<span class="token punctuation">.</span>length<span class="token punctuation">)</span><span class="token punctuation">;</span>
+    <span class="token punctuation">&#125;</span>
+
+    ogImage <span class="token operator">=</span> <span class="token function">full_url_for</span><span class="token punctuation">(</span>ogImage<span class="token punctuation">)</span><span class="token punctuation">;</span>
+  <span class="token punctuation">&#125;</span>
+<span class="token operator">%</span><span class="token operator">></span>
+
+<span class="token operator">&lt;</span><span class="token operator">%</span><span class="token operator">-</span> <span class="token function">open_graph</span><span class="token punctuation">(</span><span class="token punctuation">&#123;</span>
+  image<span class="token operator">:</span> ogImage<span class="token punctuation">,</span>
+  twitter_image<span class="token operator">:</span> ogImage<span class="token punctuation">,</span>
+  twitter_card<span class="token operator">:</span> <span class="token string">'summary_large_image'</span><span class="token punctuation">,</span>
+  twitter_id<span class="token operator">:</span> theme<span class="token punctuation">.</span>open_graph<span class="token punctuation">.</span>twitter<span class="token punctuation">,</span>
+  google_plus<span class="token operator">:</span> theme<span class="token punctuation">.</span>open_graph<span class="token punctuation">.</span>google_plus<span class="token punctuation">,</span>
+  fb_admins<span class="token operator">:</span> theme<span class="token punctuation">.</span>open_graph<span class="token punctuation">.</span>fb_admins<span class="token punctuation">,</span>
+  fb_app_id<span class="token operator">:</span> theme<span class="token punctuation">.</span>open_graph<span class="token punctuation">.</span>fb_app_id
+<span class="token punctuation">&#125;</span><span class="token punctuation">)</span> <span class="token operator">%</span><span class="token operator">></span></code></pre>
+</main>
+        
+    </div>
+    
+</article>
+
+<nav class="mdui-theme-layout-dark mdui-color-transparent mdui-row mdui-m-b-2">
+    
+        <div class="mdui-col-xs-12 mdui-m-b-2">
+            <span disabled class="extend prev mdui-btn mdui-ripple mdui-float-left" rel="prev">
+                <i class="mdui-icon mdui-icon-left material-icons">arrow_back</i>
+            </span>
+        </div>
+    
+        <div class="mdui-col-xs-12">
+            <a class="extend next mdui-btn mdui-ripple mdui-float-right mdui-text-truncate" rel="next"
+                style="max-width: 100%" href="/tech/2026/11/249/">
+                <i class="mdui-icon mdui-icon-right material-icons">arrow_forward</i>publishコマンド時にidを自動生成したらどうか
+            </a>
+        </div>
+    
+</nav>
+
+    </div>
+    <a href="#" class="mdui-fab mdui-fab-fixed mdui-hidden-xs0 mdui-color-theme-accent mdui-ripple"><i class="mdui-icon material-icons">keyboard_arrow_up</i></a>
+
+
+<script src="https://cdn.jsdelivr.net/npm/mdui@1.0.2/dist/js/mdui.min.js"></script>
+
+
+    <script src="/tech/js/s-hide-bt.js"></script>
+
+<script>
+    var $ = mdui.$;
+    function init(){
+        //
+    }
+    window.addEventListener("load", () => {
+        //
+        init()
+    }, {once: true});
+</script>
+
+</body>
+</html>

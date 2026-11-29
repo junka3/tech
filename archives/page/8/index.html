@@ -145,6 +145,51 @@ pre{border: 1px solid #303030}
     
     <div class="mdui-card-primary mdui-ripple">
     <div class="mdui-card-primary-title">
+        <a role="heading" aria-level="1" class="u-url p-name mdui-text-color-theme-text" href="/tech/2008/12/16/">getChildByName</a>
+        <a class="p-author h-card" style="display:none" href="https://junka.net/tech">Junka</a>
+        
+    </div>
+    <div class="mdui-card-primary-subtitle mdui-typo">
+        <div> <a class="mdui-text-color-theme-text category-link" href="/tech/categories/AS3/">AS3</a></div>
+        <time class="dt-published" mdui-tooltip="{content:'投稿日：2008-12-05 11:20<br>編集日：2024-04-17 03:54'}" datetime="2008-12-05T14:20:54.000Z">2008-12-05</time>
+        
+        
+        <span>-</span>
+        <span><a class="tag-none-link" href="/tech/tags/AS3/" rel="tag">AS3</a> <a class="tag-none-link" href="/tech/tags/getChildByName/" rel="tag">getChildByName</a></span>
+        
+    </div>
+</div>
+
+    
+    
+    <div class="mdui-divider"></div>
+    <div class="mdui-card-content mdui-typo">
+        
+        <div class="p-summary" style="display:none"></div>
+        <main class="e-content"><p>attachMovieって結構使いません？  </p>
+<p>AS3からこれは使えなくなって、ライブラリでリンケージしたムービークリップをnewしてさらにaddChildしなければならなくなりました。</p>
+<p>んで、これだとインスタンス名が設定できないみたいで、この方法で配置したMCの関数やメソッドを呼びたいとか、変数を渡したいとかいう時にはどうしたらいいんですかと。  </p>
+<p>社長プロジェクトで作ったリアルタイムカウンターのflashアニメ、新たな数値を受け取ったら各自でアニメートする設定がしてある数字MCを上記の方法で生成しているんだけど、じゃあどうやって数値を渡しましょうかと。</p>
+<p>答えはウェブで！</p>
+<pre class="language-as3" data-language="as3"><code class="language-as3">var mc:MyMC &#x3D; new MyMC();&#x2F;&#x2F;MCをnewする  
+mc.name &#x3D; &quot;hoge&quot;;&#x2F;&#x2F;nameを設定  
+this.addChild(mc);&#x2F;&#x2F;表示リストにadd  
+var targetMC:MyMC&#x3D; getChildByName(&quot;hoge&quot;) as MyMC;  
+targetMC.countUp(n:Number);&#x2F;&#x2F;targetMCがさっきaddしたhogeということに  </code></pre>
+
+<p>つまりは名前(name)を付けてgetChildByName()で掘り起こせばよかったんですねー</p>
+</main>
+        
+    </div>
+    
+</article>
+
+    
+        <article class="h-entry mdui-card mdui-hoverable mdui-shadow-1 mdui-m-y-2" style="opacity: 1; border-radius: 4px"
+>
+    
+    <div class="mdui-card-primary mdui-ripple">
+    <div class="mdui-card-primary-title">
         <a role="heading" aria-level="1" class="u-url p-name mdui-text-color-theme-text" href="/tech/2008/12/15/">swfのパスを取得</a>
         <a class="p-author h-card" style="display:none" href="https://junka.net/tech">Junka</a>
         
@@ -613,37 +658,6 @@ dispatchEvent(new Event(CustomDispatcher.ACTION));
 </article>
 
     
-        <article class="h-entry mdui-card mdui-hoverable mdui-shadow-1 mdui-m-y-2" style="opacity: 1; border-radius: 4px"
->
-    
-    <div class="mdui-card-primary mdui-ripple">
-    <div class="mdui-card-primary-title">
-        <a role="heading" aria-level="1" class="u-url p-name mdui-text-color-theme-text" href="/tech/2008/10/6/">皆もすなる技術ブログといふものを</a>
-        <a class="p-author h-card" style="display:none" href="https://junka.net/tech">Junka</a>
-        
-    </div>
-    <div class="mdui-card-primary-subtitle mdui-typo">
-        <div> <a class="mdui-text-color-theme-text category-link" href="/tech/categories/info/">info</a></div>
-        <time class="dt-published" mdui-tooltip="{content:'投稿日：2008-10-13 05:41<br>編集日：2024-04-17 03:54'}" datetime="2008-10-13T08:41:18.000Z">2008-10-13</time>
-        
-        
-    </div>
-</div>
-
-    
-    
-    <div class="mdui-divider"></div>
-    <div class="mdui-card-content mdui-typo">
-        
-        <div class="p-summary" style="display:none"></div>
-        <main class="e-content"><p>われもしてみむとてするなり<br>あるお方の勧めにより、わたしも仕事などで得た技術をブログとして記録していくことにしました。<br><a href="/">順加の巣</a>のリニューアル構想のひとつに、複数ブログの連立というのがあって、そのうちのひとつのブログ、という位置づけにしようと考えているので、ブログタイトルやURLはいずれ変わります。<br>技術ブログ始めたいのにリニューアル作業はまだ進められないので、seesaaブログでフライングスタートした次第。<br>目的としては自分用のメモなので、他の人が見て面白いものにはならないと思います！</p>
-</main>
-        
-    </div>
-    
-</article>
-
-    
     
         <nav class="mdui-theme-layout-dark mdui-color-transparent mdui-row mdui-row-gapless mdui-m-b-2 mdui-m-x-0">
     <div class="mdui-col-xs-12 mdui-col-sm-6">
@@ -652,7 +666,8 @@ dispatchEvent(new Event(CustomDispatcher.ACTION));
         <i class="mdui-icon mdui-icon-left material-icons">arrow_back</i>前のページ</a>
     </div>
     <div class="mdui-col-xs-12 mdui-col-sm-6">
-        <a class="mdui-btn mdui-ripple mdui-float-right" rel="next" disabled>
+        <a class="mdui-btn mdui-ripple mdui-float-right" rel="next" href="/tech/archives/page/9/">
+        
         <i class="mdui-icon mdui-icon-right material-icons">arrow_forward</i>次のページ</a>
     </div>
 </nav>

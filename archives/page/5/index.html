@@ -145,6 +145,45 @@ pre{border: 1px solid #303030}
     
     <div class="mdui-card-primary mdui-ripple">
     <div class="mdui-card-primary-title">
+        <a role="heading" aria-level="1" class="u-url p-name mdui-text-color-theme-text" href="/tech/2009/05/46/">Security.allowDomain()</a>
+        <a class="p-author h-card" style="display:none" href="https://junka.net/tech">Junka</a>
+        
+    </div>
+    <div class="mdui-card-primary-subtitle mdui-typo">
+        <div> <a class="mdui-text-color-theme-text category-link" href="/tech/categories/AS3/">AS3</a>><a class="mdui-text-color-theme-text category-link" href="/tech/categories/%E3%83%A1%E3%83%A2/">メモ</a></div>
+        <time class="dt-published" mdui-tooltip="{content:'投稿日：2009-05-22 12:38<br>編集日：2024-04-17 03:54'}" datetime="2009-05-21T15:38:18.000Z">2009-05-22</time>
+        
+        
+        <span>-</span>
+        <span><a class="tag-none-link" href="/tech/tags/AS3/" rel="tag">AS3</a> <a class="tag-none-link" href="/tech/tags/Security/" rel="tag">Security</a> <a class="tag-none-link" href="/tech/tags/allowDomain/" rel="tag">allowDomain</a> <a class="tag-none-link" href="/tech/tags/%E3%83%A1%E3%83%A2/" rel="tag">メモ</a></span>
+        
+    </div>
+</div>
+
+    
+    
+    <div class="mdui-divider"></div>
+    <div class="mdui-card-content mdui-typo">
+        
+        <div class="p-summary" style="display:none"></div>
+        <main class="e-content"><p>今日ハマっていたことをメモだ。  </p>
+<p>swfから別ドメインにあるswfを読み込んだりする時に、Security.allowDomainメソッドを呼び出したりしますが、swf読み込み元と、読み込まれる側の両方に記述しておく必要があるということ。  </p>
+<p>あれ、両方？読み込まれる側だけ記述した場合のことを確認してなかった！明日確認しようっと。  </p>
+<p>あと、相対パスで読み込みswfのurlを記述した場合、swfから見た相対パスではなく、読み込み元が埋め込まれたhtmlから見た相対パスになるということ。  </p>
+<p>それから、同じドメインでも、絶対パスで書いたならやっぱりSecurity.allowDomainメソッドを呼ぶ必要があるということ。  </p>
+<p>落とし穴がいっぱいあったなぁ…</p>
+</main>
+        
+    </div>
+    
+</article>
+
+    
+        <article class="h-entry mdui-card mdui-hoverable mdui-shadow-1 mdui-m-y-2" style="opacity: 1; border-radius: 4px"
+>
+    
+    <div class="mdui-card-primary mdui-ripple">
+    <div class="mdui-card-primary-title">
         <a role="heading" aria-level="1" class="u-url p-name mdui-text-color-theme-text" href="/tech/2009/05/45/">あの子を解き放て</a>
         <a class="p-author h-card" style="display:none" href="https://junka.net/tech">Junka</a>
         
@@ -502,43 +541,6 @@ pre{border: 1px solid #303030}
 <p>ていうか、webサイトにそのように書いてあったのでひたすらソレかと思ったら、ソレは最後のセッションだけでした！<br>うん、さすがにひたすらライブコーディングは間が持たないと思いました！</p>
 <p>他にも、Flashだけじゃなくいろいろなインタラクティブ”スゴイ”コンテンツの数々のご紹介で大興奮でしたよー<br>自分の制作アイデアも刺激された！</p>
 <p>よーしわたしもがんばるぞー</p>
-</main>
-        
-    </div>
-    
-</article>
-
-    
-        <article class="h-entry mdui-card mdui-hoverable mdui-shadow-1 mdui-m-y-2" style="opacity: 1; border-radius: 4px"
->
-    
-    <div class="mdui-card-primary mdui-ripple">
-    <div class="mdui-card-primary-title">
-        <a role="heading" aria-level="1" class="u-url p-name mdui-text-color-theme-text" href="/tech/2009/03/36/">パイチャートを回転さす</a>
-        <a class="p-author h-card" style="display:none" href="https://junka.net/tech">Junka</a>
-        
-    </div>
-    <div class="mdui-card-primary-subtitle mdui-typo">
-        <div> <a class="mdui-text-color-theme-text category-link" href="/tech/categories/AS3/">AS3</a></div>
-        <time class="dt-published" mdui-tooltip="{content:'投稿日：2009-03-13 12:02<br>編集日：2024-04-16 12:44'}" datetime="2009-03-12T15:02:41.000Z">2009-03-13</time>
-        
-        
-        <span>-</span>
-        <span><a class="tag-none-link" href="/tech/tags/AS3/" rel="tag">AS3</a> <a class="tag-none-link" href="/tech/tags/%E3%83%A1%E3%83%A2/" rel="tag">メモ</a></span>
-        
-    </div>
-</div>
-
-    
-    
-    <div class="mdui-divider"></div>
-    <div class="mdui-card-content mdui-typo">
-        
-        <div class="p-summary" style="display:none"></div>
-        <main class="e-content"><p>お仕事で、円グラフを回転させながら表示させるアニメーションをAS3で書きました。</p>
-<p>扇が広がるような動きのアニメーション手法の定石は、マスクを使うという方法です。pie角が180度以上になったら分解して合成して…とまあややこしいけどそんな感じで(?)作っていたんですが、アニメーションにTweenerを使っていて、コレ回転方向を決めておくパラメータがわからなかったんですよー。</p>
-<p>しょうがないのでトランジションを使ったよ。</p>
-<p>という自分メモ。</p>
 </main>
         
     </div>

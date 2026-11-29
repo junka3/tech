@@ -145,6 +145,40 @@ pre{border: 1px solid #303030}
     
     <div class="mdui-card-primary mdui-ripple">
     <div class="mdui-card-primary-title">
+        <a role="heading" aria-level="1" class="u-url p-name mdui-text-color-theme-text" href="/tech/2026/11/252/">Hexoのtheme M でOGP画像を良い感じに設定する</a>
+        <a class="p-author h-card" style="display:none" href="https://junka.net/tech">Junka</a>
+        
+    </div>
+    <div class="mdui-card-primary-subtitle mdui-typo">
+        <div> <a class="mdui-text-color-theme-text category-link" href="/tech/categories/web-develop/">web-develop</a></div>
+        <time class="dt-published" mdui-tooltip="{content:'投稿日：2026-11-29 06:57<br>編集日：2026-11-29 07:02'}" datetime="2026-11-29T09:57:54.000Z">2026-11-29</time>
+        
+        
+        <span>-</span>
+        <span><a class="tag-none-link" href="/tech/tags/Hexo/" rel="tag">Hexo</a> <a class="tag-none-link" href="/tech/tags/ogp/" rel="tag">ogp</a></span>
+        
+    </div>
+</div>
+
+    
+    
+    <div class="mdui-divider"></div>
+    <div class="mdui-card-content mdui-typo">
+        
+            <main class="p-summary">当ブログでOGP画像を設定した時のメモ</main>
+            
+            <a class="mdui-btn mdui-btn-block mdui-ripple" href="/tech/2026/11/252/">続きを読む</a>
+        
+    </div>
+    
+</article>
+
+    
+        <article class="h-entry mdui-card mdui-hoverable mdui-shadow-1 mdui-m-y-2" style="opacity: 1; border-radius: 4px"
+>
+    
+    <div class="mdui-card-primary mdui-ripple">
+    <div class="mdui-card-primary-title">
         <a role="heading" aria-level="1" class="u-url p-name mdui-text-color-theme-text" href="/tech/2026/11/249/">publishコマンド時にidを自動生成したらどうか</a>
         <a class="p-author h-card" style="display:none" href="https://junka.net/tech">Junka</a>
         
@@ -508,47 +542,6 @@ Starting MySQL
 <p>軽くググったら設定ファイルを弄ると良いらしいよってことで、vimのノーマルモードで<br>:echo $VIM<br>と入力した時に出てくる場所のvimrcをいじってみようかな？とやってみたところ…  </p>
 <p>書き込み不可らしいよ？  </p>
 <p>sudoでやっても何してもだめだったので、もう少し調べてみたら、home直下に「.vimrc」を作ってそこに好き勝手に書き込めば良いそうなので、そうやって幸せになりましたとさ。めでたしめでたし。</p>
-</main>
-        
-    </div>
-    
-</article>
-
-    
-        <article class="h-entry mdui-card mdui-hoverable mdui-shadow-1 mdui-m-y-2" style="opacity: 1; border-radius: 4px"
->
-    
-    <div class="mdui-card-primary mdui-ripple">
-    <div class="mdui-card-primary-title">
-        <a role="heading" aria-level="1" class="u-url p-name mdui-text-color-theme-text" href="/tech/2014/02/205/">NSDictionaryの中身をfor..inで取り出す</a>
-        <a class="p-author h-card" style="display:none" href="https://junka.net/tech">Junka</a>
-        
-    </div>
-    <div class="mdui-card-primary-subtitle mdui-typo">
-        <div> <a class="mdui-text-color-theme-text category-link" href="/tech/categories/sm-app/">sm-app</a>><a class="mdui-text-color-theme-text category-link" href="/tech/categories/sm-app/iOS/">iOS</a>><a class="mdui-text-color-theme-text category-link" href="/tech/categories/%E3%83%A1%E3%83%A2/">メモ</a></div>
-        <time class="dt-published" mdui-tooltip="{content:'投稿日：2014-02-25 06:31<br>編集日：2024-04-17 03:54'}" datetime="2014-02-25T09:31:52.000Z">2014-02-25</time>
-        
-        
-        <span>-</span>
-        <span><a class="tag-none-link" href="/tech/tags/NSDictionary/" rel="tag">NSDictionary</a> <a class="tag-none-link" href="/tech/tags/for/" rel="tag">for</a> <a class="tag-none-link" href="/tech/tags/in/" rel="tag">in</a> <a class="tag-none-link" href="/tech/tags/objective-c/" rel="tag">objective-c</a> <a class="tag-none-link" href="/tech/tags/%E4%B8%AD%E8%BA%AB/" rel="tag">中身</a></span>
-        
-    </div>
-</div>
-
-    
-    
-    <div class="mdui-divider"></div>
-    <div class="mdui-card-content mdui-typo">
-        
-        <div class="p-summary" style="display:none"></div>
-        <main class="e-content"><p><a target="_blank" rel="noopener" href="http://qiita.com/happy_ryo/items/72195c9600d44d27c51f">こちらのサイトを参照</a>  </p>
-<p>NSDictionaryのメソッドkeyEnumeratorを使うらしい。  </p>
-<pre class="language-c" data-language="c"><code class="language-c">NSDictionary <span class="token operator">*</span>dictionary <span class="token operator">=</span> <span class="token punctuation">[</span>NSDictionary dictionaryWithObject<span class="token operator">:</span>@<span class="token string">"hoge"</span> forKey<span class="token operator">:</span>@<span class="token string">"fuga"</span><span class="token punctuation">]</span><span class="token punctuation">;</span>  
-<span class="token keyword">for</span> <span class="token punctuation">(</span>id key in <span class="token punctuation">[</span>dictionary keyEnumerator<span class="token punctuation">]</span><span class="token punctuation">)</span> <span class="token punctuation">&#123;</span>  
-<span class="token function">NSLog</span><span class="token punctuation">(</span>@<span class="token string">"Key:%@ Value:%@"</span><span class="token punctuation">,</span> key<span class="token punctuation">,</span> <span class="token punctuation">[</span>dictionary valueForKey<span class="token operator">:</span>key<span class="token punctuation">]</span><span class="token punctuation">)</span><span class="token punctuation">;</span>  
-<span class="token punctuation">&#125;</span>  </code></pre>
-<p>なんていうか<a target="_blank" rel="noopener" href="http://qiita.com/happy_ryo/items/72195c9600d44d27c51f">ネタ元サイト</a>に詳しく書いてあります。（白目）  </p>
-<p>cにはfor each文とか無いのかな。</p>
 </main>
         
     </div>
