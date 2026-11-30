@@ -145,6 +145,52 @@ pre{border: 1px solid #303030}
     
     <div class="mdui-card-primary mdui-ripple">
     <div class="mdui-card-primary-title">
+        <a role="heading" aria-level="1" class="u-url p-name mdui-text-color-theme-text" href="/tech/2009/09/57/">Kensington MouseWorksとトラックパッドドライバ</a>
+        <a class="p-author h-card" style="display:none" href="https://junka.net/tech">Junka</a>
+        
+    </div>
+    <div class="mdui-card-primary-subtitle mdui-typo">
+        <div> <a class="mdui-text-color-theme-text category-link" href="/tech/categories/%E3%83%A1%E3%83%A2/">メモ</a></div>
+        <time class="dt-published" mdui-tooltip="{content:'投稿日：2009-09-08 11:27<br>編集日：2024-04-17 03:54'}" datetime="2009-09-08T14:27:13.000Z">2009-09-08</time>
+        
+        
+        <span>-</span>
+        <span><a class="tag-none-link" href="/tech/tags/Kensington/" rel="tag">Kensington</a> <a class="tag-none-link" href="/tech/tags/MouseWorks/" rel="tag">MouseWorks</a> <a class="tag-none-link" href="/tech/tags/Windows/" rel="tag">Windows</a> <a class="tag-none-link" href="/tech/tags/%E3%83%88%E3%83%A9%E3%83%83%E3%82%AF/" rel="tag">トラック</a> <a class="tag-none-link" href="/tech/tags/%E3%83%88%E3%83%A9%E3%83%83%E3%82%AF%E3%83%91%E3%83%83%E3%83%89/" rel="tag">トラックパッド</a> <a class="tag-none-link" href="/tech/tags/%E3%83%89%E3%83%A9%E3%82%A4%E3%83%90/" rel="tag">ドライバ</a> <a class="tag-none-link" href="/tech/tags/%E3%83%91%E3%83%83%E3%83%89/" rel="tag">パッド</a> <a class="tag-none-link" href="/tech/tags/%E3%83%A1%E3%83%A2/" rel="tag">メモ</a></span>
+        
+    </div>
+</div>
+
+    
+    
+    <div class="mdui-divider"></div>
+    <div class="mdui-card-content mdui-typo">
+        
+        <div class="p-summary" style="display:none"></div>
+        <main class="e-content"><p>会社ではDELLのノートPCにディスプレイやらキーボードやらを繋いで使っているんですが、入社時に、使いたい周辺機器（マウスとか）があれば言ってください用意します！と言われたので、自宅のぱちょこん環境と近くしたーい、と思ってKensingtonトラックボールを会社でも使ってるんですよ。  </p>
+<p>で、なんだかわたしのPC、トラックパッドが使えないんだよねー、とかずっと思っていたんですけど、最近になってやっと、Kensington MouseWorks（トラックボールのドライバ）が原因であることがわかったのです。遅！！  </p>
+<p>どうやら、MouseWorksをインストールすると、それまでデフォルトで入ってたトラックパッドドライバが上書きされちゃうみたいで。  </p>
+<p>試行錯誤してみたところ…  </p>
+<ol>
+<li>デルのサイトからトラックパッドドライバのインストーラをゲットしておく</li>
+<li>MouseWorksをインストールする</li>
+<li>トラックパッドドライバをインストールする</li>
+</ol>
+<p>で、上手くいきました。  </p>
+<p>最初にインストーラをゲットしておくのは、なぜだか知らないけどMouseWorksがインストールされてると、トラックパッドドライバのインストーラがダウンロードできないからなのでした。  </p>
+<p>もしかしたら、MouseWorksのインストール時にトラックボールを挿した状態にしておけば↑こんな手順踏まなくても問題なかったかもしれないんだけど、今さらそれを検証するのはすごく面倒なので、謎のままにしておく！  </p>
+<p>以上今日もそんな自分用メモ。</p>
+</main>
+        
+    </div>
+    
+</article>
+
+    
+        <article class="h-entry mdui-card mdui-hoverable mdui-shadow-1 mdui-m-y-2" style="opacity: 1; border-radius: 4px"
+>
+    
+    <div class="mdui-card-primary mdui-ripple">
+    <div class="mdui-card-primary-title">
         <a role="heading" aria-level="1" class="u-url p-name mdui-text-color-theme-text" href="/tech/2009/08/56/">PostToTwitterの、設定</a>
         <a class="p-author h-card" style="display:none" href="https://junka.net/tech">Junka</a>
         
@@ -506,47 +552,6 @@ _tf.text&#x3D;&#39;ほげほげ&#39;;  </code></pre>
         <main class="e-content"><p>flash player 9書き出しの設定で、swfを読み込むswfを作って、読み込み先swfのstage.scaleModeプロパティをStageScaleMode.NO_SCALEにしていたら、読み込み元swfでもそれが適用されて、stageサイズを変更すればstageWidthやstageHeightプロパティも追従して変わるようになっていたんですよ。  </p>
 <p>それをflash player 10書き出しにしたら、読み込み元swfでもstage.scaleMode&#x3D;StageScaleMode.NO_SCALEを書かないと適用されなくて、ちょっとハマりそうになったよ。  </p>
 <p>そんな備忘録。</p>
-</main>
-        
-    </div>
-    
-</article>
-
-    
-        <article class="h-entry mdui-card mdui-hoverable mdui-shadow-1 mdui-m-y-2" style="opacity: 1; border-radius: 4px"
->
-    
-    <div class="mdui-card-primary mdui-ripple">
-    <div class="mdui-card-primary-title">
-        <a role="heading" aria-level="1" class="u-url p-name mdui-text-color-theme-text" href="/tech/2009/06/47/">Eye-FiからMTに写真をアップロード！？</a>
-        <a class="p-author h-card" style="display:none" href="https://junka.net/tech">Junka</a>
-        
-    </div>
-    <div class="mdui-card-primary-subtitle mdui-typo">
-        <div> <a class="mdui-text-color-theme-text category-link" href="/tech/categories/cms/">cms</a>><a class="mdui-text-color-theme-text category-link" href="/tech/categories/cms/MovableType/">MovableType</a>><a class="mdui-text-color-theme-text category-link" href="/tech/categories/%E3%83%A1%E3%83%A2/">メモ</a>><a class="mdui-text-color-theme-text category-link" href="/tech/categories/%E9%9B%91%E8%AB%87/">雑談</a></div>
-        <time class="dt-published" mdui-tooltip="{content:'投稿日：2009-06-01 12:03<br>編集日：2024-04-17 03:54'}" datetime="2009-05-31T15:03:34.000Z">2009-06-01</time>
-        
-        
-        <span>-</span>
-        <span><a class="tag-none-link" href="/tech/tags/Eye-Fi/" rel="tag">Eye-Fi</a> <a class="tag-none-link" href="/tech/tags/MT/" rel="tag">MT</a> <a class="tag-none-link" href="/tech/tags/MovableType/" rel="tag">MovableType</a> <a class="tag-none-link" href="/tech/tags/%E3%82%A2%E3%83%83%E3%83%97%E3%83%AD%E3%83%BC%E3%83%89/" rel="tag">アップロード</a> <a class="tag-none-link" href="/tech/tags/%E5%86%99%E7%9C%9F/" rel="tag">写真</a></span>
-        
-    </div>
-</div>
-
-    
-    
-    <div class="mdui-divider"></div>
-    <div class="mdui-card-content mdui-typo">
-        
-        <div class="p-summary" style="display:none"></div>
-        <main class="e-content"><p><a target="_blank" rel="noopener" href="http://www.eye.fi/jp/">Eye-Fi</a>というー、<a href="/blog/2009/05/910">無線LAN機能付きSDメモリーカードを買ったお話をしました</a>が、その後基本的な設定は済んで、撮った写真をぱちょこんにコピーする手間から解放される日々が始まりました。  </p>
-<p>さらについでに、ぱちょこんからMovable Typeに写真をアップロードする手間から解放される日々も始まりたい！ので、その設定をやろう！としているのだけど、うまくいきません。  </p>
-<p>Eye-Fiってば、いろいろなことがかなり簡単に設定できるようになっているみたいで、公式の「よくある質問」を見ても、設定できます。としか書かれてないし、検索してもMTにアップできるんよー、できたよーという話は出てくるけど、その詳しい方法が書かれているところが見つけられない！  </p>
-<p>いや、実際簡単っぽいんだけど。入力欄４つしかないんだけど。（管理画面URL&#x2F;サイトURL&#x2F;ユーザー名&#x2F;パスワード）  </p>
-<p>正しく入力してるつもりなんだけど、どんなにやっても「サービスにログインできません。ユーザー名とパスワードを確認してください」みたいなのが出る。何度も確認してますけど！！！！！  </p>
-<p>マルチブログだからダメなのかと思って、1個のブログしか編集権限を与えていないEye-Fi君専用アカウントまで作ったけどダメ。いったいなにがダメなんですか！！！！  </p>
-<p>だれかしりませんか。  </p>
-<p>と、ここで書いても誰も見てない気がするので意味無いんですけど。うわーん。</p>
 </main>
         
     </div>

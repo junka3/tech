@@ -145,6 +145,44 @@ pre{border: 1px solid #303030}
     
     <div class="mdui-card-primary mdui-ripple">
     <div class="mdui-card-primary-title">
+        <a role="heading" aria-level="1" class="u-url p-name mdui-text-color-theme-text" href="/tech/2008/10/7/">白米こんぶサポートシステム</a>
+        <a class="p-author h-card" style="display:none" href="https://junka.net/tech">Junka</a>
+        
+    </div>
+    <div class="mdui-card-primary-subtitle mdui-typo">
+        <div> <a class="mdui-text-color-theme-text category-link" href="/tech/categories/web-develop/">web-develop</a>><a class="mdui-text-color-theme-text category-link" href="/tech/categories/web-develop/perl/">perl</a></div>
+        <time class="dt-published" mdui-tooltip="{content:'投稿日：2008-10-13 06:05<br>編集日：2024-04-17 04:07'}" datetime="2008-10-13T09:05:48.000Z">2008-10-13</time>
+        
+        
+        <span>-</span>
+        <span><a class="tag-none-link" href="/tech/tags/perl/" rel="tag">perl</a> <a class="tag-none-link" href="/tech/tags/%E7%99%BD%E7%B1%B3%E3%81%93%E3%82%93%E3%81%B6%E3%81%95%E3%82%93/" rel="tag">白米こんぶさん</a></span>
+        
+    </div>
+</div>
+
+    
+    
+    <div class="mdui-divider"></div>
+    <div class="mdui-card-content mdui-typo">
+        
+        <div class="p-summary" style="display:none"></div>
+        <main class="e-content"><p>Flash-ActionScriptの技術ブログのつもりで始めた当ブログですが、いきなりperlの話題からスタートです。<br>現在開発中であり、ワンクリックアワードに出品予定の<a target="_blank" rel="noopener" href="http://dev.junka.net/1click_2008/">白米こんぶさん</a>。<br>未だβ版なのですが、β版たる最大の要因は読み込みxmlにあります。<br>レシピを<a target="_blank" rel="noopener" href="http://cookpad.com/">cookpad.com</a>から拾っているのですが、これを拾う為に<a target="_blank" rel="noopener" href="http://pipes.yahoo.com/pipes/">yahoo Pipes</a>を利用しています。<br>が、<br>そもそもcookpad.comは人気サイトで、みんなが献立を考える時間帯になると激重になってしまい、データが拾えなくなる場合があることがわかりました。<br>そこで、重くならない時間帯にxmlを保存して、別ファイルとして自分のサーバに置いておく（白米こんぶさんはそれを読み込む）という対策をとりました。<br>でも手動でxml保存するの、大変だべ？<br>というわけでcgiを使って、その作業を半自動化することにしました。<br><a target="_blank" rel="noopener" href="http://x68000.q-e-d.net/~68user/net/">こちら</a>のサンプルスクリプト（HTTPクライアント）を利用させていただきました。<br>改造ポイントはクエリによって読み書きファイルを制御する部分。  </p>
+<blockquote>
+<p>if ($ENV{‘QUERY_STRING’}) {<br>#クエリを解析して読み書きファイルを確定<br>my @list &#x3D; split(&#x2F;&#x3D;&#x2F;,$ENV{‘QUERY_STRING’});<br>$acs_category &#x3D; eval “$acs_$list[1]”;<br>$logfile &#x3D; eval “$logfile_$list[1]”;<br>#実行<br>&request;<br>}</p>
+</blockquote>
+<p>順加はeval関数を覚えた！<br>あとは読み込んだページ情報を表示せずに外部ログに書き込む処理を施せば完成。<br>思ったより簡単でした。これでいつでもxmlファイルを更新できます。</p>
+</main>
+        
+    </div>
+    
+</article>
+
+    
+        <article class="h-entry mdui-card mdui-hoverable mdui-shadow-1 mdui-m-y-2" style="opacity: 1; border-radius: 4px"
+>
+    
+    <div class="mdui-card-primary mdui-ripple">
+    <div class="mdui-card-primary-title">
         <a role="heading" aria-level="1" class="u-url p-name mdui-text-color-theme-text" href="/tech/2008/10/6/">皆もすなる技術ブログといふものを</a>
         <a class="p-author h-card" style="display:none" href="https://junka.net/tech">Junka</a>
         
