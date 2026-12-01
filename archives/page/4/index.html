@@ -34,6 +34,8 @@
 
 <meta name="theme-color" content="#3F51B5">
 
+    
+    
 
 <style>
     html,body{scroll-behavior:smooth;min-height:100vh}
@@ -65,7 +67,9 @@ pre{border: 1px solid #303030}
 <meta property="article:author" content="Junka">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://junka.net/tech/assets/images/sns_card_tech.png">
-<meta name="generator" content="Hexo 7.1.1"></head>
+<meta name="generator" content="Hexo 7.3.0"><link rel="alternate" href="/tech/atom.xml" title="なんでもやりたい" type="application/atom+xml">
+<link rel="alternate" href="/tech/rss2.xml" title="なんでもやりたい" type="application/rss+xml">
+</head>
 
 <body class="mdui-theme-primary-cyan mdui-theme-accent-light-green mdui-appbar-with-toolbar mdui-drawer-body-left">
     <div class="mdui-theme-layout-dark">
@@ -150,12 +154,92 @@ pre{border: 1px solid #303030}
     
     <div class="mdui-card-primary mdui-ripple">
     <div class="mdui-card-primary-title">
+        <a role="heading" aria-level="1" class="u-url p-name mdui-text-color-theme-text" href="/tech/2009/11/60/">配列をランダムに並べ替えるメソッド</a>
+        <a class="p-author h-card" style="display:none" href="https://junka.net/tech">Junka</a>
+        
+    </div>
+    <div class="mdui-card-primary-subtitle mdui-typo">
+    
+        <div class="mdui-text-color-theme-text category">
+            
+                <a href="/tech/categories/AS3/">AS3</a>
+            
+                <a href="/tech/categories/Flash/">Flash</a>
+            
+        </div>
+    
+        <time class="dt-published" mdui-tooltip="{content:'投稿日：2009-11-10 11:21<br>編集日：2024-04-17 03:54'}" datetime="2009-11-10T14:21:50.000Z">2009-11-10</time>
+        
+        
+        <span>-</span>
+        <span><a class="tag-none-link" href="/tech/tags/AS3/" rel="tag">AS3</a> <a class="tag-none-link" href="/tech/tags/Array/" rel="tag">Array</a> <a class="tag-none-link" href="/tech/tags/Math/" rel="tag">Math</a> <a class="tag-none-link" href="/tech/tags/source/" rel="tag">source</a> <a class="tag-none-link" href="/tech/tags/%E3%83%A1%E3%82%BD%E3%83%83%E3%83%89/" rel="tag">メソッド</a> <a class="tag-none-link" href="/tech/tags/%E3%83%A9%E3%83%B3%E3%83%80%E3%83%A0/" rel="tag">ランダム</a> <a class="tag-none-link" href="/tech/tags/%E9%85%8D%E5%88%97/" rel="tag">配列</a></span>
+        
+    </div>
+</div>
+
+    
+    
+    <div class="mdui-divider"></div>
+    <div class="mdui-card-content mdui-typo">
+        
+        <div class="p-summary" style="display:none"></div>
+        <main class="e-content"><p><a target="_blank" rel="noopener" href="http://pon.junka.net/">ぐるぐるポン</a>で、配列をランダムに並べ替えて連結、ということをやってるのですが、そもそもASに配列をランダムに並べ替えるメソッドが無いので、自作する しかないんですよね。  </p>
+<p>ググれば出てきたかもしれないんですが、難しいことでもないので、探すより早いと思って自分で考えて作りました。  </p>
+<p>最初はこうだったんだけど  </p>
+<pre class="language-as3" data-language="as3"><code class="language-as3">function shuffleArray(arr:Array):Array &#123;  
+var retArr:Array &#x3D; new Array();  
+while (arr.length &gt; 0) &#123;  
+retArr.push(arr.splice(Math.floor(Math.random() * arr.length), 1).toString());  
+&#125;  
+return retArr;  
+&#125;  </code></pre>
+<p>これだと配列の要素が全部Stringになっちゃうんで<br>こうしました  </p>
+<pre class="language-as3" data-language="as3"><code class="language-as3">function shuffleArray(arr:Array):Array &#123;  
+var shArr:Array&#x3D;new Array();  
+for (var i:uint&#x3D;0; i&lt;arr.length; i++) &#123;  
+var tempObj:Object&#x3D;new Object();  
+tempObj.val&#x3D;arr[i];  
+tempObj.key&#x3D;Math.random();  
+shArr.push(tempObj);  
+tempObj&#x3D;null;  
+&#125;  
+shArr.sortOn(&#39;key&#39;,Array.NUMERIC);  
+var retArr:Array&#x3D;new Array();  
+for (var j:uint&#x3D;0; j&lt;shArr.length; j++) &#123;  
+retArr.push(shArr[j].val);  
+&#125;  
+shArr&#x3D;null;  
+return retArr;  
+&#125;  </code></pre>
+<p>よろしくどうぞ☆</p>
+</main>
+        
+
+        
+
+        
+    </div>
+    
+</article>
+
+    
+        <article class="h-entry mdui-card mdui-hoverable mdui-shadow-1 mdui-m-y-2" style="opacity: 1; border-radius: 4px"
+>
+    
+    <div class="mdui-card-primary mdui-ripple">
+    <div class="mdui-card-primary-title">
         <a role="heading" aria-level="1" class="u-url p-name mdui-text-color-theme-text" href="/tech/2009/11/59/">iPhotoのサムネイルの様子がおかしい時は</a>
         <a class="p-author h-card" style="display:none" href="https://junka.net/tech">Junka</a>
         
     </div>
     <div class="mdui-card-primary-subtitle mdui-typo">
-        <div> <a class="mdui-text-color-theme-text category-link" href="/tech/categories/%E3%83%A1%E3%83%A2/">メモ</a></div>
+    
+        <div class="mdui-text-color-theme-text category">
+            
+                <a href="/tech/categories/%E3%83%A1%E3%83%A2/">メモ</a>
+            
+        </div>
+    
         <time class="dt-published" mdui-tooltip="{content:'投稿日：2009-11-01 09:26<br>編集日：2024-04-17 03:54'}" datetime="2009-11-01T12:26:28.000Z">2009-11-01</time>
         
         
@@ -202,7 +286,13 @@ pre{border: 1px solid #303030}
         
     </div>
     <div class="mdui-card-primary-subtitle mdui-typo">
-        <div> <a class="mdui-text-color-theme-text category-link" href="/tech/categories/%E9%9B%91%E8%AB%87/">雑談</a></div>
+    
+        <div class="mdui-text-color-theme-text category">
+            
+                <a href="/tech/categories/%E9%9B%91%E8%AB%87/">雑談</a>
+            
+        </div>
+    
         <time class="dt-published" mdui-tooltip="{content:'投稿日：2009-10-17 02:16<br>編集日：2024-04-17 03:54'}" datetime="2009-10-16T17:16:50.000Z">2009-10-17</time>
         
         
@@ -245,7 +335,13 @@ pre{border: 1px solid #303030}
         
     </div>
     <div class="mdui-card-primary-subtitle mdui-typo">
-        <div> <a class="mdui-text-color-theme-text category-link" href="/tech/categories/%E3%83%A1%E3%83%A2/">メモ</a></div>
+    
+        <div class="mdui-text-color-theme-text category">
+            
+                <a href="/tech/categories/%E3%83%A1%E3%83%A2/">メモ</a>
+            
+        </div>
+    
         <time class="dt-published" mdui-tooltip="{content:'投稿日：2009-09-08 11:27<br>編集日：2024-04-17 03:54'}" datetime="2009-09-08T14:27:13.000Z">2009-09-08</time>
         
         
@@ -295,7 +391,15 @@ pre{border: 1px solid #303030}
         
     </div>
     <div class="mdui-card-primary-subtitle mdui-typo">
-        <div> <a class="mdui-text-color-theme-text category-link" href="/tech/categories/cms/">cms</a>><a class="mdui-text-color-theme-text category-link" href="/tech/categories/cms/MovableType/">MovableType</a></div>
+    
+        <div class="mdui-text-color-theme-text category">
+            
+                <a href="/tech/categories/cms/">cms</a>
+            
+                <a href="/tech/categories/cms/MovableType/">MovableType</a>
+            
+        </div>
+    
         <time class="dt-published" mdui-tooltip="{content:'投稿日：2009-08-22 01:29<br>編集日：2024-04-17 03:54'}" datetime="2009-08-21T16:29:20.000Z">2009-08-22</time>
         
         
@@ -336,7 +440,15 @@ pre{border: 1px solid #303030}
         
     </div>
     <div class="mdui-card-primary-subtitle mdui-typo">
-        <div> <a class="mdui-text-color-theme-text category-link" href="/tech/categories/cms/">cms</a>><a class="mdui-text-color-theme-text category-link" href="/tech/categories/cms/MovableType/">MovableType</a></div>
+    
+        <div class="mdui-text-color-theme-text category">
+            
+                <a href="/tech/categories/cms/">cms</a>
+            
+                <a href="/tech/categories/cms/MovableType/">MovableType</a>
+            
+        </div>
+    
         <time class="dt-published" mdui-tooltip="{content:'投稿日：2009-08-21 02:55<br>編集日：2024-04-17 03:54'}" datetime="2009-08-21T05:55:33.000Z">2009-08-21</time>
         
         
@@ -379,7 +491,15 @@ pre{border: 1px solid #303030}
         
     </div>
     <div class="mdui-card-primary-subtitle mdui-typo">
-        <div> <a class="mdui-text-color-theme-text category-link" href="/tech/categories/AS3/">AS3</a>><a class="mdui-text-color-theme-text category-link" href="/tech/categories/%E3%83%A1%E3%83%A2/">メモ</a></div>
+    
+        <div class="mdui-text-color-theme-text category">
+            
+                <a href="/tech/categories/AS3/">AS3</a>
+            
+                <a href="/tech/categories/%E3%83%A1%E3%83%A2/">メモ</a>
+            
+        </div>
+    
         <time class="dt-published" mdui-tooltip="{content:'投稿日：2009-08-06 12:09<br>編集日：2024-04-17 03:54'}" datetime="2009-08-05T15:09:15.000Z">2009-08-06</time>
         
         
@@ -422,7 +542,15 @@ pre{border: 1px solid #303030}
         
     </div>
     <div class="mdui-card-primary-subtitle mdui-typo">
-        <div> <a class="mdui-text-color-theme-text category-link" href="/tech/categories/AS3/">AS3</a>><a class="mdui-text-color-theme-text category-link" href="/tech/categories/%E3%83%A1%E3%83%A2/">メモ</a></div>
+    
+        <div class="mdui-text-color-theme-text category">
+            
+                <a href="/tech/categories/AS3/">AS3</a>
+            
+                <a href="/tech/categories/%E3%83%A1%E3%83%A2/">メモ</a>
+            
+        </div>
+    
         <time class="dt-published" mdui-tooltip="{content:'投稿日：2009-07-31 01:23<br>編集日：2024-04-17 03:54'}" datetime="2009-07-30T16:23:38.000Z">2009-07-31</time>
         
         
@@ -469,7 +597,13 @@ pre{border: 1px solid #303030}
         
     </div>
     <div class="mdui-card-primary-subtitle mdui-typo">
-        <div> <a class="mdui-text-color-theme-text category-link" href="/tech/categories/web%E3%83%87%E3%82%B6%E3%82%A4%E3%83%B3/">webデザイン</a></div>
+    
+        <div class="mdui-text-color-theme-text category">
+            
+                <a href="/tech/categories/web%E3%83%87%E3%82%B6%E3%82%A4%E3%83%B3/">webデザイン</a>
+            
+        </div>
+    
         <time class="dt-published" mdui-tooltip="{content:'投稿日：2009-07-25 12:19<br>編集日：2024-04-17 03:54'}" datetime="2009-07-24T15:19:26.000Z">2009-07-25</time>
         
         
@@ -514,7 +648,15 @@ pre{border: 1px solid #303030}
         
     </div>
     <div class="mdui-card-primary-subtitle mdui-typo">
-        <div> <a class="mdui-text-color-theme-text category-link" href="/tech/categories/AS3/">AS3</a>><a class="mdui-text-color-theme-text category-link" href="/tech/categories/%E3%83%A1%E3%83%A2/">メモ</a></div>
+    
+        <div class="mdui-text-color-theme-text category">
+            
+                <a href="/tech/categories/AS3/">AS3</a>
+            
+                <a href="/tech/categories/%E3%83%A1%E3%83%A2/">メモ</a>
+            
+        </div>
+    
         <time class="dt-published" mdui-tooltip="{content:'投稿日：2009-07-17 12:58<br>編集日：2024-04-17 03:54'}" datetime="2009-07-16T15:58:37.000Z">2009-07-17</time>
         
         
@@ -554,49 +696,6 @@ _tf.autoSize&#x3D;TextFieldAutoSize.LEFT;
 _tf.text&#x3D;&#39;ほげほげ&#39;;  </code></pre>
 <p>〜以下略〜  </p>
 <p>普通にこうしてあげれば、あとはコマンドで色々やっても大丈夫でした。</p>
-</main>
-        
-
-        
-
-        
-    </div>
-    
-</article>
-
-    
-        <article class="h-entry mdui-card mdui-hoverable mdui-shadow-1 mdui-m-y-2" style="opacity: 1; border-radius: 4px"
->
-    
-    <div class="mdui-card-primary mdui-ripple">
-    <div class="mdui-card-primary-title">
-        <a role="heading" aria-level="1" class="u-url p-name mdui-text-color-theme-text" href="/tech/2009/07/50/">CastImageLoaderをリサイズ</a>
-        <a class="p-author h-card" style="display:none" href="https://junka.net/tech">Junka</a>
-        
-    </div>
-    <div class="mdui-card-primary-subtitle mdui-typo">
-        <div> <a class="mdui-text-color-theme-text category-link" href="/tech/categories/AS3/">AS3</a>><a class="mdui-text-color-theme-text category-link" href="/tech/categories/%E3%83%A1%E3%83%A2/">メモ</a></div>
-        <time class="dt-published" mdui-tooltip="{content:'投稿日：2009-07-16 01:48<br>編集日：2024-04-17 03:54'}" datetime="2009-07-15T16:48:49.000Z">2009-07-16</time>
-        
-        
-        <span>-</span>
-        <span><a class="tag-none-link" href="/tech/tags/CastImageLoader/" rel="tag">CastImageLoader</a> <a class="tag-none-link" href="/tech/tags/Progression/" rel="tag">Progression</a> <a class="tag-none-link" href="/tech/tags/%E3%83%AA%E3%82%B5%E3%82%A4%E3%82%BA/" rel="tag">リサイズ</a></span>
-        
-    </div>
-</div>
-
-    
-    
-    <div class="mdui-divider"></div>
-    <div class="mdui-card-content mdui-typo">
-        
-        <div class="p-summary" style="display:none"></div>
-        <main class="e-content"><p><a target="_blank" rel="noopener" href="http://progression.jp/ja/">Progression</a>を猛烈に勉強しながら手探り開発とゆー、ちょっとあぶなっかしい順加です。  </p>
-<p>忘れないうちにメモなんですが、CastImageLoaderクラスを使って読み込んだ画像をリサイズしようとしても元のサイズのままということがあり、ハマりました。  </p>
-<p><a target="_blank" rel="noopener" href="http://flabaka.com/blog/?p=306">flabakaさん</a>とか参考にしたんですけどね。  </p>
-<p>ratioをtrueにしてwidth,height設定しても反映されなくて、そもそも読み込んだイメージのプロパティをwidth,heightでは取得できなくて。<br>でもscaleX,scaleYでならリサイズできるとゆー…。  </p>
-<p>結局どうしたかというと、addChildしたあとに、getRectしてRectangleのプロパティからwidth,heightを取得、リサイズしたいscaleX,scaleYを割り出して設定…っという回りくどいことをしてようやくうまくいきましたorz  </p>
-<p>なんだったんでしょうね。</p>
 </main>
         
 

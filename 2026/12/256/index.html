@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="ja" >
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-X1EME8NGYR"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-X1EME8NGYR');
+</script>
+    <meta charset="utf-8">
+<meta name="renderer" content="webkit">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5">
+
+
+    <link rel="dns-prefetch" //cdn.jsdelivr.net>
+
+
+
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/mdui@1.0.2/dist/css/mdui.min.css">
+
+
+
+    
+<link rel="stylesheet" href="/tech/css/prism-m.css">
+
+    
+
+
+
+<link rel="icon shortcut" href="/assets/images/favicon.ico">
+
+<meta name="theme-color" content="#3F51B5">
+
+    
+    
+
+<style>
+    html,body{scroll-behavior:smooth;min-height:100vh}
+    blockquote>strong>a{word-break:break-all}
+    .mdui-hoverable:hover,.mdui-hoverable:focus{-webkit-box-shadow:0 5px 5px -3px rgba(0,0,0,.2),0 8px 10px 1px rgba(0,0,0,.14),0 3px 14px 2px rgba(0,0,0,.12) !important;box-shadow:0 5px 5px -3px rgba(0,0,0,.2),0 8px 10px 1px rgba(0,0,0,.14),0 3px 14px 2px rgba(0,0,0,.12) !important;}
+    .mdui-card-primary-title a{text-decoration:none !important}
+    .page-number{display:none !important}
+    .mdui-container-fluid{transition:opacity .4s}
+    
+        body{background-color: #303030}
+pre{border: 1px solid #303030}
+.mdui-list-item-avatar{background-color: #fff}
+
+    
+</style>
+
+    
+    <title>RSSフィードとサイトマップを作ろう | なんでもやりたい</title>
+    <link rel="canonical" href="https://junka.net/tech/tech/2026/12/256/">
+
+
+
+<meta name="description" content="Hexoにおける、RSSフィードとサイトマップの設定方法のメモ。今まで無かったのが不思議。">
+<meta property="og:type" content="article">
+<meta property="og:title" content="RSSフィードとサイトマップを作ろう">
+<meta property="og:url" content="https://junka.net/tech/2026/12/256/index.html">
+<meta property="og:site_name" content="なんでもやりたい">
+<meta property="og:description" content="Hexoにおける、RSSフィードとサイトマップの設定方法のメモ。今まで無かったのが不思議。">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:image" content="https://junka.net/tech/assets/images/sns_card_tech.png">
+<meta property="article:published_time" content="2026-12-01T23:36:55.000Z">
+<meta property="article:modified_time" content="2026-12-01T23:56:27.377Z">
+<meta property="article:author" content="Junka">
+<meta property="article:tag" content="Hexo">
+<meta property="article:tag" content="RSS Feed">
+<meta property="article:tag" content="Sitemap">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://junka.net/tech/assets/images/sns_card_tech.png">
+<meta name="generator" content="Hexo 7.3.0"><link rel="alternate" href="/tech/atom.xml" title="なんでもやりたい" type="application/atom+xml">
+<link rel="alternate" href="/tech/rss2.xml" title="なんでもやりたい" type="application/rss+xml">
+</head>
+
+<body class="mdui-theme-primary-cyan mdui-theme-accent-light-green mdui-appbar-with-toolbar mdui-drawer-body-left">
+    <div class="mdui-theme-layout-dark">
+    <header id="appbar" class="mdui-appbar mdui-appbar-fixed mdui-shadow-0 mdui-appbar-scroll-hide">
+    <div class="mdui-toolbar">
+        <button mdui-drawer="{target: '.mdui-drawer'}" class="mdui-btn mdui-btn-icon mdui-ripple"><i class="mdui-icon material-icons">menu</i></button>
+        <a href="/tech/" class="mdui-typo-title">なんでもやりたい</a>
+        <div class="mdui-toolbar-spacer"></div>
+        
+        <a href="/tech/search/" class="mdui-btn mdui-btn-icon mdui-ripple"><i class="mdui-icon material-icons">search</i></a>
+        
+    </div>
+</header>
+    
+        <aside class="mdui-drawer">
+    <nav class="mdui-list" mdui-collapse="{accordion: true}">
+        <a href="https://junka.net/" class="mdui-list-item mdui-ripple h-card">
+            <div class="mdui-list-item-avatar">
+                
+                <img alt="Junka" class="u-photo" src="/assets/images/avatar.png" />
+                
+            </div>
+            <div class="mdui-list-item-content p-name">Junka</div>
+            <span style="display:none" class="u-url u-uid">https://junka.net/tech</span>
+        </a>
+        <div class="mdui-divider"></div>
+        
+        <a href="/tech/" class="mdui-list-item mdui-ripple">
+            <i class="mdui-list-item-icon mdui-icon material-icons">home</i>
+            <div class="mdui-list-item-content">ホーム</div>
+        </a>
+        
+        <div class="mdui-collapse-item">
+            <div class="mdui-collapse-item-header mdui-list-item mdui-ripple">
+                <i class="mdui-list-item-icon mdui-icon material-icons">inbox</i>
+                <div class="mdui-list-item-content">アーカイブ</div>
+                <i class="mdui-collapse-item-arrow mdui-icon material-icons">keyboard_arrow_down</i>
+            </div>
+            <div class="mdui-collapse-item-body mdui-list mdui-list-dense">
+                <a class="mdui-list-item mdui-ripple m-link" href="/tech/archives/2026/12/">12月 2026</a><a class="mdui-list-item mdui-ripple m-link" href="/tech/archives/2026/11/">11月 2026</a><a class="mdui-list-item mdui-ripple m-link" href="/tech/archives/2024/04/">4月 2024</a><a class="mdui-list-item mdui-ripple m-link" href="/tech/archives/2018/03/">3月 2018</a><a class="mdui-list-item mdui-ripple m-link" href="/tech/archives/2018/02/">2月 2018</a><a class="mdui-list-item mdui-ripple m-link" href="/tech/archives/2017/04/">4月 2017</a><a class="mdui-list-item mdui-ripple m-link" href="/tech/archives/2014/02/">2月 2014</a><a class="mdui-list-item mdui-ripple m-link" href="/tech/archives/2014/01/">1月 2014</a><a class="mdui-list-item mdui-ripple m-link" href="/tech/archives/2011/03/">3月 2011</a><a class="mdui-list-item mdui-ripple m-link" href="/tech/archives/2010/11/">11月 2010</a><a class="mdui-list-item mdui-ripple m-link" href="/tech/archives/2010/10/">10月 2010</a><a class="mdui-list-item mdui-ripple m-link" href="/tech/archives/2010/08/">8月 2010</a><a class="mdui-list-item mdui-ripple m-link" href="/tech/archives/2009/11/">11月 2009</a><a class="mdui-list-item mdui-ripple m-link" href="/tech/archives/2009/10/">10月 2009</a><a class="mdui-list-item mdui-ripple m-link" href="/tech/archives/2009/09/">9月 2009</a><a class="mdui-list-item mdui-ripple m-link" href="/tech/archives/2009/08/">8月 2009</a><a class="mdui-list-item mdui-ripple m-link" href="/tech/archives/2009/07/">7月 2009</a><a class="mdui-list-item mdui-ripple m-link" href="/tech/archives/2009/06/">6月 2009</a><a class="mdui-list-item mdui-ripple m-link" href="/tech/archives/2009/05/">5月 2009</a><a class="mdui-list-item mdui-ripple m-link" href="/tech/archives/2009/04/">4月 2009</a><a class="mdui-list-item mdui-ripple m-link" href="/tech/archives/2009/03/">3月 2009</a><a class="mdui-list-item mdui-ripple m-link" href="/tech/archives/2009/02/">2月 2009</a><a class="mdui-list-item mdui-ripple m-link" href="/tech/archives/2009/01/">1月 2009</a><a class="mdui-list-item mdui-ripple m-link" href="/tech/archives/2008/12/">12月 2008</a><a class="mdui-list-item mdui-ripple m-link" href="/tech/archives/2008/11/">11月 2008</a><a class="mdui-list-item mdui-ripple m-link" href="/tech/archives/2008/10/">10月 2008</a>
+            </div>
+        </div>
+        
+        <div class="mdui-collapse-item">
+            <div class="mdui-collapse-item-header mdui-list-item mdui-ripple">
+                <i class="mdui-list-item-icon mdui-icon material-icons">apps</i>
+                <div class="mdui-list-item-content">カテゴリ</div>
+                <i class="mdui-collapse-item-arrow mdui-icon material-icons">keyboard_arrow_down</i>
+            </div>
+            <div class="mdui-collapse-item-body mdui-list mdui-list-dense">
+                <a class="mdui-list-item mdui-ripple m-link" href="/tech/categories/AS2/">AS2</a><a class="mdui-list-item mdui-ripple m-link" href="/tech/categories/AS3/">AS3</a><a class="mdui-list-item mdui-ripple m-link" href="/tech/categories/CMS/">CMS</a><a class="mdui-list-item mdui-ripple m-link" href="/tech/categories/Flash/">Flash</a><a class="mdui-list-item mdui-ripple m-link" href="/tech/categories/JavaScript/">JavaScript</a><a class="mdui-list-item mdui-ripple m-link" href="/tech/categories/cms/">cms</a><a class="mdui-list-item mdui-ripple m-link" href="/tech/categories/cms/MovableType/">MovableType</a><a class="mdui-list-item mdui-ripple m-link" href="/tech/categories/cms/WordPress/">WordPress</a><a class="mdui-list-item mdui-ripple m-link" href="/tech/categories/info/">info</a><a class="mdui-list-item mdui-ripple m-link" href="/tech/categories/sm-app/">sm-app</a><a class="mdui-list-item mdui-ripple m-link" href="/tech/categories/sm-app/iOS/">iOS</a><a class="mdui-list-item mdui-ripple m-link" href="/tech/categories/web-develop/">web-develop</a><a class="mdui-list-item mdui-ripple m-link" href="/tech/categories/web-develop/perl/">perl</a><a class="mdui-list-item mdui-ripple m-link" href="/tech/categories/web%E3%83%87%E3%82%B6%E3%82%A4%E3%83%B3/">webデザイン</a><a class="mdui-list-item mdui-ripple m-link" href="/tech/categories/%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88/">イベント</a><a class="mdui-list-item mdui-ripple m-link" href="/tech/categories/%E3%83%91%E3%82%BD%E3%82%B3%E3%83%B3%E7%92%B0%E5%A2%83/">パソコン環境</a><a class="mdui-list-item mdui-ripple m-link" href="/tech/categories/%E3%83%A1%E3%83%A2/">メモ</a><a class="mdui-list-item mdui-ripple m-link" href="/tech/categories/%E9%9B%91%E8%AB%87/">雑談</a>
+            </div>
+        </div>
+        
+    </nav>
+
+    
+        
+
+        
+        <div class="mdui-divider"></div>
+        <div class="mdui-subheader mdui-text-color-theme-secondary">目次</div>
+        <div class="drawer-toc mdui-typo">
+            <ol class="drawer-toc-list"><li class="drawer-toc-list-item drawer-toc-list-level-2"><a class="drawer-toc-list-link" href="#Hexo%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E3%80%81RSS%E3%83%95%E3%82%A3%E3%83%BC%E3%83%89%E8%BF%BD%E5%8A%A0%E6%96%B9%E6%B3%95"><span class="drawer-toc-list-text">Hexoにおける、RSSフィード追加方法</span></a><ol class="drawer-toc-list-child"><li class="drawer-toc-list-item drawer-toc-list-level-3"><a class="drawer-toc-list-link" href="#head%E5%86%85%E8%A8%98%E8%BF%B0"><span class="drawer-toc-list-text">head内記述</span></a></li><li class="drawer-toc-list-item drawer-toc-list-level-3"><a class="drawer-toc-list-link" href="#%E3%83%86%E3%83%BC%E3%83%9E%E3%80%8CCards%E3%80%8D%E3%81%AE%E5%A0%B4%E5%90%88"><span class="drawer-toc-list-text">テーマ「Cards」の場合</span></a></li><li class="drawer-toc-list-item drawer-toc-list-level-3"><a class="drawer-toc-list-link" href="#%E3%83%86%E3%83%BC%E3%83%9E%E3%80%8CM%E3%80%8D%E3%81%AE%E5%A0%B4%E5%90%88"><span class="drawer-toc-list-text">テーマ「M」の場合</span></a></li></ol></li><li class="drawer-toc-list-item drawer-toc-list-level-2"><a class="drawer-toc-list-link" href="#%E3%81%A4%E3%81%84%E3%81%A7%E3%81%AB%E3%82%B5%E3%82%A4%E3%83%88%E3%83%9E%E3%83%83%E3%83%97%E3%82%82%E4%BD%9C%E3%82%8D%E3%81%86"><span class="drawer-toc-list-text">ついでにサイトマップも作ろう</span></a><ol class="drawer-toc-list-child"><li class="drawer-toc-list-item drawer-toc-list-level-3"><a class="drawer-toc-list-link" href="#robots-txt%E3%82%82%E3%81%82%E3%81%A3%E3%81%9F%E6%96%B9%E3%81%8C%E8%89%AF%E3%81%84"><span class="drawer-toc-list-text">robots.txtもあった方が良い</span></a></li></ol></li></ol>
+        </div>
+        <style>
+.drawer-toc-list {
+  padding-left: 1.2em !important;
+}
+
+.drawer-toc {
+  padding: 0 16px 12px;
+  font-size: 13px;
+}
+
+.drawer-toc ul {
+  padding-left: 16px;
+  margin: 0;
+  list-style: none;
+}
+
+.drawer-toc li {
+  margin: 6px 0;
+  list-style: none;
+}
+
+.drawer-toc a {
+  display: block;
+  text-decoration: none;
+  line-height: 1.5;
+}
+        </style>
+        
+    
+
+    <div class="mdui-divider"></div>
+    <footer class="mdui-m-l-2 mdui-m-t-1 mdui-typo mdui-text-color-theme-disabled">
+        <p class="mdui-m-b-0">
+            other sites..<br>
+            - <a href="/" style="opacity:.54">順加の巣</a><br>
+            - <a href="/games/" style="opacity:.54">2コン</a><br>
+        </p>
+        <p class="mdui-m-b-0">
+            
+            ©
+            2026 Junka<br>
+            
+    </footer>
+</aside>
+
+    
+    </div>
+    <div class="mdui-container-fluid mdui-theme-layout-dark mdui-center" style="max-width:1280px">
+        <article class="h-entry mdui-card mdui-hoverable mdui-shadow-1 mdui-m-y-2" style="opacity: 1; border-radius: 4px"
+>
+    
+    <div class="mdui-card-primary mdui-ripple">
+    <div class="mdui-card-primary-title">
+        <a role="heading" aria-level="1" class="u-url p-name mdui-text-color-theme-text" >RSSフィードとサイトマップを作ろう</a>
+        <a class="p-author h-card" style="display:none" href="https://junka.net/tech">Junka</a>
+        
+    </div>
+    <div class="mdui-card-primary-subtitle mdui-typo">
+    
+        <div class="mdui-text-color-theme-text category">
+            
+                <a href="/tech/categories/web-develop/">web-develop</a>
+            
+        </div>
+    
+        <time class="dt-published" mdui-tooltip="{content:'投稿日：2026-12-02 08:36<br>編集日：2026-12-02 08:56'}" datetime="2026-12-01T23:36:55.000Z">2026-12-02</time>
+        
+        
+        <span>-</span>
+        <span><a class="tag-none-link" href="/tech/tags/Hexo/" rel="tag">Hexo</a> <a class="tag-none-link" href="/tech/tags/RSS-Feed/" rel="tag">RSS Feed</a> <a class="tag-none-link" href="/tech/tags/Sitemap/" rel="tag">Sitemap</a></span>
+        
+    </div>
+</div>
+
+    
+    
+    <div class="mdui-divider"></div>
+    <div class="mdui-card-content mdui-typo">
+        
+        <div class="p-summary" style="display:none">Hexoにおける、RSSフィードとサイトマップの設定方法のメモ。今まで無かったのが不思議。</div>
+        <main class="e-content"><h2 id="Hexoにおける、RSSフィード追加方法"><a href="#Hexoにおける、RSSフィード追加方法" class="headerlink" title="Hexoにおける、RSSフィード追加方法"></a>Hexoにおける、RSSフィード追加方法</h2><p>Hexoのプラグイン<code>hexo-generator-feed</code>でRSSフィードを生成する。</p>
+<pre class="language-Bash" data-language="Bash"><code class="language-Bash">npm install hexo-generator-feed</code></pre>
+
+<p><code>_config.yml</code>に設定を追加</p>
+<pre class="language-yaml" data-language="yaml"><code class="language-yaml"><span class="token key atrule">feed</span><span class="token punctuation">:</span>
+  <span class="token key atrule">type</span><span class="token punctuation">:</span>
+    <span class="token punctuation">-</span> atom
+    <span class="token punctuation">-</span> rss2
+  <span class="token key atrule">path</span><span class="token punctuation">:</span>
+    <span class="token punctuation">-</span> atom.xml
+    <span class="token punctuation">-</span> rss2.xml
+  <span class="token key atrule">limit</span><span class="token punctuation">:</span> <span class="token number">20</span>
+  <span class="token key atrule">hub</span><span class="token punctuation">:</span>
+  <span class="token key atrule">content</span><span class="token punctuation">:</span>
+  <span class="token key atrule">content_limit</span><span class="token punctuation">:</span> <span class="token number">140</span>
+  <span class="token key atrule">content_limit_delim</span><span class="token punctuation">:</span> <span class="token string">' '</span>
+  <span class="token key atrule">order_by</span><span class="token punctuation">:</span> <span class="token punctuation">-</span>date</code></pre>
+
+<p>これで、以下の2つのフィードが追加される。</p>
+<ul>
+<li>&#x2F;atom.xml</li>
+<li>&#x2F;rss2.xml</li>
+</ul>
+<h3 id="head内記述"><a href="#head内記述" class="headerlink" title="head内記述"></a>head内記述</h3><p>RSSリーダーがフィードを自動認識できるように、<code>&lt;head&gt;</code>タグ内の設定もしておく。</p>
+<h3 id="テーマ「Cards」の場合"><a href="#テーマ「Cards」の場合" class="headerlink" title="テーマ「Cards」の場合"></a>テーマ「Cards」の場合</h3><p><code>&lt;head&gt;</code>タグ内記述部分のファイル<br><code>themes/cards/layout/_partial/head/index.ejs</code></p>
+<pre class="language-none"><code class="language-none">&lt;%- partial(&#39;.&#x2F;opengraph&#39;) %&gt;
+
+&lt;%- partial(&#39;.&#x2F;rss-feed&#39;) %&gt;
+
+&lt;%- partial(&#39;.&#x2F;style&#39;) %&gt;</code></pre>
+<p>同じディレクトリに<code>rss-feed.ejs</code>を新規作成し、<code>opengraph</code>と<code>style</code>の間にpartial関数で呼び出すようにした。</p>
+<p><code>rss-feed.ejs</code></p>
+<pre class="language-ejs" data-language="ejs"><code class="language-ejs"><span class="token tag"><span class="token tag"><span class="token punctuation">&lt;</span>link</span>
+  <span class="token attr-name">rel</span><span class="token attr-value"><span class="token punctuation attr-equals">=</span><span class="token punctuation">"</span>alternate<span class="token punctuation">"</span></span>
+  <span class="token attr-name">type</span><span class="token attr-value"><span class="token punctuation attr-equals">=</span><span class="token punctuation">"</span>application/atom+xml<span class="token punctuation">"</span></span>
+  <span class="token attr-name">title</span><span class="token attr-value"><span class="token punctuation attr-equals">=</span><span class="token punctuation">"</span><span class="token ejs language-ejs"><span class="token delimiter punctuation">&lt;%</span><span class="token language-javascript"> config<span class="token punctuation">.</span>title </span><span class="token delimiter punctuation">%></span></span><span class="token punctuation">"</span></span>
+  <span class="token attr-name">href</span><span class="token attr-value"><span class="token punctuation attr-equals">=</span><span class="token punctuation">"</span>/blog/atom.xml<span class="token punctuation">"</span></span>
+<span class="token punctuation">></span></span>
+<span class="token tag"><span class="token tag"><span class="token punctuation">&lt;</span>link</span>
+  <span class="token attr-name">rel</span><span class="token attr-value"><span class="token punctuation attr-equals">=</span><span class="token punctuation">"</span>alternate<span class="token punctuation">"</span></span>
+  <span class="token attr-name">type</span><span class="token attr-value"><span class="token punctuation attr-equals">=</span><span class="token punctuation">"</span>application/rss+xml<span class="token punctuation">"</span></span>
+  <span class="token attr-name">title</span><span class="token attr-value"><span class="token punctuation attr-equals">=</span><span class="token punctuation">"</span><span class="token ejs language-ejs"><span class="token delimiter punctuation">&lt;%</span><span class="token language-javascript"> config<span class="token punctuation">.</span>title </span><span class="token delimiter punctuation">%></span></span><span class="token punctuation">"</span></span>
+  <span class="token attr-name">href</span><span class="token attr-value"><span class="token punctuation attr-equals">=</span><span class="token punctuation">"</span>/blog/rss2.xml<span class="token punctuation">"</span></span>
+<span class="token punctuation">></span></span></code></pre>
+<p>当サイトの場合、サブディレクトリ環境なので、URLを適切に調整する必要があった。</p>
+<h3 id="テーマ「M」の場合"><a href="#テーマ「M」の場合" class="headerlink" title="テーマ「M」の場合"></a>テーマ「M」の場合</h3><p>Mは、テーマのconfigでrssの設定ができ、ヘッダーのテンプレートファイルで、それらの状態を見て記述の分岐をおこなっている。</p>
+<p><code>themes/m/_config.yml</code></p>
+<pre class="language-yaml" data-language="yaml"><code class="language-yaml"><span class="token key atrule">url</span><span class="token punctuation">:</span>
+~~~
+  <span class="token key atrule">rss</span><span class="token punctuation">:</span> <span class="token string">"/tech/atom.xml"</span></code></pre>
+<p>URLの設定。サブディレクトリ環境を考慮して適切に設定。</p>
+<pre class="language-yaml" data-language="yaml"><code class="language-yaml"><span class="token key atrule">appbar</span><span class="token punctuation">:</span>
+~~~
+  <span class="token key atrule">rss</span><span class="token punctuation">:</span> <span class="token boolean important">false</span>
+
+<span class="token key atrule">drawer</span><span class="token punctuation">:</span>
+~~~
+  <span class="token key atrule">rss</span><span class="token punctuation">:</span> <span class="token boolean important">false</span></code></pre>
+<p><code>appbar</code>（ページ上部のメニュー）<code>drawer</code>（左カラムメニュー）それぞれRSSリンクを表示するか否かの設定もできる。<br>当サイトは必要ないので<code>false</code>のまま。</p>
+<p><code>themes/m/layout/_partial/head_common.ejs</code></p>
+<pre class="language-ejs" data-language="ejs"><code class="language-ejs"><span class="token ejs language-ejs"><span class="token delimiter punctuation">&lt;%</span><span class="token language-javascript"> <span class="token punctuation">&#125;</span><span class="token punctuation">&#125;</span> <span class="token keyword">if</span> <span class="token punctuation">(</span>theme<span class="token punctuation">.</span>url<span class="token punctuation">.</span>rss <span class="token operator">&amp;&amp;</span> config<span class="token punctuation">.</span>feed<span class="token punctuation">)</span><span class="token punctuation">&#123;</span> </span><span class="token delimiter punctuation">%></span></span>
+    <span class="token ejs language-ejs"><span class="token delimiter punctuation">&lt;%</span><span class="token language-javascript"> <span class="token keyword">if</span><span class="token punctuation">(</span>config<span class="token punctuation">.</span>feed<span class="token punctuation">.</span>type <span class="token operator">==</span> <span class="token string">"atom"</span><span class="token punctuation">)</span><span class="token punctuation">&#123;</span> </span><span class="token delimiter punctuation">%></span></span>
+        <span class="token tag"><span class="token tag"><span class="token punctuation">&lt;</span>link</span> <span class="token attr-name">rel</span><span class="token attr-value"><span class="token punctuation attr-equals">=</span>alternate</span> <span class="token attr-name">type</span><span class="token attr-value"><span class="token punctuation attr-equals">=</span><span class="token punctuation">"</span>application/atom+xml<span class="token punctuation">"</span></span> <span class="token attr-name">href</span><span class="token attr-value"><span class="token punctuation attr-equals">=</span><span class="token punctuation">"</span><span class="token ejs language-ejs"><span class="token delimiter punctuation">&lt;%=</span><span class="token language-javascript"> <span class="token function">url_for</span><span class="token punctuation">(</span>theme<span class="token punctuation">.</span>url<span class="token punctuation">.</span>rss<span class="token punctuation">)</span> <span class="token operator">||</span> <span class="token string">'#'</span> </span><span class="token delimiter punctuation">%></span></span><span class="token punctuation">"</span></span><span class="token punctuation">></span></span>
+    <span class="token ejs language-ejs"><span class="token delimiter punctuation">&lt;%</span><span class="token language-javascript"> <span class="token punctuation">&#125;</span> <span class="token keyword">else</span> <span class="token keyword">if</span><span class="token punctuation">(</span>config<span class="token punctuation">.</span>feed<span class="token punctuation">.</span>type <span class="token operator">==</span> <span class="token string">"rss2"</span><span class="token punctuation">)</span> <span class="token punctuation">&#123;</span> </span><span class="token delimiter punctuation">%></span></span>
+        <span class="token tag"><span class="token tag"><span class="token punctuation">&lt;</span>link</span> <span class="token attr-name">rel</span><span class="token attr-value"><span class="token punctuation attr-equals">=</span>alternate</span> <span class="token attr-name">type</span><span class="token attr-value"><span class="token punctuation attr-equals">=</span><span class="token punctuation">"</span>application/rss+xml<span class="token punctuation">"</span></span> <span class="token attr-name">href</span><span class="token attr-value"><span class="token punctuation attr-equals">=</span><span class="token punctuation">"</span><span class="token ejs language-ejs"><span class="token delimiter punctuation">&lt;%=</span><span class="token language-javascript"> <span class="token function">url_for</span><span class="token punctuation">(</span>theme<span class="token punctuation">.</span>url<span class="token punctuation">.</span>rss<span class="token punctuation">)</span> <span class="token operator">||</span> <span class="token string">'#'</span> </span><span class="token delimiter punctuation">%></span></span><span class="token punctuation">"</span></span><span class="token punctuation">></span></span>
+<span class="token ejs language-ejs"><span class="token delimiter punctuation">&lt;%</span><span class="token language-javascript"> <span class="token punctuation">&#125;</span><span class="token punctuation">&#125;</span> </span><span class="token delimiter punctuation">%></span></span></code></pre>
+<p>このように、各configの状況を見てfeedリンクの設置可否を決めている。<br>atomとrss2両方あるなら両方設定したかったので、<code>else</code>を消して以下のようにした。</p>
+<pre class="language-ejs" data-language="ejs"><code class="language-ejs"><span class="token ejs language-ejs"><span class="token delimiter punctuation">&lt;%</span><span class="token language-javascript"> <span class="token punctuation">&#125;</span><span class="token punctuation">&#125;</span> <span class="token keyword">if</span> <span class="token punctuation">(</span>theme<span class="token punctuation">.</span>url<span class="token punctuation">.</span>rss <span class="token operator">&amp;&amp;</span> config<span class="token punctuation">.</span>feed<span class="token punctuation">)</span><span class="token punctuation">&#123;</span> </span><span class="token delimiter punctuation">%></span></span>
+    <span class="token ejs language-ejs"><span class="token delimiter punctuation">&lt;%</span><span class="token language-javascript"> <span class="token keyword">if</span><span class="token punctuation">(</span>config<span class="token punctuation">.</span>feed<span class="token punctuation">.</span>type <span class="token operator">==</span> <span class="token string">"atom"</span><span class="token punctuation">)</span><span class="token punctuation">&#123;</span> </span><span class="token delimiter punctuation">%></span></span>
+        <span class="token tag"><span class="token tag"><span class="token punctuation">&lt;</span>link</span> <span class="token attr-name">rel</span><span class="token attr-value"><span class="token punctuation attr-equals">=</span>alternate</span> <span class="token attr-name">type</span><span class="token attr-value"><span class="token punctuation attr-equals">=</span><span class="token punctuation">"</span>application/atom+xml<span class="token punctuation">"</span></span> <span class="token attr-name">href</span><span class="token attr-value"><span class="token punctuation attr-equals">=</span><span class="token punctuation">"</span><span class="token ejs language-ejs"><span class="token delimiter punctuation">&lt;%=</span><span class="token language-javascript"> <span class="token function">url_for</span><span class="token punctuation">(</span>theme<span class="token punctuation">.</span>url<span class="token punctuation">.</span>rss<span class="token punctuation">)</span> <span class="token operator">||</span> <span class="token string">'#'</span> </span><span class="token delimiter punctuation">%></span></span><span class="token punctuation">"</span></span><span class="token punctuation">></span></span>
+    <span class="token ejs language-ejs"><span class="token delimiter punctuation">&lt;%</span><span class="token language-javascript"> <span class="token punctuation">&#125;</span> </span><span class="token delimiter punctuation">%></span></span>
+    <span class="token ejs language-ejs"><span class="token delimiter punctuation">&lt;%</span><span class="token language-javascript"> <span class="token keyword">if</span><span class="token punctuation">(</span>config<span class="token punctuation">.</span>feed<span class="token punctuation">.</span>type <span class="token operator">==</span> <span class="token string">"rss2"</span><span class="token punctuation">)</span> <span class="token punctuation">&#123;</span> </span><span class="token delimiter punctuation">%></span></span>
+        <span class="token tag"><span class="token tag"><span class="token punctuation">&lt;</span>link</span> <span class="token attr-name">rel</span><span class="token attr-value"><span class="token punctuation attr-equals">=</span>alternate</span> <span class="token attr-name">type</span><span class="token attr-value"><span class="token punctuation attr-equals">=</span><span class="token punctuation">"</span>application/rss+xml<span class="token punctuation">"</span></span> <span class="token attr-name">href</span><span class="token attr-value"><span class="token punctuation attr-equals">=</span><span class="token punctuation">"</span><span class="token ejs language-ejs"><span class="token delimiter punctuation">&lt;%=</span><span class="token language-javascript"> <span class="token function">url_for</span><span class="token punctuation">(</span>theme<span class="token punctuation">.</span>url<span class="token punctuation">.</span>rss<span class="token punctuation">)</span> <span class="token operator">||</span> <span class="token string">'#'</span> </span><span class="token delimiter punctuation">%></span></span><span class="token punctuation">"</span></span><span class="token punctuation">></span></span>
+<span class="token ejs language-ejs"><span class="token delimiter punctuation">&lt;%</span><span class="token language-javascript"> <span class="token punctuation">&#125;</span><span class="token punctuation">&#125;</span> </span><span class="token delimiter punctuation">%></span></span></code></pre>
+
+<h2 id="ついでにサイトマップも作ろう"><a href="#ついでにサイトマップも作ろう" class="headerlink" title="ついでにサイトマップも作ろう"></a>ついでにサイトマップも作ろう</h2><p>クローラー向けにサイトマップも作りたい。っていうか無かったんかーいΣ</p>
+<p>予想してたけど、これもプラグインで導入する。</p>
+<pre class="language-bash" data-language="bash"><code class="language-bash"><span class="token function">npm</span> <span class="token function">install</span> hexo-generator-sitemap <span class="token parameter variable">--save</span></code></pre>
+
+<p><code>_config.yml</code>に設定を追加する</p>
+<pre class="language-yaml" data-language="yaml"><code class="language-yaml"><span class="token key atrule">sitemap</span><span class="token punctuation">:</span>
+  <span class="token key atrule">path</span><span class="token punctuation">:</span> sitemap.xml
+  <span class="token key atrule">rel</span><span class="token punctuation">:</span> <span class="token boolean important">false</span>
+  <span class="token key atrule">tags</span><span class="token punctuation">:</span> <span class="token boolean important">false</span>
+  <span class="token key atrule">categories</span><span class="token punctuation">:</span> <span class="token boolean important">false</span></code></pre>
+<ul>
+<li>path: サイトマップの出力ファイル名</li>
+<li>rel: HTMLのheadにサイトマップ情報を追加するか</li>
+<li>tags: タグページを含めるか</li>
+<li>categories: カテゴリーページを含めるか</li>
+</ul>
+<p>これでビルドすると<code>sitemap.xml</code>が生成される。</p>
+<h3 id="robots-txtもあった方が良い"><a href="#robots-txtもあった方が良い" class="headerlink" title="robots.txtもあった方が良い"></a>robots.txtもあった方が良い</h3><p>サイトマップを置いたら、ドメインルートにrobots.txtを設置する。<br>sitemap.xmlが複数ある場合は、1行に1件ずつ列挙すればOK。</p>
+<pre class="language-none"><code class="language-none">Sitemap: https:&#x2F;&#x2F;example.com&#x2F;sitemap.xml
+Sitemap: https:&#x2F;&#x2F;example.com&#x2F;dir1&#x2F;sitemap.xml
+Sitemap: https:&#x2F;&#x2F;example.com&#x2F;dir2&#x2F;sitemap.xml</code></pre>
+</main>
+        
+
+        
+        
+
+<div style="margin-top: 1em; text-align:right;">
+  <a
+    href="https://x.com/intent/tweet?url=https%3A%2F%2Fjunka.net%2Ftech%2F2026%2F12%2F256%2F&text=RSS%E3%83%95%E3%82%A3%E3%83%BC%E3%83%89%E3%81%A8%E3%82%B5%E3%82%A4%E3%83%88%E3%83%9E%E3%83%83%E3%83%97%E3%82%92%E4%BD%9C%E3%82%8D%E3%81%86%20%7C%20%E3%81%AA%E3%82%93%E3%81%A7%E3%82%82%E3%82%84%E3%82%8A%E3%81%9F%E3%81%84"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Share this article on X"
+    style="padding: 5px 8px; font-size:10px;"
+  >
+    Share on X
+  </a>
+</div>
+
+
+        
+
+        
+    </div>
+    
+</article>
+
+<nav class="mdui-theme-layout-dark mdui-color-transparent mdui-row mdui-m-b-2">
+    
+        <div class="mdui-col-xs-12 mdui-m-b-2">
+            <span disabled class="extend prev mdui-btn mdui-ripple mdui-float-left" rel="prev">
+                <i class="mdui-icon mdui-icon-left material-icons">arrow_back</i>
+            </span>
+        </div>
+    
+        <div class="mdui-col-xs-12">
+            <a class="extend next mdui-btn mdui-ripple mdui-float-right mdui-text-truncate" rel="next"
+                style="max-width: 100%" href="/tech/2026/12/255/">
+                <i class="mdui-icon mdui-icon-right material-icons">arrow_forward</i>記事に目次機能をつける
+            </a>
+        </div>
+    
+</nav>
+
+    </div>
+    <a href="#" class="mdui-fab mdui-fab-fixed mdui-hidden-xs0 mdui-color-theme-accent mdui-ripple"><i class="mdui-icon material-icons">keyboard_arrow_up</i></a>
+
+
+<script src="https://cdn.jsdelivr.net/npm/mdui@1.0.2/dist/js/mdui.min.js"></script>
+
+
+    <script src="/tech/js/s-hide-bt.js"></script>
+
+<script>
+    var $ = mdui.$;
+    function init(){
+        //
+    }
+    window.addEventListener("load", () => {
+        //
+        init()
+    }, {once: true});
+</script>
+
+</body>
+</html>
