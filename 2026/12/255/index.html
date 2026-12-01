@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="ja" >
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-X1EME8NGYR"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-X1EME8NGYR');
+</script>
+    <meta charset="utf-8">
+<meta name="renderer" content="webkit">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5">
+
+
+    <link rel="dns-prefetch" //cdn.jsdelivr.net>
+
+
+
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/mdui@1.0.2/dist/css/mdui.min.css">
+
+
+
+    
+<link rel="stylesheet" href="/tech/css/prism-m.css">
+
+    
+
+
+
+<link rel="icon shortcut" href="/assets/images/favicon.ico">
+
+<meta name="theme-color" content="#3F51B5">
+
+
+<style>
+    html,body{scroll-behavior:smooth;min-height:100vh}
+    blockquote>strong>a{word-break:break-all}
+    .mdui-hoverable:hover,.mdui-hoverable:focus{-webkit-box-shadow:0 5px 5px -3px rgba(0,0,0,.2),0 8px 10px 1px rgba(0,0,0,.14),0 3px 14px 2px rgba(0,0,0,.12) !important;box-shadow:0 5px 5px -3px rgba(0,0,0,.2),0 8px 10px 1px rgba(0,0,0,.14),0 3px 14px 2px rgba(0,0,0,.12) !important;}
+    .mdui-card-primary-title a{text-decoration:none !important}
+    .page-number{display:none !important}
+    .mdui-container-fluid{transition:opacity .4s}
+    
+        body{background-color: #303030}
+pre{border: 1px solid #303030}
+.mdui-list-item-avatar{background-color: #fff}
+
+    
+</style>
+
+    
+    <title>記事に目次機能をつける | なんでもやりたい</title>
+    <link rel="canonical" href="https://junka.net/tech/tech/2026/12/255/">
+
+
+
+<meta name="description" content="目次機能があれば、本題に入る前に戯言を言い放題だよね？">
+<meta property="og:type" content="article">
+<meta property="og:title" content="記事に目次機能をつける">
+<meta property="og:url" content="https://junka.net/tech/2026/12/255/index.html">
+<meta property="og:site_name" content="なんでもやりたい">
+<meta property="og:description" content="目次機能があれば、本題に入る前に戯言を言い放題だよね？">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:image" content="https://junka.net/tech/assets/images/sns_card_tech.png">
+<meta property="article:published_time" content="2026-12-01T04:32:04.000Z">
+<meta property="article:modified_time" content="2026-12-01T08:10:54.534Z">
+<meta property="article:author" content="Junka">
+<meta property="article:tag" content="Hexo">
+<meta property="article:tag" content="TOC">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://junka.net/tech/assets/images/sns_card_tech.png">
+<meta name="generator" content="Hexo 7.1.1"></head>
+
+<body class="mdui-theme-primary-cyan mdui-theme-accent-light-green mdui-appbar-with-toolbar mdui-drawer-body-left">
+    <div class="mdui-theme-layout-dark">
+    <header id="appbar" class="mdui-appbar mdui-appbar-fixed mdui-shadow-0 mdui-appbar-scroll-hide">
+    <div class="mdui-toolbar">
+        <button mdui-drawer="{target: '.mdui-drawer'}" class="mdui-btn mdui-btn-icon mdui-ripple"><i class="mdui-icon material-icons">menu</i></button>
+        <a href="/tech/" class="mdui-typo-title">なんでもやりたい</a>
+        <div class="mdui-toolbar-spacer"></div>
+        
+        <a href="/tech/search/" class="mdui-btn mdui-btn-icon mdui-ripple"><i class="mdui-icon material-icons">search</i></a>
+        
+    </div>
+</header>
+    
+        <aside class="mdui-drawer">
+    <nav class="mdui-list" mdui-collapse="{accordion: true}">
+        <a href="https://junka.net/" class="mdui-list-item mdui-ripple h-card">
+            <div class="mdui-list-item-avatar">
+                
+                <img alt="Junka" class="u-photo" src="/assets/images/avatar.png" />
+                
+            </div>
+            <div class="mdui-list-item-content p-name">Junka</div>
+            <span style="display:none" class="u-url u-uid">https://junka.net/tech</span>
+        </a>
+        <div class="mdui-divider"></div>
+        
+        <a href="/tech/" class="mdui-list-item mdui-ripple">
+            <i class="mdui-list-item-icon mdui-icon material-icons">home</i>
+            <div class="mdui-list-item-content">ホーム</div>
+        </a>
+        
+        <div class="mdui-collapse-item">
+            <div class="mdui-collapse-item-header mdui-list-item mdui-ripple">
+                <i class="mdui-list-item-icon mdui-icon material-icons">inbox</i>
+                <div class="mdui-list-item-content">アーカイブ</div>
+                <i class="mdui-collapse-item-arrow mdui-icon material-icons">keyboard_arrow_down</i>
+            </div>
+            <div class="mdui-collapse-item-body mdui-list mdui-list-dense">
+                <a class="mdui-list-item mdui-ripple m-link" href="/tech/archives/2026/12/">12月 2026</a><a class="mdui-list-item mdui-ripple m-link" href="/tech/archives/2026/11/">11月 2026</a><a class="mdui-list-item mdui-ripple m-link" href="/tech/archives/2024/04/">4月 2024</a><a class="mdui-list-item mdui-ripple m-link" href="/tech/archives/2018/03/">3月 2018</a><a class="mdui-list-item mdui-ripple m-link" href="/tech/archives/2018/02/">2月 2018</a><a class="mdui-list-item mdui-ripple m-link" href="/tech/archives/2017/04/">4月 2017</a><a class="mdui-list-item mdui-ripple m-link" href="/tech/archives/2014/02/">2月 2014</a><a class="mdui-list-item mdui-ripple m-link" href="/tech/archives/2014/01/">1月 2014</a><a class="mdui-list-item mdui-ripple m-link" href="/tech/archives/2011/03/">3月 2011</a><a class="mdui-list-item mdui-ripple m-link" href="/tech/archives/2010/11/">11月 2010</a><a class="mdui-list-item mdui-ripple m-link" href="/tech/archives/2010/10/">10月 2010</a><a class="mdui-list-item mdui-ripple m-link" href="/tech/archives/2010/08/">8月 2010</a><a class="mdui-list-item mdui-ripple m-link" href="/tech/archives/2009/11/">11月 2009</a><a class="mdui-list-item mdui-ripple m-link" href="/tech/archives/2009/10/">10月 2009</a><a class="mdui-list-item mdui-ripple m-link" href="/tech/archives/2009/09/">9月 2009</a><a class="mdui-list-item mdui-ripple m-link" href="/tech/archives/2009/08/">8月 2009</a><a class="mdui-list-item mdui-ripple m-link" href="/tech/archives/2009/07/">7月 2009</a><a class="mdui-list-item mdui-ripple m-link" href="/tech/archives/2009/06/">6月 2009</a><a class="mdui-list-item mdui-ripple m-link" href="/tech/archives/2009/05/">5月 2009</a><a class="mdui-list-item mdui-ripple m-link" href="/tech/archives/2009/04/">4月 2009</a><a class="mdui-list-item mdui-ripple m-link" href="/tech/archives/2009/03/">3月 2009</a><a class="mdui-list-item mdui-ripple m-link" href="/tech/archives/2009/02/">2月 2009</a><a class="mdui-list-item mdui-ripple m-link" href="/tech/archives/2009/01/">1月 2009</a><a class="mdui-list-item mdui-ripple m-link" href="/tech/archives/2008/12/">12月 2008</a><a class="mdui-list-item mdui-ripple m-link" href="/tech/archives/2008/11/">11月 2008</a><a class="mdui-list-item mdui-ripple m-link" href="/tech/archives/2008/10/">10月 2008</a>
+            </div>
+        </div>
+        
+        <div class="mdui-collapse-item">
+            <div class="mdui-collapse-item-header mdui-list-item mdui-ripple">
+                <i class="mdui-list-item-icon mdui-icon material-icons">apps</i>
+                <div class="mdui-list-item-content">カテゴリ</div>
+                <i class="mdui-collapse-item-arrow mdui-icon material-icons">keyboard_arrow_down</i>
+            </div>
+            <div class="mdui-collapse-item-body mdui-list mdui-list-dense">
+                <a class="mdui-list-item mdui-ripple m-link" href="/tech/categories/AS2/">AS2</a><a class="mdui-list-item mdui-ripple m-link" href="/tech/categories/AS3/">AS3</a><a class="mdui-list-item mdui-ripple m-link" href="/tech/categories/CMS/">CMS</a><a class="mdui-list-item mdui-ripple m-link" href="/tech/categories/Flash/">Flash</a><a class="mdui-list-item mdui-ripple m-link" href="/tech/categories/JavaScript/">JavaScript</a><a class="mdui-list-item mdui-ripple m-link" href="/tech/categories/cms/">cms</a><a class="mdui-list-item mdui-ripple m-link" href="/tech/categories/cms/MovableType/">MovableType</a><a class="mdui-list-item mdui-ripple m-link" href="/tech/categories/cms/WordPress/">WordPress</a><a class="mdui-list-item mdui-ripple m-link" href="/tech/categories/info/">info</a><a class="mdui-list-item mdui-ripple m-link" href="/tech/categories/sm-app/">sm-app</a><a class="mdui-list-item mdui-ripple m-link" href="/tech/categories/sm-app/iOS/">iOS</a><a class="mdui-list-item mdui-ripple m-link" href="/tech/categories/web-develop/">web-develop</a><a class="mdui-list-item mdui-ripple m-link" href="/tech/categories/web-develop/perl/">perl</a><a class="mdui-list-item mdui-ripple m-link" href="/tech/categories/web%E3%83%87%E3%82%B6%E3%82%A4%E3%83%B3/">webデザイン</a><a class="mdui-list-item mdui-ripple m-link" href="/tech/categories/%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88/">イベント</a><a class="mdui-list-item mdui-ripple m-link" href="/tech/categories/%E3%83%91%E3%82%BD%E3%82%B3%E3%83%B3%E7%92%B0%E5%A2%83/">パソコン環境</a><a class="mdui-list-item mdui-ripple m-link" href="/tech/categories/%E3%83%A1%E3%83%A2/">メモ</a><a class="mdui-list-item mdui-ripple m-link" href="/tech/categories/%E9%9B%91%E8%AB%87/">雑談</a>
+            </div>
+        </div>
+        
+    </nav>
+
+    
+        
+
+        
+        <div class="mdui-divider"></div>
+        <div class="mdui-subheader mdui-text-color-theme-secondary">目次</div>
+        <div class="drawer-toc mdui-typo">
+            <ol class="drawer-toc-list"><li class="drawer-toc-list-item drawer-toc-list-level-2"><a class="drawer-toc-list-link" href="#%E5%AE%9F%E8%A3%85%E6%96%B9%E9%87%9D"><span class="drawer-toc-list-text">実装方針</span></a></li><li class="drawer-toc-list-item drawer-toc-list-level-2"><a class="drawer-toc-list-link" href="#%E3%83%86%E3%83%BC%E3%83%9E%E3%80%8CCards%E3%80%8D%E3%81%AE%E5%A0%B4%E5%90%88"><span class="drawer-toc-list-text">テーマ「Cards」の場合</span></a><ol class="drawer-toc-list-child"><li class="drawer-toc-list-item drawer-toc-list-level-3"><a class="drawer-toc-list-link" href="#%E5%9F%BA%E6%9C%AC%E8%A8%AD%E5%AE%9A"><span class="drawer-toc-list-text">基本設定</span></a></li><li class="drawer-toc-list-item drawer-toc-list-level-3"><a class="drawer-toc-list-link" href="#%E8%BF%BD%E5%8A%A0%E8%A8%AD%E5%AE%9A"><span class="drawer-toc-list-text">追加設定</span></a></li></ol></li><li class="drawer-toc-list-item drawer-toc-list-level-2"><a class="drawer-toc-list-link" href="#%E3%83%86%E3%83%BC%E3%83%9E%E3%80%8CM%E3%80%8D%E3%81%AE%E5%A0%B4%E5%90%88"><span class="drawer-toc-list-text">テーマ「M」の場合</span></a><ol class="drawer-toc-list-child"><li class="drawer-toc-list-item drawer-toc-list-level-3"><a class="drawer-toc-list-link" href="#%E5%9F%BA%E6%9C%AC%E8%A8%AD%E5%AE%9A-1"><span class="drawer-toc-list-text">基本設定</span></a></li><li class="drawer-toc-list-item drawer-toc-list-level-3"><a class="drawer-toc-list-link" href="#drawer-ejs%E3%81%AB%E7%9B%AE%E6%AC%A1%E3%82%92%E8%BF%BD%E5%8A%A0%E3%81%99%E3%82%8B"><span class="drawer-toc-list-text">drawer.ejsに目次を追加する</span></a></li><li class="drawer-toc-list-item drawer-toc-list-level-3"><a class="drawer-toc-list-link" href="#%E3%83%AD%E3%82%B1%E3%83%BC%E3%83%AB%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%E3%82%92%E7%B7%A8%E9%9B%86"><span class="drawer-toc-list-text">ロケールファイルを編集</span></a></li><li class="drawer-toc-list-item drawer-toc-list-level-3"><a class="drawer-toc-list-link" href="#%E3%82%AD%E3%83%A3%E3%83%83%E3%82%B7%E3%83%A5%E5%87%A6%E7%90%86%E3%82%92%E5%A4%89%E6%9B%B4%E3%81%99%E3%82%8B"><span class="drawer-toc-list-text">キャッシュ処理を変更する</span></a></li></ol></li></ol>
+        </div>
+        <style>
+.drawer-toc-list {
+  padding-left: 1.2em !important;
+}
+
+.drawer-toc {
+  padding: 0 16px 12px;
+  font-size: 13px;
+}
+
+.drawer-toc ul {
+  padding-left: 16px;
+  margin: 0;
+  list-style: none;
+}
+
+.drawer-toc li {
+  margin: 6px 0;
+  list-style: none;
+}
+
+.drawer-toc a {
+  display: block;
+  text-decoration: none;
+  line-height: 1.5;
+}
+        </style>
+        
+    
+
+    <div class="mdui-divider"></div>
+    <footer class="mdui-m-l-2 mdui-m-t-1 mdui-typo mdui-text-color-theme-disabled">
+        <p class="mdui-m-b-0">
+            other sites..<br>
+            - <a href="/" style="opacity:.54">順加の巣</a><br>
+            - <a href="/games/" style="opacity:.54">2コン</a><br>
+        </p>
+        <p class="mdui-m-b-0">
+            
+            ©
+            2026 Junka<br>
+            
+    </footer>
+</aside>
+
+    
+    </div>
+    <div class="mdui-container-fluid mdui-theme-layout-dark mdui-center" style="max-width:1280px">
+        <article class="h-entry mdui-card mdui-hoverable mdui-shadow-1 mdui-m-y-2" style="opacity: 1; border-radius: 4px"
+>
+    
+    <div class="mdui-card-primary mdui-ripple">
+    <div class="mdui-card-primary-title">
+        <a role="heading" aria-level="1" class="u-url p-name mdui-text-color-theme-text" >記事に目次機能をつける</a>
+        <a class="p-author h-card" style="display:none" href="https://junka.net/tech">Junka</a>
+        
+    </div>
+    <div class="mdui-card-primary-subtitle mdui-typo">
+        <div> <a class="mdui-text-color-theme-text category-link" href="/tech/categories/web-develop/">web-develop</a></div>
+        <time class="dt-published" mdui-tooltip="{content:'投稿日：2026-12-01 01:32<br>編集日：2026-12-01 05:10'}" datetime="2026-12-01T04:32:04.000Z">2026-12-01</time>
+        
+        
+        <span>-</span>
+        <span><a class="tag-none-link" href="/tech/tags/Hexo/" rel="tag">Hexo</a> <a class="tag-none-link" href="/tech/tags/TOC/" rel="tag">TOC</a></span>
+        
+    </div>
+</div>
+
+    
+    
+    <div class="mdui-divider"></div>
+    <div class="mdui-card-content mdui-typo">
+        
+        <div class="p-summary" style="display:none">目次機能があれば、本題に入る前に戯言を言い放題だよね？</div>
+        <main class="e-content"><p>記事が長くなると、目次って大事になりますよね？<br>ドパりたい人とか、前置きは良いからさっさと本題を読みたいわけです。</p>
+<p>そこで目次機能〜！</p>
+<p>英語でTable of Contents略してTOC。<br>当サイトで利用しているテーマ毎に設定方法をメモしておく。</p>
+<h2 id="実装方針"><a href="#実装方針" class="headerlink" title="実装方針"></a>実装方針</h2><ul>
+<li>テーマに機能が実装されていればそれを利用する</li>
+<li>そうでない場合は自力で実装する</li>
+<li>FrontMatterに<code>toc:true</code>がある時だけ表示する</li>
+<li>FrontMatterに<code>toc</code>が無い、または<code>toc:false</code>の場合は表示しない</li>
+</ul>
+<h2 id="テーマ「Cards」の場合"><a href="#テーマ「Cards」の場合" class="headerlink" title="テーマ「Cards」の場合"></a>テーマ「Cards」の場合</h2><p>Cardsには、tocの標準機能が実装されている。<br>記事本文の見出しから目次を自動生成し、記事ページのサイドカラムに表示する仕様となっている。</p>
+<h3 id="基本設定"><a href="#基本設定" class="headerlink" title="基本設定"></a>基本設定</h3><p><code>source/_data/cards.yml</code>（無ければ新規作成）</p>
+<pre class="language-yaml" data-language="yaml"><code class="language-yaml"><span class="token key atrule">meta</span><span class="token punctuation">:</span>
+  <span class="token key atrule">toc</span><span class="token punctuation">:</span>
+    <span class="token key atrule">enable</span><span class="token punctuation">:</span> <span class="token boolean important">true</span>
+    <span class="token key atrule">list_number</span><span class="token punctuation">:</span> <span class="token boolean important">false</span></code></pre>
+<div class="mdui-table-fluid mdui-shadow-0"><table class="mdui-table mdui-table-hoverable">
+<thead>
+<tr>
+<th>項目</th>
+<th>パラメータ</th>
+<th>内容</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>enable</td>
+<td>true|false</td>
+<td>目次機能を有効にするかどうか</td>
+</tr>
+<tr>
+<td>list_number</td>
+<td>true|false</td>
+<td>目次項目に番号を付けるかどうか</td>
+</tr>
+</tbody></table></div>
+<h3 id="追加設定"><a href="#追加設定" class="headerlink" title="追加設定"></a>追加設定</h3><p>Cardsの標準仕様では、全体設定を有効にすると、FrontMatterの内容に関わらず目次は表示される。<br>だが今回は、FrontMatterにtocの項目が無い場合は目次を非表示にしたいので、追加の修正が必要になる。</p>
+<p><code>themes/cards/layout/_partial/post/post-content.ejs</code></p>
+<pre class="language-ejs" data-language="ejs"><code class="language-ejs"><span class="token ejs language-ejs"><span class="token delimiter punctuation">&lt;%</span><span class="token language-javascript"> <span class="token keyword">if</span> <span class="token punctuation">(</span>theme<span class="token punctuation">.</span>meta<span class="token punctuation">.</span>toc<span class="token punctuation">.</span>enable <span class="token operator">&amp;&amp;</span> page<span class="token punctuation">.</span>toc <span class="token operator">!==</span> <span class="token boolean">false</span><span class="token punctuation">)</span> <span class="token punctuation">&#123;</span> </span><span class="token delimiter punctuation">%></span></span></code></pre>
+<p>この条件文を以下に修正する</p>
+<pre class="language-ejs" data-language="ejs"><code class="language-ejs"><span class="token ejs language-ejs"><span class="token delimiter punctuation">&lt;%</span><span class="token language-javascript"> <span class="token keyword">if</span> <span class="token punctuation">(</span>theme<span class="token punctuation">.</span>meta<span class="token punctuation">.</span>toc<span class="token punctuation">.</span>enable <span class="token operator">&amp;&amp;</span> page<span class="token punctuation">.</span>toc <span class="token operator">===</span> <span class="token boolean">true</span><span class="token punctuation">)</span> <span class="token punctuation">&#123;</span> </span><span class="token delimiter punctuation">%></span></span></code></pre>
+
+<h2 id="テーマ「M」の場合"><a href="#テーマ「M」の場合" class="headerlink" title="テーマ「M」の場合"></a>テーマ「M」の場合</h2><p>Mは、themes下の<code>_config.yml</code>で左カラム（以後、drawer）表示設定として<code>toc:true|false</code>項目があるくせに、当の<code>drawer.ejs</code>は、この項目を見ていない。<br>開発者は実装を途中で諦めたのかな？</p>
+<h3 id="基本設定-1"><a href="#基本設定-1" class="headerlink" title="基本設定"></a>基本設定</h3><p>まずは、drawerのデフォルト表示状態を開いた状態にしておくことにした。<br>無駄な操作はできるだけ少ない方が良い。<br><code>themes/m/_config.yml</code></p>
+<pre class="language-yaml" data-language="yaml"><code class="language-yaml"><span class="token key atrule">mdui</span><span class="token punctuation">:</span>
+<span class="token punctuation">...</span>
+  <span class="token key atrule">drawer_close</span><span class="token punctuation">:</span> <span class="token boolean important">false</span></code></pre>
+
+<p>drawer内の表示&#x2F;非表示設定の中から、tocを表示状態にしておく。<br><code>themes/m/_config.yml</code></p>
+<pre class="language-yaml" data-language="yaml"><code class="language-yaml"><span class="token key atrule">drawer</span><span class="token punctuation">:</span>
+<span class="token punctuation">...</span>
+  <span class="token key atrule">toc</span><span class="token punctuation">:</span> <span class="token boolean important">true</span></code></pre>
+
+<h3 id="drawer-ejsに目次を追加する"><a href="#drawer-ejsに目次を追加する" class="headerlink" title="drawer.ejsに目次を追加する"></a>drawer.ejsに目次を追加する</h3><p><code>themes/m/layout/_partial/drawer.ejs</code></p>
+<pre class="language-ejs" data-language="ejs"><code class="language-ejs"><span class="token tag"><span class="token tag"><span class="token punctuation">&lt;/</span>nav</span><span class="token punctuation">></span></span>
+<span class="token tag"><span class="token tag"><span class="token punctuation">&lt;</span>div</span> <span class="token attr-name">class</span><span class="token attr-value"><span class="token punctuation attr-equals">=</span><span class="token punctuation">"</span>mdui-divider<span class="token punctuation">"</span></span><span class="token punctuation">></span></span><span class="token tag"><span class="token tag"><span class="token punctuation">&lt;/</span>div</span><span class="token punctuation">></span></span>
+<span class="token tag"><span class="token tag"><span class="token punctuation">&lt;</span>footer</span> <span class="token attr-name">class</span><span class="token attr-value"><span class="token punctuation attr-equals">=</span><span class="token punctuation">"</span>mdui-m-l-2 mdui-m-t-1 mdui-typo mdui-text-color-theme-disabled<span class="token punctuation">"</span></span><span class="token punctuation">></span></span></code></pre>
+<p>この<code>&lt;/nav&gt;</code>と<code>&lt;div ...</code>の間に以下のコードを追加する。</p>
+<pre class="language-ejs" data-language="ejs"><code class="language-ejs">    <span class="token ejs language-ejs"><span class="token delimiter punctuation">&lt;%</span><span class="token language-javascript"> <span class="token keyword">if</span> <span class="token punctuation">(</span><span class="token function">is_post</span><span class="token punctuation">(</span><span class="token punctuation">)</span> <span class="token operator">&amp;&amp;</span> theme<span class="token punctuation">.</span>drawer<span class="token punctuation">.</span>toc <span class="token operator">===</span> <span class="token boolean">true</span> <span class="token operator">&amp;&amp;</span> page<span class="token punctuation">.</span>toc <span class="token operator">===</span> <span class="token boolean">true</span><span class="token punctuation">)</span> <span class="token punctuation">&#123;</span> </span><span class="token delimiter punctuation">%></span></span>
+        <span class="token ejs language-ejs"><span class="token delimiter punctuation">&lt;%</span><span class="token language-javascript">
+            <span class="token keyword">var</span> tocHtml <span class="token operator">=</span> <span class="token function">toc</span><span class="token punctuation">(</span>page<span class="token punctuation">.</span>content<span class="token punctuation">,</span> <span class="token punctuation">&#123;</span>
+                <span class="token literal-property property">min_depth</span><span class="token operator">:</span> <span class="token number">2</span><span class="token punctuation">,</span>
+                <span class="token literal-property property">max_depth</span><span class="token operator">:</span> <span class="token number">3</span><span class="token punctuation">,</span>
+                <span class="token literal-property property">list_number</span><span class="token operator">:</span> <span class="token boolean">false</span><span class="token punctuation">,</span>
+                <span class="token keyword">class</span><span class="token operator">:</span> <span class="token string">'drawer-toc-list'</span>
+            <span class="token punctuation">&#125;</span><span class="token punctuation">)</span><span class="token punctuation">;</span>
+        </span><span class="token delimiter punctuation">%></span></span>
+
+        <span class="token ejs language-ejs"><span class="token delimiter punctuation">&lt;%</span><span class="token language-javascript"> <span class="token keyword">if</span> <span class="token punctuation">(</span>tocHtml <span class="token operator">&amp;&amp;</span> tocHtml<span class="token punctuation">.</span><span class="token function">trim</span><span class="token punctuation">(</span><span class="token punctuation">)</span><span class="token punctuation">)</span> <span class="token punctuation">&#123;</span> </span><span class="token delimiter punctuation">%></span></span>
+        <span class="token tag"><span class="token tag"><span class="token punctuation">&lt;</span>div</span> <span class="token attr-name">class</span><span class="token attr-value"><span class="token punctuation attr-equals">=</span><span class="token punctuation">"</span>mdui-divider<span class="token punctuation">"</span></span><span class="token punctuation">></span></span><span class="token tag"><span class="token tag"><span class="token punctuation">&lt;/</span>div</span><span class="token punctuation">></span></span>
+        <span class="token tag"><span class="token tag"><span class="token punctuation">&lt;</span>div</span> <span class="token attr-name">class</span><span class="token attr-value"><span class="token punctuation attr-equals">=</span><span class="token punctuation">"</span>mdui-subheader mdui-text-color-theme-secondary<span class="token punctuation">"</span></span><span class="token punctuation">></span></span><span class="token ejs language-ejs"><span class="token delimiter punctuation">&lt;%=</span><span class="token language-javascript"> <span class="token function">__</span><span class="token punctuation">(</span><span class="token string">'drawer.toc'</span><span class="token punctuation">)</span> </span><span class="token delimiter punctuation">%></span></span><span class="token tag"><span class="token tag"><span class="token punctuation">&lt;/</span>div</span><span class="token punctuation">></span></span>
+        <span class="token tag"><span class="token tag"><span class="token punctuation">&lt;</span>div</span> <span class="token attr-name">class</span><span class="token attr-value"><span class="token punctuation attr-equals">=</span><span class="token punctuation">"</span>drawer-toc mdui-typo<span class="token punctuation">"</span></span><span class="token punctuation">></span></span>
+            <span class="token ejs language-ejs"><span class="token delimiter punctuation">&lt;%-</span><span class="token language-javascript"> tocHtml </span><span class="token delimiter punctuation">%></span></span>
+        <span class="token tag"><span class="token tag"><span class="token punctuation">&lt;/</span>div</span><span class="token punctuation">></span></span>
+        <span class="token tag"><span class="token tag"><span class="token punctuation">&lt;</span>style</span><span class="token punctuation">></span></span><span class="token style"><span class="token language-css">
+<span class="token selector">.drawer-toc-list</span> <span class="token punctuation">&#123;</span>
+  <span class="token property">padding-left</span><span class="token punctuation">:</span> 1.2em <span class="token important">!important</span><span class="token punctuation">;</span>
+<span class="token punctuation">&#125;</span>
+
+<span class="token selector">.drawer-toc</span> <span class="token punctuation">&#123;</span>
+  <span class="token property">padding</span><span class="token punctuation">:</span> 0 16px 12px<span class="token punctuation">;</span>
+  <span class="token property">font-size</span><span class="token punctuation">:</span> 13px<span class="token punctuation">;</span>
+<span class="token punctuation">&#125;</span>
+
+<span class="token selector">.drawer-toc ul</span> <span class="token punctuation">&#123;</span>
+  <span class="token property">padding-left</span><span class="token punctuation">:</span> 16px<span class="token punctuation">;</span>
+  <span class="token property">margin</span><span class="token punctuation">:</span> 0<span class="token punctuation">;</span>
+  <span class="token property">list-style</span><span class="token punctuation">:</span> none<span class="token punctuation">;</span>
+<span class="token punctuation">&#125;</span>
+
+<span class="token selector">.drawer-toc li</span> <span class="token punctuation">&#123;</span>
+  <span class="token property">margin</span><span class="token punctuation">:</span> 6px 0<span class="token punctuation">;</span>
+  <span class="token property">list-style</span><span class="token punctuation">:</span> none<span class="token punctuation">;</span>
+<span class="token punctuation">&#125;</span>
+
+<span class="token selector">.drawer-toc a</span> <span class="token punctuation">&#123;</span>
+  <span class="token property">display</span><span class="token punctuation">:</span> block<span class="token punctuation">;</span>
+  <span class="token property">text-decoration</span><span class="token punctuation">:</span> none<span class="token punctuation">;</span>
+  <span class="token property">line-height</span><span class="token punctuation">:</span> 1.5<span class="token punctuation">;</span>
+<span class="token punctuation">&#125;</span>
+        </span></span><span class="token tag"><span class="token tag"><span class="token punctuation">&lt;/</span>style</span><span class="token punctuation">></span></span>
+        <span class="token ejs language-ejs"><span class="token delimiter punctuation">&lt;%</span><span class="token language-javascript"> <span class="token punctuation">&#125;</span> </span><span class="token delimiter punctuation">%></span></span>
+    <span class="token ejs language-ejs"><span class="token delimiter punctuation">&lt;%</span><span class="token language-javascript"> <span class="token punctuation">&#125;</span> </span><span class="token delimiter punctuation">%></span></span></code></pre>
+<p>CSSは、<code>&lt;style&gt;</code>タグ内に記述する方式を採用。</p>
+<h3 id="ロケールファイルを編集"><a href="#ロケールファイルを編集" class="headerlink" title="ロケールファイルを編集"></a>ロケールファイルを編集</h3><p><code>&lt;%= __(&#39;drawer.toc&#39;) %&gt;</code>の部分は、ロケールファイルで自動翻訳される。</p>
+<p><code>themes/m/languages/ja.yml</code></p>
+<pre class="language-yaml" data-language="yaml"><code class="language-yaml"><span class="token key atrule">drawer</span><span class="token punctuation">:</span>
+    <span class="token key atrule">toc</span><span class="token punctuation">:</span> <span class="token string">"目次"</span>
+    <span class="token key atrule">links</span><span class="token punctuation">:</span> <span class="token string">"友達"</span></code></pre>
+<p>「見出し」になっていたので「目次」に変更。</p>
+<h3 id="キャッシュ処理を変更する"><a href="#キャッシュ処理を変更する" class="headerlink" title="キャッシュ処理を変更する"></a>キャッシュ処理を変更する</h3><p><code>themes/m/layout/layout.ejs</code></p>
+<pre class="language-ejs" data-language="ejs"><code class="language-ejs"><span class="token ejs language-ejs"><span class="token delimiter punctuation">&lt;%-</span><span class="token language-javascript"> <span class="token function">fragment_cache</span> <span class="token punctuation">(</span><span class="token string">'drawer'</span><span class="token punctuation">,</span> <span class="token keyword">function</span> <span class="token punctuation">(</span><span class="token punctuation">)</span><span class="token punctuation">&#123;</span>
+    <span class="token keyword">return</span> <span class="token function">partial</span> <span class="token punctuation">(</span><span class="token string">'_partial/drawer'</span><span class="token punctuation">)</span><span class="token punctuation">;</span>
+    <span class="token punctuation">&#125;</span><span class="token punctuation">)</span> </span><span class="token delimiter punctuation">%></span></span></code></pre>
+<p>drawer内に記事ごとに異なる目次を追加するため、テーマ設定を見てこのキャッシュ処理をするかしないか条件分岐する。</p>
+<pre class="language-ejs" data-language="ejs"><code class="language-ejs"><span class="token ejs language-ejs"><span class="token delimiter punctuation">&lt;%</span><span class="token language-javascript"> <span class="token keyword">if</span><span class="token punctuation">(</span>theme<span class="token punctuation">.</span>drawer<span class="token punctuation">.</span>toc <span class="token operator">===</span> <span class="token boolean">true</span><span class="token punctuation">)</span> <span class="token punctuation">&#123;</span> </span><span class="token delimiter punctuation">%></span></span>
+    <span class="token ejs language-ejs"><span class="token delimiter punctuation">&lt;%-</span><span class="token language-javascript"> <span class="token function">partial</span><span class="token punctuation">(</span><span class="token string">'_partial/drawer'</span><span class="token punctuation">)</span> </span><span class="token delimiter punctuation">%></span></span>
+<span class="token ejs language-ejs"><span class="token delimiter punctuation">&lt;%</span><span class="token language-javascript"> <span class="token punctuation">&#125;</span> <span class="token keyword">else</span> <span class="token punctuation">&#123;</span> </span><span class="token delimiter punctuation">%></span></span>
+    <span class="token ejs language-ejs"><span class="token delimiter punctuation">&lt;%-</span><span class="token language-javascript"> <span class="token function">fragment_cache</span> <span class="token punctuation">(</span><span class="token string">'drawer'</span><span class="token punctuation">,</span> <span class="token keyword">function</span> <span class="token punctuation">(</span><span class="token punctuation">)</span><span class="token punctuation">&#123;</span>
+        <span class="token keyword">return</span> <span class="token function">partial</span> <span class="token punctuation">(</span><span class="token string">'_partial/drawer'</span><span class="token punctuation">)</span><span class="token punctuation">;</span>
+        <span class="token punctuation">&#125;</span><span class="token punctuation">)</span> </span><span class="token delimiter punctuation">%></span></span>
+<span class="token ejs language-ejs"><span class="token delimiter punctuation">&lt;%</span><span class="token language-javascript"> <span class="token punctuation">&#125;</span> </span><span class="token delimiter punctuation">%></span></span></code></pre>
+
+</main>
+        
+
+        
+        
+
+<div style="margin-top: 1em; text-align:right;">
+  <a
+    href="https://x.com/intent/tweet?url=https%3A%2F%2Fjunka.net%2Ftech%2F2026%2F12%2F255%2F&text=%E8%A8%98%E4%BA%8B%E3%81%AB%E7%9B%AE%E6%AC%A1%E6%A9%9F%E8%83%BD%E3%82%92%E3%81%A4%E3%81%91%E3%82%8B%20%7C%20%E3%81%AA%E3%82%93%E3%81%A7%E3%82%82%E3%82%84%E3%82%8A%E3%81%9F%E3%81%84"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Share this article on X"
+    style="padding: 5px 8px; font-size:10px;"
+  >
+    Share on X
+  </a>
+</div>
+
+
+        
+
+        
+    </div>
+    
+</article>
+
+<nav class="mdui-theme-layout-dark mdui-color-transparent mdui-row mdui-m-b-2">
+    
+        <div class="mdui-col-xs-12 mdui-m-b-2">
+            <span disabled class="extend prev mdui-btn mdui-ripple mdui-float-left" rel="prev">
+                <i class="mdui-icon mdui-icon-left material-icons">arrow_back</i>
+            </span>
+        </div>
+    
+        <div class="mdui-col-xs-12">
+            <a class="extend next mdui-btn mdui-ripple mdui-float-right mdui-text-truncate" rel="next"
+                style="max-width: 100%" href="/tech/2026/12/254/">
+                <i class="mdui-icon mdui-icon-right material-icons">arrow_forward</i>Xシェアボタンを設置
+            </a>
+        </div>
+    
+</nav>
+
+    </div>
+    <a href="#" class="mdui-fab mdui-fab-fixed mdui-hidden-xs0 mdui-color-theme-accent mdui-ripple"><i class="mdui-icon material-icons">keyboard_arrow_up</i></a>
+
+
+<script src="https://cdn.jsdelivr.net/npm/mdui@1.0.2/dist/js/mdui.min.js"></script>
+
+
+    <script src="/tech/js/s-hide-bt.js"></script>
+
+<script>
+    var $ = mdui.$;
+    function init(){
+        //
+    }
+    window.addEventListener("load", () => {
+        //
+        init()
+    }, {once: true});
+</script>
+
+</body>
+</html>

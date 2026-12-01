@@ -67,7 +67,7 @@ pre{border: 1px solid #303030}
 <meta name="twitter:image" content="https://junka.net/tech/assets/images/sns_card_tech.png">
 <meta name="generator" content="Hexo 7.1.1"></head>
 
-<body class="mdui-theme-primary-cyan mdui-theme-accent-light-green mdui-appbar-with-toolbar ">
+<body class="mdui-theme-primary-cyan mdui-theme-accent-light-green mdui-appbar-with-toolbar mdui-drawer-body-left">
     <div class="mdui-theme-layout-dark">
     <header id="appbar" class="mdui-appbar mdui-appbar-fixed mdui-shadow-0 mdui-appbar-scroll-hide">
     <div class="mdui-toolbar">
@@ -79,7 +79,8 @@ pre{border: 1px solid #303030}
         
     </div>
 </header>
-    <aside class="mdui-drawer mdui-drawer-close">
+    
+        <aside class="mdui-drawer">
     <nav class="mdui-list" mdui-collapse="{accordion: true}">
         <a href="https://junka.net/" class="mdui-list-item mdui-ripple h-card">
             <div class="mdui-list-item-avatar">
@@ -120,6 +121,9 @@ pre{border: 1px solid #303030}
         </div>
         
     </nav>
+
+    
+
     <div class="mdui-divider"></div>
     <footer class="mdui-m-l-2 mdui-m-t-1 mdui-typo mdui-text-color-theme-disabled">
         <p class="mdui-m-b-0">
@@ -135,10 +139,58 @@ pre{border: 1px solid #303030}
     </footer>
 </aside>
 
+    
     </div>
     <div class="mdui-container-fluid mdui-theme-layout-dark mdui-center" style="max-width:1280px">
         <section class="h-feed mdui-theme-layout-dark mdui-color-transparent">
     <a href="https://junka.net/tech" class="p-name u-url" style="display:none">なんでもやりたい</a>
+    
+        <article class="h-entry mdui-card mdui-hoverable mdui-shadow-1 mdui-m-y-2" style="opacity: 1; border-radius: 4px"
+>
+    
+    <div class="mdui-card-primary mdui-ripple">
+    <div class="mdui-card-primary-title">
+        <a role="heading" aria-level="1" class="u-url p-name mdui-text-color-theme-text" href="/tech/2009/11/59/">iPhotoのサムネイルの様子がおかしい時は</a>
+        <a class="p-author h-card" style="display:none" href="https://junka.net/tech">Junka</a>
+        
+    </div>
+    <div class="mdui-card-primary-subtitle mdui-typo">
+        <div> <a class="mdui-text-color-theme-text category-link" href="/tech/categories/%E3%83%A1%E3%83%A2/">メモ</a></div>
+        <time class="dt-published" mdui-tooltip="{content:'投稿日：2009-11-01 09:26<br>編集日：2024-04-17 03:54'}" datetime="2009-11-01T12:26:28.000Z">2009-11-01</time>
+        
+        
+        <span>-</span>
+        <span><a class="tag-none-link" href="/tech/tags/Mac/" rel="tag">Mac</a> <a class="tag-none-link" href="/tech/tags/iPhoto/" rel="tag">iPhoto</a> <a class="tag-none-link" href="/tech/tags/%E3%82%B5%E3%83%A0%E3%83%8D%E3%82%A4%E3%83%AB/" rel="tag">サムネイル</a> <a class="tag-none-link" href="/tech/tags/%E3%83%A1%E3%83%A2/" rel="tag">メモ</a> <a class="tag-none-link" href="/tech/tags/%E6%99%82/" rel="tag">時</a> <a class="tag-none-link" href="/tech/tags/%E6%A7%98%E5%AD%90/" rel="tag">様子</a></span>
+        
+    </div>
+</div>
+
+    
+    
+    <div class="mdui-divider"></div>
+    <div class="mdui-card-content mdui-typo">
+        
+        <div class="p-summary" style="display:none"></div>
+        <main class="e-content"><p>iPhotoに登録している写真のサムネイルが、一部おかしいぞ？変だ！<br>一部の写真のサムネイルが、全く関係のない写真になってしまっていて、コリャ困ったなぁ、と思っていたのですが、「教えて！Google先生」したら、解決法を発見。  </p>
+<ol>
+<li>iPhotoが起動していたら終了する</li>
+<li>iPhoto Libraryの場所を確認（デフォルトでは、ホーム＞ピクチャ）</li>
+<li>iPhoto Libraryを右クリックして、パッケージの内容を表示。</li>
+<li>Thumbで始まる3つのファイルを、ゴミ箱に入れる。</li>
+<li>iPhotoを起動する</li>
+</ol>
+<p>と、「サムネールキャッシュを再構築中…」と出て、これが終了すれば正しいサムネイルになります。  </p>
+<p>以上備忘録。</p>
+</main>
+        
+
+        
+
+        
+    </div>
+    
+</article>
+
     
         <article class="h-entry mdui-card mdui-hoverable mdui-shadow-1 mdui-m-y-2" style="opacity: 1; border-radius: 4px"
 >
@@ -545,52 +597,6 @@ _tf.text&#x3D;&#39;ほげほげ&#39;;  </code></pre>
 <p>ratioをtrueにしてwidth,height設定しても反映されなくて、そもそも読み込んだイメージのプロパティをwidth,heightでは取得できなくて。<br>でもscaleX,scaleYでならリサイズできるとゆー…。  </p>
 <p>結局どうしたかというと、addChildしたあとに、getRectしてRectangleのプロパティからwidth,heightを取得、リサイズしたいscaleX,scaleYを割り出して設定…っという回りくどいことをしてようやくうまくいきましたorz  </p>
 <p>なんだったんでしょうね。</p>
-</main>
-        
-
-        
-
-        
-    </div>
-    
-</article>
-
-    
-        <article class="h-entry mdui-card mdui-hoverable mdui-shadow-1 mdui-m-y-2" style="opacity: 1; border-radius: 4px"
->
-    
-    <div class="mdui-card-primary mdui-ripple">
-    <div class="mdui-card-primary-title">
-        <a role="heading" aria-level="1" class="u-url p-name mdui-text-color-theme-text" href="/tech/2009/07/49/">埋め込みフォントと読み込みフォント</a>
-        <a class="p-author h-card" style="display:none" href="https://junka.net/tech">Junka</a>
-        
-    </div>
-    <div class="mdui-card-primary-subtitle mdui-typo">
-        <div> <a class="mdui-text-color-theme-text category-link" href="/tech/categories/AS3/">AS3</a>><a class="mdui-text-color-theme-text category-link" href="/tech/categories/%E3%83%A1%E3%83%A2/">メモ</a></div>
-        <time class="dt-published" mdui-tooltip="{content:'投稿日：2009-07-07 02:39<br>編集日：2024-04-17 03:54'}" datetime="2009-07-06T17:39:04.000Z">2009-07-07</time>
-        
-        
-        <span>-</span>
-        <span><a class="tag-none-link" href="/tech/tags/AS3/" rel="tag">AS3</a> <a class="tag-none-link" href="/tech/tags/Font/" rel="tag">Font</a> <a class="tag-none-link" href="/tech/tags/%E3%83%95%E3%82%A9%E3%83%B3%E3%83%88/" rel="tag">フォント</a> <a class="tag-none-link" href="/tech/tags/%E5%9F%8B%E3%82%81%E8%BE%BC%E3%81%BF/" rel="tag">埋め込み</a></span>
-        
-    </div>
-</div>
-
-    
-    
-    <div class="mdui-divider"></div>
-    <div class="mdui-card-content mdui-typo">
-        
-        <div class="p-summary" style="display:none"></div>
-        <main class="e-content"><p>2コンと同じく、こちらもメンテ対象外に決定したので更新するよ。  </p>
-<p>ので、っていうか、なかなかリニューアル作業に入れないので、とりあえず更新停止を解除しようかと思ってるよ。  </p>
-<p>さて、ダイナミックテキストに埋め込みフォントを使うと、パブリッシュ時に凄い時間がかかりますよね。  </p>
-<p>そこで<a target="_blank" rel="noopener" href="http://level0.kayac.com/2008/06/cs3.php">外部swfに埋め込んだフォントを利用する技</a>を使ったりするじゃないですか。  </p>
-<p>が…！そこにちょっとした落とし穴があった。  </p>
-<p>外部swfのフォントを利用している時に、flaファイルでその読み込みフォントと同じ種類のフォントを使うとフォントが表示されなくなります。  </p>
-<p>静止テキストでもNGです。分解してテキストデータを残さなければ大丈夫。  </p>
-<p>今日作業してたら急に文字が表示されなくなったので焦っちゃいましたよ。一個ずつ手順を戻って確認したらソレでビックリした次第。  </p>
-<p>そんなasメモですた。</p>
 </main>
         
 

@@ -67,7 +67,7 @@ pre{border: 1px solid #303030}
 <meta name="twitter:image" content="https://junka.net/tech/assets/images/sns_card_tech.png">
 <meta name="generator" content="Hexo 7.1.1"></head>
 
-<body class="mdui-theme-primary-cyan mdui-theme-accent-light-green mdui-appbar-with-toolbar ">
+<body class="mdui-theme-primary-cyan mdui-theme-accent-light-green mdui-appbar-with-toolbar mdui-drawer-body-left">
     <div class="mdui-theme-layout-dark">
     <header id="appbar" class="mdui-appbar mdui-appbar-fixed mdui-shadow-0 mdui-appbar-scroll-hide">
     <div class="mdui-toolbar">
@@ -79,7 +79,8 @@ pre{border: 1px solid #303030}
         
     </div>
 </header>
-    <aside class="mdui-drawer mdui-drawer-close">
+    
+        <aside class="mdui-drawer">
     <nav class="mdui-list" mdui-collapse="{accordion: true}">
         <a href="https://junka.net/" class="mdui-list-item mdui-ripple h-card">
             <div class="mdui-list-item-avatar">
@@ -120,6 +121,9 @@ pre{border: 1px solid #303030}
         </div>
         
     </nav>
+
+    
+
     <div class="mdui-divider"></div>
     <footer class="mdui-m-l-2 mdui-m-t-1 mdui-typo mdui-text-color-theme-disabled">
         <p class="mdui-m-b-0">
@@ -135,10 +139,56 @@ pre{border: 1px solid #303030}
     </footer>
 </aside>
 
+    
     </div>
     <div class="mdui-container-fluid mdui-theme-layout-dark mdui-center" style="max-width:1280px">
         <section class="h-feed mdui-theme-layout-dark mdui-color-transparent">
     <a href="https://junka.net/tech" class="p-name u-url" style="display:none">なんでもやりたい</a>
+    
+        <article class="h-entry mdui-card mdui-hoverable mdui-shadow-1 mdui-m-y-2" style="opacity: 1; border-radius: 4px"
+>
+    
+    <div class="mdui-card-primary mdui-ripple">
+    <div class="mdui-card-primary-title">
+        <a role="heading" aria-level="1" class="u-url p-name mdui-text-color-theme-text" href="/tech/2009/03/39/">cronを設定</a>
+        <a class="p-author h-card" style="display:none" href="https://junka.net/tech">Junka</a>
+        
+    </div>
+    <div class="mdui-card-primary-subtitle mdui-typo">
+        <div> <a class="mdui-text-color-theme-text category-link" href="/tech/categories/cms/">cms</a>><a class="mdui-text-color-theme-text category-link" href="/tech/categories/cms/MovableType/">MovableType</a></div>
+        <time class="dt-published" mdui-tooltip="{content:'投稿日：2009-03-23 12:18<br>編集日：2024-04-16 12:44'}" datetime="2009-03-22T15:18:48.000Z">2009-03-23</time>
+        
+        
+        <span>-</span>
+        <span><a class="tag-none-link" href="/tech/tags/MovableType/" rel="tag">MovableType</a> <a class="tag-none-link" href="/tech/tags/cron/" rel="tag">cron</a></span>
+        
+    </div>
+</div>
+
+    
+    
+    <div class="mdui-divider"></div>
+    <div class="mdui-card-content mdui-typo">
+        
+        <div class="p-summary" style="display:none"></div>
+        <main class="e-content"><p>MT改造をちまちま進めています。</p>
+<p>MTってやっぱり最高のパフォーマンスを得る為には、定期的に再構築した方が良いじゃないですか。</p>
+<p>そこで、<a target="_blank" rel="noopener" href="http://appnel.com/code/mt-rebuild">mt-rebuild</a>っとゆープラグインとcronを使って定期的に自動再構築できるようにしたのだー</p>
+<p>ていうかcronってなんじゃ？<br>っと最近まで思っていたのだけど、実はついこの間から、MTブログのエントリー予約機能を使うにあたってcronとゆーものをちょっと覚えたばかり。</p>
+<p>うーむ、これを使うとブログのマイコーがちょう楽ちんゲフンゲフン</p>
+<p>まあつまり、定期的に設定したタスクを実行してくれる便利な仕組みですね。</p>
+<p>再構築cronに関してはさっきテストしたんだけど、上手くいってるのかいってないのかいまいちよくわかりませんね☆（更新した箇所が無いので）</p>
+<p>ところでcronってどう読むの？クーロン？クローン？わたしはクロンで脳内再生されてた。</p>
+</main>
+        
+
+        
+
+        
+    </div>
+    
+</article>
+
     
         <article class="h-entry mdui-card mdui-hoverable mdui-shadow-1 mdui-m-y-2" style="opacity: 1; border-radius: 4px"
 >
@@ -522,53 +572,6 @@ pre{border: 1px solid #303030}
         <main class="e-content"><p>Macでもマウスホイールのイベントが使えるようにできる<a target="_blank" rel="noopener" href="http://www.libspark.org/wiki/SWFWheel">SWFWheel</a>を使ってみたのですが、Mac版Firefox（バージョンは2だった）で動作しなかったんですよねー。</p>
 <p>FlashをHTMLに貼る為のライブラリであるところのswfobjectを使ったら大丈夫だった。ってかそもそもswfobjectって結構標準的にみんな使ってるモノなんですねーHTMLコーディング最近全然やらなかったから知らなかった。</p>
 <p>というかコレ、バグ報告したほうがいいんだろうか？そもそもバグなのかどうか自信無いんですが。</p>
-</main>
-        
-
-        
-
-        
-    </div>
-    
-</article>
-
-    
-        <article class="h-entry mdui-card mdui-hoverable mdui-shadow-1 mdui-m-y-2" style="opacity: 1; border-radius: 4px"
->
-    
-    <div class="mdui-card-primary mdui-ripple">
-    <div class="mdui-card-primary-title">
-        <a role="heading" aria-level="1" class="u-url p-name mdui-text-color-theme-text" href="/tech/2009/02/29/">イベントリスナー登録の場所</a>
-        <a class="p-author h-card" style="display:none" href="https://junka.net/tech">Junka</a>
-        
-    </div>
-    <div class="mdui-card-primary-subtitle mdui-typo">
-        <div> <a class="mdui-text-color-theme-text category-link" href="/tech/categories/AS3/">AS3</a></div>
-        <time class="dt-published" mdui-tooltip="{content:'投稿日：2009-02-12 11:47<br>編集日：2024-04-16 12:44'}" datetime="2009-02-12T14:47:16.000Z">2009-02-12</time>
-        
-        
-        <span>-</span>
-        <span><a class="tag-none-link" href="/tech/tags/AS3/" rel="tag">AS3</a></span>
-        
-    </div>
-</div>
-
-    
-    
-    <div class="mdui-divider"></div>
-    <div class="mdui-card-content mdui-typo">
-        
-        <div class="p-summary" style="display:none"></div>
-        <main class="e-content"><p>ASの話題なら写真やイラストをアップしなくて済むので楽だなあと思っている順加です。代わりにソースコードでもアップしろって感じですけどこんばんは。</p>
-<p>三月の頭に向けて新しいサービスをリリースするので、今追い込みをかけているところなのですが、いかんせん初めてやることばかり（そもそもAS3で作るのが初めてだった）なので、ちょっとした簡単そうなことでもつまづき転んでつまづき起き上がって作ってますよ。</p>
-<p>んで今日の落とし穴は、ドラッグできるムービークリップが重なりあっていた時に、片方のイベントリスナーをstageに設定していたからもう片方がドラッグできなくなっちゃってたよ、というもの。</p>
-<p>イベントリスナーをそれぞれドラッグするMCに変更してことなきを得た。</p>
-<p>気づいてしまえばすごく簡単なことだったんだけど、解せないのは、イベントリスナーをstageに登録していなかった方のムービークリップを、別のムービークリップに入れ子にした途端にドラッグできなくなってしまったということ。それまではどちらもドラッグできたんですけど。</p>
-<p>あれ、なんか変な説明？<br>まあいいか。</p>
-<p>イベントリスナーの管理をしっかりやりたいです。</p>
-<p>§</p>
-<p>関係ないけどここで耳寄り情報！<br><a target="_blank" rel="noopener" href="http://level0.kayac.com/2009/02/as3duplicatemovieclip.php">AS3でduplicateMovieClipできちゃう？ - _level0.KAYAC</a></p>
-<p>タイトル通りですが、これまでduplicateMovieClipしたいことが何度かあったけど諦め(?)てきたのでかなり嬉しい情報。やった！</p>
 </main>
         
 

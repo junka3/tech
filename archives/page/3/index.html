@@ -67,7 +67,7 @@ pre{border: 1px solid #303030}
 <meta name="twitter:image" content="https://junka.net/tech/assets/images/sns_card_tech.png">
 <meta name="generator" content="Hexo 7.1.1"></head>
 
-<body class="mdui-theme-primary-cyan mdui-theme-accent-light-green mdui-appbar-with-toolbar ">
+<body class="mdui-theme-primary-cyan mdui-theme-accent-light-green mdui-appbar-with-toolbar mdui-drawer-body-left">
     <div class="mdui-theme-layout-dark">
     <header id="appbar" class="mdui-appbar mdui-appbar-fixed mdui-shadow-0 mdui-appbar-scroll-hide">
     <div class="mdui-toolbar">
@@ -79,7 +79,8 @@ pre{border: 1px solid #303030}
         
     </div>
 </header>
-    <aside class="mdui-drawer mdui-drawer-close">
+    
+        <aside class="mdui-drawer">
     <nav class="mdui-list" mdui-collapse="{accordion: true}">
         <a href="https://junka.net/" class="mdui-list-item mdui-ripple h-card">
             <div class="mdui-list-item-avatar">
@@ -120,6 +121,9 @@ pre{border: 1px solid #303030}
         </div>
         
     </nav>
+
+    
+
     <div class="mdui-divider"></div>
     <footer class="mdui-m-l-2 mdui-m-t-1 mdui-typo mdui-text-color-theme-disabled">
         <p class="mdui-m-b-0">
@@ -135,10 +139,69 @@ pre{border: 1px solid #303030}
     </footer>
 </aside>
 
+    
     </div>
     <div class="mdui-container-fluid mdui-theme-layout-dark mdui-center" style="max-width:1280px">
         <section class="h-feed mdui-theme-layout-dark mdui-color-transparent">
     <a href="https://junka.net/tech" class="p-name u-url" style="display:none">なんでもやりたい</a>
+    
+        <article class="h-entry mdui-card mdui-hoverable mdui-shadow-1 mdui-m-y-2" style="opacity: 1; border-radius: 4px"
+>
+    
+    <div class="mdui-card-primary mdui-ripple">
+    <div class="mdui-card-primary-title">
+        <a role="heading" aria-level="1" class="u-url p-name mdui-text-color-theme-text" href="/tech/2014/01/196/">記事の自動保存とリビジョン管理を無効にする</a>
+        <a class="p-author h-card" style="display:none" href="https://junka.net/tech">Junka</a>
+        
+    </div>
+    <div class="mdui-card-primary-subtitle mdui-typo">
+        <div> <a class="mdui-text-color-theme-text category-link" href="/tech/categories/cms/">cms</a>><a class="mdui-text-color-theme-text category-link" href="/tech/categories/cms/WordPress/">WordPress</a>><a class="mdui-text-color-theme-text category-link" href="/tech/categories/%E3%83%A1%E3%83%A2/">メモ</a></div>
+        <time class="dt-published" mdui-tooltip="{content:'投稿日：2014-01-31 03:03<br>編集日：2024-04-17 04:04'}" datetime="2014-01-31T06:03:13.000Z">2014-01-31</time>
+        
+        
+        <span>-</span>
+        <span><a class="tag-none-link" href="/tech/tags/PHP/" rel="tag">PHP</a> <a class="tag-none-link" href="/tech/tags/WordPress/" rel="tag">WordPress</a> <a class="tag-none-link" href="/tech/tags/%E3%83%96%E3%83%AD%E3%82%B0/" rel="tag">ブログ</a> <a class="tag-none-link" href="/tech/tags/%E3%83%A1%E3%83%A2/" rel="tag">メモ</a> <a class="tag-none-link" href="/tech/tags/%E3%83%AA%E3%83%93%E3%82%B8%E3%83%A7%E3%83%B3/" rel="tag">リビジョン</a> <a class="tag-none-link" href="/tech/tags/%E3%83%AA%E3%83%93%E3%82%B8%E3%83%A7%E3%83%B3%E7%AE%A1%E7%90%86/" rel="tag">リビジョン管理</a> <a class="tag-none-link" href="/tech/tags/%E4%BF%9D%E5%AD%98/" rel="tag">保存</a> <a class="tag-none-link" href="/tech/tags/%E7%84%A1%E5%8A%B9/" rel="tag">無効</a> <a class="tag-none-link" href="/tech/tags/%E7%AE%A1%E7%90%86/" rel="tag">管理</a> <a class="tag-none-link" href="/tech/tags/%E8%87%AA%E5%8B%95/" rel="tag">自動</a> <a class="tag-none-link" href="/tech/tags/%E8%87%AA%E5%8B%95%E4%BF%9D%E5%AD%98/" rel="tag">自動保存</a> <a class="tag-none-link" href="/tech/tags/%E8%A8%98%E4%BA%8B/" rel="tag">記事</a></span>
+        
+    </div>
+</div>
+
+    
+    
+    <div class="mdui-divider"></div>
+    <div class="mdui-card-content mdui-typo">
+        
+        <div class="p-summary" style="display:none"></div>
+        <main class="e-content"><p>WordPressの記事IDが連番にならずに飛び飛びで増えていくので、原因を調べたところ、リビジョン管理機能を使っているとそうなっちゃうらしいってことがわかったので、折角だからプラグインを使わずに無効化する方法を調べた。  </p>
+<p>wp-config.php  </p>
+<pre class="language-php" data-language="php"><code class="language-php"><span class="token comment">/** リビジョン管理を無効にする */</span>  
+<span class="token function">define</span><span class="token punctuation">(</span><span class="token constant">WP_POST_REVISIONS</span><span class="token punctuation">,</span> <span class="token constant boolean">false</span><span class="token punctuation">)</span><span class="token punctuation">;</span>  
+  
+<span class="token comment">/** 自動保存の間隔を5日にする（実質の無効） */</span>  
+<span class="token function">define</span><span class="token punctuation">(</span><span class="token constant">AUTOSAVE_INTERVAL</span><span class="token punctuation">,</span> <span class="token number">432000</span><span class="token punctuation">)</span><span class="token punctuation">;</span>  </code></pre>
+<p>↓このコードよりも前に記述すること  </p>
+<pre class="language-php" data-language="php"><code class="language-php"><span class="token comment">/** Sets up WordPress vars and included files. */</span>  
+<span class="token keyword">require_once</span><span class="token punctuation">(</span><span class="token constant">ABSPATH</span> <span class="token operator">.</span> <span class="token string single-quoted-string">'wp-settings.php'</span><span class="token punctuation">)</span><span class="token punctuation">;</span></code></pre>
+<p>また、自動保存の間隔を30日とかすごく長くしたら、表示がおかしくなった。<br>具体的には「下書きとして保存」や「公開」のボタンが高速で点滅するような感じ。  </p>
+<p>上記は5日に設定したら治った。  </p>
+<p>また、タイトルを入力した時に走る自動保存を無効にするために以下のコードをfunctions.phpに追加する。  </p>
+<p>functions.php  </p>
+<pre class="language-php" data-language="php"><code class="language-php"><span class="token comment">/* 記事のオートセーブを無効 */</span>
+<span class="token keyword">function</span> <span class="token function-definition function">disable_autosave</span><span class="token punctuation">(</span><span class="token punctuation">)</span> <span class="token punctuation">&#123;</span>
+<span class="token function">wp_deregister_script</span><span class="token punctuation">(</span><span class="token string single-quoted-string">'autosave'</span><span class="token punctuation">)</span><span class="token punctuation">;</span>  
+<span class="token punctuation">&#125;</span>  
+<span class="token function">add_action</span><span class="token punctuation">(</span><span class="token string single-quoted-string">'wp_print_scripts'</span><span class="token punctuation">,</span><span class="token string single-quoted-string">'disable_autosave'</span><span class="token punctuation">)</span><span class="token punctuation">;</span></code></pre>
+
+<p>参考サイトはいっぱいあってよくわからなくなったので割愛（ごめんなさい！！）</p>
+</main>
+        
+
+        
+
+        
+    </div>
+    
+</article>
+
     
         <article class="h-entry mdui-card mdui-hoverable mdui-shadow-1 mdui-m-y-2" style="opacity: 1; border-radius: 4px"
 >
@@ -603,53 +666,6 @@ shArr&#x3D;null;
 return retArr;  
 &#125;  </code></pre>
 <p>よろしくどうぞ☆</p>
-</main>
-        
-
-        
-
-        
-    </div>
-    
-</article>
-
-    
-        <article class="h-entry mdui-card mdui-hoverable mdui-shadow-1 mdui-m-y-2" style="opacity: 1; border-radius: 4px"
->
-    
-    <div class="mdui-card-primary mdui-ripple">
-    <div class="mdui-card-primary-title">
-        <a role="heading" aria-level="1" class="u-url p-name mdui-text-color-theme-text" href="/tech/2009/11/59/">iPhotoのサムネイルの様子がおかしい時は</a>
-        <a class="p-author h-card" style="display:none" href="https://junka.net/tech">Junka</a>
-        
-    </div>
-    <div class="mdui-card-primary-subtitle mdui-typo">
-        <div> <a class="mdui-text-color-theme-text category-link" href="/tech/categories/%E3%83%A1%E3%83%A2/">メモ</a></div>
-        <time class="dt-published" mdui-tooltip="{content:'投稿日：2009-11-01 09:26<br>編集日：2024-04-17 03:54'}" datetime="2009-11-01T12:26:28.000Z">2009-11-01</time>
-        
-        
-        <span>-</span>
-        <span><a class="tag-none-link" href="/tech/tags/Mac/" rel="tag">Mac</a> <a class="tag-none-link" href="/tech/tags/iPhoto/" rel="tag">iPhoto</a> <a class="tag-none-link" href="/tech/tags/%E3%82%B5%E3%83%A0%E3%83%8D%E3%82%A4%E3%83%AB/" rel="tag">サムネイル</a> <a class="tag-none-link" href="/tech/tags/%E3%83%A1%E3%83%A2/" rel="tag">メモ</a> <a class="tag-none-link" href="/tech/tags/%E6%99%82/" rel="tag">時</a> <a class="tag-none-link" href="/tech/tags/%E6%A7%98%E5%AD%90/" rel="tag">様子</a></span>
-        
-    </div>
-</div>
-
-    
-    
-    <div class="mdui-divider"></div>
-    <div class="mdui-card-content mdui-typo">
-        
-        <div class="p-summary" style="display:none"></div>
-        <main class="e-content"><p>iPhotoに登録している写真のサムネイルが、一部おかしいぞ？変だ！<br>一部の写真のサムネイルが、全く関係のない写真になってしまっていて、コリャ困ったなぁ、と思っていたのですが、「教えて！Google先生」したら、解決法を発見。  </p>
-<ol>
-<li>iPhotoが起動していたら終了する</li>
-<li>iPhoto Libraryの場所を確認（デフォルトでは、ホーム＞ピクチャ）</li>
-<li>iPhoto Libraryを右クリックして、パッケージの内容を表示。</li>
-<li>Thumbで始まる3つのファイルを、ゴミ箱に入れる。</li>
-<li>iPhotoを起動する</li>
-</ol>
-<p>と、「サムネールキャッシュを再構築中…」と出て、これが終了すれば正しいサムネイルになります。  </p>
-<p>以上備忘録。</p>
 </main>
         
 

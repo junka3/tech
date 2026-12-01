@@ -73,7 +73,7 @@ pre{border: 1px solid #303030}
 <meta name="twitter:image" content="https://junka.net/tech/assets/images/sns_card_tech.png">
 <meta name="generator" content="Hexo 7.1.1"></head>
 
-<body class="mdui-theme-primary-cyan mdui-theme-accent-light-green mdui-appbar-with-toolbar ">
+<body class="mdui-theme-primary-cyan mdui-theme-accent-light-green mdui-appbar-with-toolbar mdui-drawer-body-left">
     <div class="mdui-theme-layout-dark">
     <header id="appbar" class="mdui-appbar mdui-appbar-fixed mdui-shadow-0 mdui-appbar-scroll-hide">
     <div class="mdui-toolbar">
@@ -85,7 +85,8 @@ pre{border: 1px solid #303030}
         
     </div>
 </header>
-    <aside class="mdui-drawer mdui-drawer-close">
+    
+        <aside class="mdui-drawer">
     <nav class="mdui-list" mdui-collapse="{accordion: true}">
         <a href="https://junka.net/" class="mdui-list-item mdui-ripple h-card">
             <div class="mdui-list-item-avatar">
@@ -126,6 +127,46 @@ pre{border: 1px solid #303030}
         </div>
         
     </nav>
+
+    
+        
+
+        
+        <div class="mdui-divider"></div>
+        <div class="mdui-subheader mdui-text-color-theme-secondary">目次</div>
+        <div class="drawer-toc mdui-typo">
+            <ol class="drawer-toc-list"><li class="drawer-toc-list-item drawer-toc-list-level-3"><a class="drawer-toc-list-link" href="#%E5%9F%BA%E6%9C%AC%E6%96%B9%E9%87%9D"><span class="drawer-toc-list-text">基本方針</span></a></li><li class="drawer-toc-list-item drawer-toc-list-level-3"><a class="drawer-toc-list-link" href="#%E3%83%86%E3%83%BC%E3%83%9E%E3%80%8CCards%E3%80%8D%E3%81%AE%E5%A0%B4%E5%90%88"><span class="drawer-toc-list-text">テーマ「Cards」の場合</span></a></li><li class="drawer-toc-list-item drawer-toc-list-level-3"><a class="drawer-toc-list-link" href="#%E3%83%86%E3%83%BC%E3%83%9E%E3%80%8CM%E3%80%8D%E3%81%AE%E5%A0%B4%E5%90%88"><span class="drawer-toc-list-text">テーマ「M」の場合</span></a></li></ol>
+        </div>
+        <style>
+.drawer-toc-list {
+  padding-left: 1.2em !important;
+}
+
+.drawer-toc {
+  padding: 0 16px 12px;
+  font-size: 13px;
+}
+
+.drawer-toc ul {
+  padding-left: 16px;
+  margin: 0;
+  list-style: none;
+}
+
+.drawer-toc li {
+  margin: 6px 0;
+  list-style: none;
+}
+
+.drawer-toc a {
+  display: block;
+  text-decoration: none;
+  line-height: 1.5;
+}
+        </style>
+        
+    
+
     <div class="mdui-divider"></div>
     <footer class="mdui-m-l-2 mdui-m-t-1 mdui-typo mdui-text-color-theme-disabled">
         <p class="mdui-m-b-0">
@@ -141,6 +182,7 @@ pre{border: 1px solid #303030}
     </footer>
 </aside>
 
+    
     </div>
     <div class="mdui-container-fluid mdui-theme-layout-dark mdui-center" style="max-width:1280px">
         <article class="h-entry mdui-card mdui-hoverable mdui-shadow-1 mdui-m-y-2" style="opacity: 1; border-radius: 4px"
@@ -274,9 +316,10 @@ pre{border: 1px solid #303030}
 <nav class="mdui-theme-layout-dark mdui-color-transparent mdui-row mdui-m-b-2">
     
         <div class="mdui-col-xs-12 mdui-m-b-2">
-            <span disabled class="extend prev mdui-btn mdui-ripple mdui-float-left" rel="prev">
-                <i class="mdui-icon mdui-icon-left material-icons">arrow_back</i>
-            </span>
+            <a class="extend prev mdui-btn mdui-ripple mdui-float-left mdui-text-truncate" rel="prev"
+                style="max-width: 100%" href="/tech/2026/12/255/">
+                <i class="mdui-icon mdui-icon-left material-icons">arrow_back</i>記事に目次機能をつける
+            </a>
         </div>
     
         <div class="mdui-col-xs-12">

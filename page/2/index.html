@@ -67,7 +67,7 @@ pre{border: 1px solid #303030}
 <meta name="twitter:image" content="https://junka.net/tech/assets/images/sns_card_tech.png">
 <meta name="generator" content="Hexo 7.1.1"></head>
 
-<body class="mdui-theme-primary-cyan mdui-theme-accent-light-green mdui-appbar-with-toolbar ">
+<body class="mdui-theme-primary-cyan mdui-theme-accent-light-green mdui-appbar-with-toolbar mdui-drawer-body-left">
     <div class="mdui-theme-layout-dark">
     <header id="appbar" class="mdui-appbar mdui-appbar-fixed mdui-shadow-0 mdui-appbar-scroll-hide">
     <div class="mdui-toolbar">
@@ -79,7 +79,8 @@ pre{border: 1px solid #303030}
         
     </div>
 </header>
-    <aside class="mdui-drawer mdui-drawer-close">
+    
+        <aside class="mdui-drawer">
     <nav class="mdui-list" mdui-collapse="{accordion: true}">
         <a href="https://junka.net/" class="mdui-list-item mdui-ripple h-card">
             <div class="mdui-list-item-avatar">
@@ -120,6 +121,9 @@ pre{border: 1px solid #303030}
         </div>
         
     </nav>
+
+    
+
     <div class="mdui-divider"></div>
     <footer class="mdui-m-l-2 mdui-m-t-1 mdui-typo mdui-text-color-theme-disabled">
         <p class="mdui-m-b-0">
@@ -135,10 +139,72 @@ pre{border: 1px solid #303030}
     </footer>
 </aside>
 
+    
     </div>
     <div class="mdui-container-fluid mdui-theme-layout-dark mdui-center" style="max-width:1280px">
         <section class="h-feed mdui-theme-layout-dark mdui-color-transparent">
     <a href="https://junka.net/tech" class="p-name u-url" style="display:none">なんでもやりたい</a>
+    
+        <article class="h-entry mdui-card mdui-hoverable mdui-shadow-1 mdui-m-y-2" style="opacity: 1; border-radius: 4px"
+>
+    
+    <div class="mdui-card-primary mdui-ripple">
+    <div class="mdui-card-primary-title">
+        <a role="heading" aria-level="1" class="u-url p-name mdui-text-color-theme-text" href="/tech/2018/02/242/">Twitterの2つのアカウント間で、ユーザー名（@ナントカ）同士を入れ替えた</a>
+        <a class="p-author h-card" style="display:none" href="https://junka.net/tech">Junka</a>
+        
+    </div>
+    <div class="mdui-card-primary-subtitle mdui-typo">
+        <div> <a class="mdui-text-color-theme-text category-link" href="/tech/categories/%E3%83%91%E3%82%BD%E3%82%B3%E3%83%B3%E7%92%B0%E5%A2%83/">パソコン環境</a>><a class="mdui-text-color-theme-text category-link" href="/tech/categories/%E9%9B%91%E8%AB%87/">雑談</a></div>
+        <time class="dt-published" mdui-tooltip="{content:'投稿日：2018-02-22 11:00<br>編集日：2024-04-17 03:54'}" datetime="2018-02-22T14:00:33.000Z">2018-02-22</time>
+        
+        
+        <span>-</span>
+        <span><a class="tag-none-link" href="/tech/tags/2/" rel="tag">2</a> <a class="tag-none-link" href="/tech/tags/SNS/" rel="tag">SNS</a> <a class="tag-none-link" href="/tech/tags/Twitter/" rel="tag">Twitter</a> <a class="tag-none-link" href="/tech/tags/%E3%82%A2%E3%82%AB%E3%82%A6%E3%83%B3%E3%83%88/" rel="tag">アカウント</a> <a class="tag-none-link" href="/tech/tags/%E3%83%A6%E3%83%BC%E3%82%B6%E3%83%BC/" rel="tag">ユーザー</a> <a class="tag-none-link" href="/tech/tags/%E3%83%A6%E3%83%BC%E3%82%B6%E3%83%BC%E5%90%8D%E5%85%A5%E3%82%8C%E6%9B%BF%E3%81%88/" rel="tag">ユーザー名入れ替え</a> <a class="tag-none-link" href="/tech/tags/%E5%90%8C%E5%A3%AB/" rel="tag">同士</a> <a class="tag-none-link" href="/tech/tags/%E8%A4%87%E6%95%B0%E3%82%A2%E3%82%AB%E3%82%A6%E3%83%B3%E3%83%88/" rel="tag">複数アカウント</a></span>
+        
+    </div>
+</div>
+
+    
+    
+    <div class="mdui-divider"></div>
+    <div class="mdui-card-content mdui-typo">
+        
+        <div class="p-summary" style="display:none"></div>
+        <main class="e-content"><p>詳しい経緯は省くけど、わたしはメインのTwitterアカウント「@junka_net」の他に、故・秋元きつね氏に憧れてなんとなく取った「@_junka」というアカウントもあったわけです。  </p>
+<p>ふと思いついて、サブアカのほうで順加の巣の更新情報を流そうって思った。けど、そうすると、ユーザー名はメインと入れ替えたほうが自然かと思いまして。  </p>
+<p>Twitterって、ユーザー名（@ナントカ）を自由に変更できるのよね。（変更名がその瞬間に空いていれば）  </p>
+<p>そういうわけでやってみました。2つの既存アカ同士のユーザー名入れ替え。  </p>
+<p>ひとつ大きな懸念点。  </p>
+<p><strong>変更作業中に他の誰かにユーザー名をとられないか？</strong>  </p>
+<p>これはもう、素早く作業完了させるしかない。<br>考えられるやり方としては、ブラウザのシークレットモードのウィンドウを用意して（2種類のブラウザを使ってもイイかな）2つのアカウントに同時ログインして作業。  </p>
+<p>でもわたしの場合は、パソコンとスマホ（iPhone）でやってみました。  </p>
+<img src="/tech/assets/wp-uploads/2018/02/IMG_0905-169x300.jpg" class="" width="400">  
+<p>iOSのTwitterアプリを使って、サブアカでログイン。<br>設定とプライバシーをタップして…  </p>
+<img src="/tech/assets/wp-uploads/2018/02/IMG_0907-169x300.jpg" class="" width="400" title="](&#x2F;assets&#x2F;wp-uploads&#x2F;2018&#x2F;02&#x2F;IMG_0906-169x300.jpg){% img &#x2F;assets&#x2F;wp-uploads&#x2F;2018&#x2F;02&#x2F;IMG_0906-169x300.jpg 400 %}![">  
+<p>「アカウント」→「ユーザー名」とタップ  </p>
+<img src="/tech/assets/wp-uploads/2018/02/IMG_0908-169x300.png" class="" width="400">  
+<p>現在のユーザー名が表示されているのを確認して、新規の入力欄をタップ。すると、確認ダイアログが出るので「次へ」をタップすると入力できるようになる。  </p>
+<p>ここで適当なユーザー名（なんでもOK）を入力して確定する前の状態で待機。  </p>
+<img src="/tech/assets/wp-uploads/2018/02/desktop1-121x300.png" class="" width="400">  
+<p>次は、パソコンのブラウザでTwitterにアクセスしてメインアカウントでログイン、「設定とプライバシー」をクリックして  </p>
+<img src="/tech/assets/wp-uploads/2018/02/desktop2-300x191.jpg" class="" width="400">  
+<p>「ユーザー名」のところに、サブアカのユーザー名を入力。この時点ではサブアカのユーザー名は使えないって言われるので、適当な1文字を追加して待機。  </p>
+<p>ここから急いで！<br>サブアカ（iPhone側）のユーザー名変更を確定させる<br>↓<br>完了を確認<br>↓<br>メインアカ（パソコン側）のユーザー名を1文字削除（かつてのサブアカのユーザー名の状態にする）<br>↓<br>ユーザー名使用できることを確認<br>↓<br>画面の下の方にある、「変更を保存」というボタンをクリック<br>↓<br>パスワードを聞いてくるので、このアカウントのパスワードを入力<br>↓<br>送信！メインアカ完了！<br>（スクショがなくてごめん）  </p>
+<p>安心するのはまだ早い。<br>今度はiPhoneを操作してサブアカのユーザー名を、かつてのメインアカのユーザー名に変更だ！<br>さっきと同じ操作をしてちょっちょいのちょいで完了。  </p>
+<p>無事にユーザー名を入れ替えましたとさ。  </p>
+<p>ユーザー名って、手放したらしばらくは使えませんみたいな機能ってTwitterには無いんだね。  </p>
+<p>そんなわたしのTwitterアカウントは<a target="_blank" rel="noopener" href="https://twitter.com/_junka">こちら</a>です</p>
+</main>
+        
+
+        
+
+        
+    </div>
+    
+</article>
+
     
         <article class="h-entry mdui-card mdui-hoverable mdui-shadow-1 mdui-m-y-2" style="opacity: 1; border-radius: 4px"
 >
@@ -606,64 +672,6 @@ scrollPoint <span class="token operator">=</span> <span class="token function">C
 </ol>
 <p>わたしはメインのメールを受信できない時でも読めるように、WILLCOMのメアドに転送して使っているだけなので、内容が切れたりすることについては問題無かった。  </p>
 <p>以上</p>
-</main>
-        
-
-        
-
-        
-    </div>
-    
-</article>
-
-    
-        <article class="h-entry mdui-card mdui-hoverable mdui-shadow-1 mdui-m-y-2" style="opacity: 1; border-radius: 4px"
->
-    
-    <div class="mdui-card-primary mdui-ripple">
-    <div class="mdui-card-primary-title">
-        <a role="heading" aria-level="1" class="u-url p-name mdui-text-color-theme-text" href="/tech/2014/01/196/">記事の自動保存とリビジョン管理を無効にする</a>
-        <a class="p-author h-card" style="display:none" href="https://junka.net/tech">Junka</a>
-        
-    </div>
-    <div class="mdui-card-primary-subtitle mdui-typo">
-        <div> <a class="mdui-text-color-theme-text category-link" href="/tech/categories/cms/">cms</a>><a class="mdui-text-color-theme-text category-link" href="/tech/categories/cms/WordPress/">WordPress</a>><a class="mdui-text-color-theme-text category-link" href="/tech/categories/%E3%83%A1%E3%83%A2/">メモ</a></div>
-        <time class="dt-published" mdui-tooltip="{content:'投稿日：2014-01-31 03:03<br>編集日：2024-04-17 04:04'}" datetime="2014-01-31T06:03:13.000Z">2014-01-31</time>
-        
-        
-        <span>-</span>
-        <span><a class="tag-none-link" href="/tech/tags/PHP/" rel="tag">PHP</a> <a class="tag-none-link" href="/tech/tags/WordPress/" rel="tag">WordPress</a> <a class="tag-none-link" href="/tech/tags/%E3%83%96%E3%83%AD%E3%82%B0/" rel="tag">ブログ</a> <a class="tag-none-link" href="/tech/tags/%E3%83%A1%E3%83%A2/" rel="tag">メモ</a> <a class="tag-none-link" href="/tech/tags/%E3%83%AA%E3%83%93%E3%82%B8%E3%83%A7%E3%83%B3/" rel="tag">リビジョン</a> <a class="tag-none-link" href="/tech/tags/%E3%83%AA%E3%83%93%E3%82%B8%E3%83%A7%E3%83%B3%E7%AE%A1%E7%90%86/" rel="tag">リビジョン管理</a> <a class="tag-none-link" href="/tech/tags/%E4%BF%9D%E5%AD%98/" rel="tag">保存</a> <a class="tag-none-link" href="/tech/tags/%E7%84%A1%E5%8A%B9/" rel="tag">無効</a> <a class="tag-none-link" href="/tech/tags/%E7%AE%A1%E7%90%86/" rel="tag">管理</a> <a class="tag-none-link" href="/tech/tags/%E8%87%AA%E5%8B%95/" rel="tag">自動</a> <a class="tag-none-link" href="/tech/tags/%E8%87%AA%E5%8B%95%E4%BF%9D%E5%AD%98/" rel="tag">自動保存</a> <a class="tag-none-link" href="/tech/tags/%E8%A8%98%E4%BA%8B/" rel="tag">記事</a></span>
-        
-    </div>
-</div>
-
-    
-    
-    <div class="mdui-divider"></div>
-    <div class="mdui-card-content mdui-typo">
-        
-        <div class="p-summary" style="display:none"></div>
-        <main class="e-content"><p>WordPressの記事IDが連番にならずに飛び飛びで増えていくので、原因を調べたところ、リビジョン管理機能を使っているとそうなっちゃうらしいってことがわかったので、折角だからプラグインを使わずに無効化する方法を調べた。  </p>
-<p>wp-config.php  </p>
-<pre class="language-php" data-language="php"><code class="language-php"><span class="token comment">/** リビジョン管理を無効にする */</span>  
-<span class="token function">define</span><span class="token punctuation">(</span><span class="token constant">WP_POST_REVISIONS</span><span class="token punctuation">,</span> <span class="token constant boolean">false</span><span class="token punctuation">)</span><span class="token punctuation">;</span>  
-  
-<span class="token comment">/** 自動保存の間隔を5日にする（実質の無効） */</span>  
-<span class="token function">define</span><span class="token punctuation">(</span><span class="token constant">AUTOSAVE_INTERVAL</span><span class="token punctuation">,</span> <span class="token number">432000</span><span class="token punctuation">)</span><span class="token punctuation">;</span>  </code></pre>
-<p>↓このコードよりも前に記述すること  </p>
-<pre class="language-php" data-language="php"><code class="language-php"><span class="token comment">/** Sets up WordPress vars and included files. */</span>  
-<span class="token keyword">require_once</span><span class="token punctuation">(</span><span class="token constant">ABSPATH</span> <span class="token operator">.</span> <span class="token string single-quoted-string">'wp-settings.php'</span><span class="token punctuation">)</span><span class="token punctuation">;</span></code></pre>
-<p>また、自動保存の間隔を30日とかすごく長くしたら、表示がおかしくなった。<br>具体的には「下書きとして保存」や「公開」のボタンが高速で点滅するような感じ。  </p>
-<p>上記は5日に設定したら治った。  </p>
-<p>また、タイトルを入力した時に走る自動保存を無効にするために以下のコードをfunctions.phpに追加する。  </p>
-<p>functions.php  </p>
-<pre class="language-php" data-language="php"><code class="language-php"><span class="token comment">/* 記事のオートセーブを無効 */</span>
-<span class="token keyword">function</span> <span class="token function-definition function">disable_autosave</span><span class="token punctuation">(</span><span class="token punctuation">)</span> <span class="token punctuation">&#123;</span>
-<span class="token function">wp_deregister_script</span><span class="token punctuation">(</span><span class="token string single-quoted-string">'autosave'</span><span class="token punctuation">)</span><span class="token punctuation">;</span>  
-<span class="token punctuation">&#125;</span>  
-<span class="token function">add_action</span><span class="token punctuation">(</span><span class="token string single-quoted-string">'wp_print_scripts'</span><span class="token punctuation">,</span><span class="token string single-quoted-string">'disable_autosave'</span><span class="token punctuation">)</span><span class="token punctuation">;</span></code></pre>
-
-<p>参考サイトはいっぱいあってよくわからなくなったので割愛（ごめんなさい！！）</p>
 </main>
         
 
