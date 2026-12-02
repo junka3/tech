@@ -154,6 +154,77 @@ pre{border: 1px solid #303030}
     
     <div class="mdui-card-primary mdui-ripple">
     <div class="mdui-card-primary-title">
+        <a role="heading" aria-level="1" class="u-url p-name mdui-text-color-theme-text" href="/tech/2018/03/248/">【Mac開発環境】MySQL5.7をアンインストールして5.6をインストールした</a>
+        <a class="p-author h-card" style="display:none" href="https://junka.net/tech">Junka</a>
+        
+    </div>
+    <div class="mdui-card-primary-subtitle mdui-typo">
+    
+        <div class="mdui-text-color-theme-text category">
+            
+                <a href="/tech/categories/%E3%83%91%E3%82%BD%E3%82%B3%E3%83%B3%E7%92%B0%E5%A2%83/">パソコン環境</a>
+            
+        </div>
+    
+        <time class="dt-published" mdui-tooltip="{content:'投稿日：2018-03-06 10:55<br>編集日：2024-04-18 09:05'}" datetime="2018-03-06T13:55:46.000Z">2018-03-06</time>
+        
+        
+        <span>-</span>
+        <span><a class="tag-none-link" href="/tech/tags/5-6/" rel="tag">5.6</a> <a class="tag-none-link" href="/tech/tags/5-7/" rel="tag">5.7</a> <a class="tag-none-link" href="/tech/tags/Homebrew/" rel="tag">Homebrew</a> <a class="tag-none-link" href="/tech/tags/Mac/" rel="tag">Mac</a> <a class="tag-none-link" href="/tech/tags/MySQL/" rel="tag">MySQL</a> <a class="tag-none-link" href="/tech/tags/%E3%82%A2%E3%83%B3/" rel="tag">アン</a> <a class="tag-none-link" href="/tech/tags/%E3%82%A2%E3%83%B3%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB/" rel="tag">アンインストール</a> <a class="tag-none-link" href="/tech/tags/%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB/" rel="tag">インストール</a> <a class="tag-none-link" href="/tech/tags/%E3%83%80%E3%82%A6%E3%83%B3%E3%82%B0%E3%83%AC%E3%83%BC%E3%83%89/" rel="tag">ダウングレード</a> <a class="tag-none-link" href="/tech/tags/%E7%92%B0%E5%A2%83/" rel="tag">環境</a> <a class="tag-none-link" href="/tech/tags/%E9%96%8B%E7%99%BA/" rel="tag">開発</a></span>
+        
+    </div>
+</div>
+
+    
+    
+    <div class="mdui-divider"></div>
+    <div class="mdui-card-content mdui-typo">
+        
+        <div class="p-summary" style="display:none"></div>
+        <main class="e-content"><p>先日、Homebrewを使って、Mac開発環境にMySQLを入れた。<br>↓ここを参考にした。<br><a target="_blank" rel="noopener" href="https://qiita.com/hkusu/items/cda3e8461e7a46ecf25d">https://qiita.com/hkusu/items/cda3e8461e7a46ecf25d</a>  </p>
+<p>5.7系がインストールされたのだけど、色々あって5.6にダウングレードすることにした。<br>↓まずはここを参考にアンインストール<br><a target="_blank" rel="noopener" href="https://qiita.com/sato11/items/ba887a5655217f60f2a2">https://qiita.com/sato11/items/ba887a5655217f60f2a2</a>  </p>
+<p>上記に従ってバージョン指定インストール  </p>
+<pre class="language-bash" data-language="bash"><code class="language-bash">$ brew <span class="token function">install</span> homebrew/versions/mysql56  </code></pre>
+<p>しようとすると、<br>homebrewのversionsは廃止されました的なメッセージが出た。  </p>
+<p>なので、  </p>
+<pre class="language-bash" data-language="bash"><code class="language-bash">$ brew search mysql  </code></pre>
+<p>として出てきたリストの中に  </p>
+<pre class="language-bash" data-language="bash"><code class="language-bash">mysql@5.6  </code></pre>
+<p>というのがあったので、  </p>
+<pre class="language-bash" data-language="bash"><code class="language-bash">$ brew <span class="token function">install</span> mysql@5.6  </code></pre>
+<p>する。  </p>
+<p>では、確認  </p>
+<pre class="language-bash" data-language="bash"><code class="language-bash">$ mysql  </code></pre>
+<p>すると、command is not found 的なメッセージ。<br>↓対処<br><a target="_blank" rel="noopener" href="https://qiita.com/owlbeck/items/fff7125d3f56dfde8b50">https://qiita.com/owlbeck/items/fff7125d3f56dfde8b50</a><br>↓<br>インストールされていることを確認  </p>
+<pre class="language-bash" data-language="bash"><code class="language-bash">$ <span class="token function">ls</span> /usr/local/Cellar/mysql*  </code></pre>
+<pre class="language-bash" data-language="bash"><code class="language-bash">$ brew unlink mysql@5.6  
+$ brew <span class="token function">link</span> <span class="token parameter variable">--force</span> mysql56  </code></pre>
+<pre class="language-bash" data-language="bash"><code class="language-bash">$ <span class="token builtin class-name">echo</span> <span class="token string">'export PATH="/usr/local/opt/mysql@5.6/bin:$PATH"'</span> <span class="token operator">>></span> ~/.bash_profile  </code></pre>
+<p>パスが通ったら、MySQLサーバを起動  </p>
+<pre class="language-bash" data-language="bash"><code class="language-bash">$ mysql.server start  </code></pre>
+<p>すると、<br>The server quit without updating PID file<br>とかなんとか。<br>↓<br><a target="_blank" rel="noopener" href="https://qiita.com/mogetarou/items/e34ca51d3756d55d7800">https://qiita.com/mogetarou/items/e34ca51d3756d55d7800</a><br>↓で  </p>
+<pre class="language-bash" data-language="bash"><code class="language-bash"><span class="token variable">$sudo</span> <span class="token function">chown</span> <span class="token parameter variable">-R</span> _mysql:_mysql /usr/local/var/mysql  </code></pre>
+<pre class="language-bash" data-language="bash"><code class="language-bash"><span class="token variable">$sudo</span> mysql.server start  
+Starting MySQL  
+<span class="token builtin class-name">.</span> SUCCESS<span class="token operator">!</span>  </code></pre>
+<p>やっと起動できた！  </p>
+<p>=完&#x3D;</p>
+</main>
+        
+
+        
+
+        
+    </div>
+    
+</article>
+
+    
+        <article class="h-entry mdui-card mdui-hoverable mdui-shadow-1 mdui-m-y-2" style="opacity: 1; border-radius: 4px"
+>
+    
+    <div class="mdui-card-primary mdui-ripple">
+    <div class="mdui-card-primary-title">
         <a role="heading" aria-level="1" class="u-url p-name mdui-text-color-theme-text" href="/tech/2018/02/246/">WordPressのマルチブログで画像がアップロードできなかった件</a>
         <a class="p-author h-card" style="display:none" href="https://junka.net/tech">Junka</a>
         
@@ -702,61 +773,6 @@ scrollPoint <span class="token operator">=</span> <span class="token function">C
 <p>基本的にイージーミスが原因のことが多いみたい。  </p>
 <p>今回の場合は、ストーリーボードで配置したインスタンスをコードに接続した時に生成されたコードを消しっぱなしにしたせいだった。  </p>
 <p>ストーリーボードのコネクションインスペクタから当該部分を削除したら動くようになった。</p>
-</main>
-        
-
-        
-
-        
-    </div>
-    
-</article>
-
-    
-        <article class="h-entry mdui-card mdui-hoverable mdui-shadow-1 mdui-m-y-2" style="opacity: 1; border-radius: 4px"
->
-    
-    <div class="mdui-card-primary mdui-ripple">
-    <div class="mdui-card-primary-title">
-        <a role="heading" aria-level="1" class="u-url p-name mdui-text-color-theme-text" href="/tech/2014/02/197/">ステータスバーの文字を白っぽくする</a>
-        <a class="p-author h-card" style="display:none" href="https://junka.net/tech">Junka</a>
-        
-    </div>
-    <div class="mdui-card-primary-subtitle mdui-typo">
-    
-        <div class="mdui-text-color-theme-text category">
-            
-                <a href="/tech/categories/%E3%83%A1%E3%83%A2/">メモ</a>
-            
-                <a href="/tech/categories/sm-app/">sm-app</a>
-            
-                <a href="/tech/categories/sm-app/iOS/">iOS</a>
-            
-        </div>
-    
-        <time class="dt-published" mdui-tooltip="{content:'投稿日：2014-02-06 02:17<br>編集日：2024-04-17 03:54'}" datetime="2014-02-06T05:17:00.000Z">2014-02-06</time>
-        
-        
-        <span>-</span>
-        <span><a class="tag-none-link" href="/tech/tags/objective-c/" rel="tag">objective-c</a> <a class="tag-none-link" href="/tech/tags/%E3%82%B9%E3%83%86%E3%83%BC%E3%82%BF%E3%82%B9/" rel="tag">ステータス</a> <a class="tag-none-link" href="/tech/tags/%E3%83%90%E3%83%BC/" rel="tag">バー</a> <a class="tag-none-link" href="/tech/tags/%E6%96%87%E5%AD%97/" rel="tag">文字</a></span>
-        
-    </div>
-</div>
-
-    
-    
-    <div class="mdui-divider"></div>
-    <div class="mdui-card-content mdui-typo">
-        
-        <div class="p-summary" style="display:none"></div>
-        <main class="e-content"><p>掲題の件、自分用のメモです。  </p>
-<p>1.p-listに「View controller-based status bar appearance」を追加して、Valueを「YES」に設定する。<br>p-listっていうのは、Supporting Filesってフォルダ？に入ってる「.plist」ファイルのことだ。  </p>
-<p>2.viewControllerに下記のメソッドを追加  </p>
-<pre class="language-c" data-language="c"><code class="language-c"><span class="token operator">-</span> <span class="token punctuation">(</span>UIStatusBarStyle<span class="token punctuation">)</span>preferredStatusBarStyle  
-<span class="token punctuation">&#123;</span>  
-<span class="token keyword">return</span> UIStatusBarStyleLightContent<span class="token punctuation">;</span>  
-<span class="token punctuation">&#125;</span>  </code></pre>
-<p><a target="_blank" rel="noopener" href="http://tryworks-design.com/?p=2333">こちら参考にしました</a></p>
 </main>
         
 

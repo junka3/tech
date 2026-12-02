@@ -154,6 +154,57 @@ pre{border: 1px solid #303030}
     
     <div class="mdui-card-primary mdui-ripple">
     <div class="mdui-card-primary-title">
+        <a role="heading" aria-level="1" class="u-url p-name mdui-text-color-theme-text" href="/tech/2009/03/41/">ACPrintManagerを修正</a>
+        <a class="p-author h-card" style="display:none" href="https://junka.net/tech">Junka</a>
+        
+    </div>
+    <div class="mdui-card-primary-subtitle mdui-typo">
+    
+        <div class="mdui-text-color-theme-text category">
+            
+                <a href="/tech/categories/JavaScript/">JavaScript</a>
+            
+                <a href="/tech/categories/%E3%83%A1%E3%83%A2/">メモ</a>
+            
+        </div>
+    
+        <time class="dt-published" mdui-tooltip="{content:'投稿日：2009-03-24 10:33<br>編集日：2024-04-17 03:54'}" datetime="2009-03-24T01:33:31.000Z">2009-03-24</time>
+        
+        
+        <span>-</span>
+        <span><a class="tag-none-link" href="/tech/tags/ACPrintManager/" rel="tag">ACPrintManager</a> <a class="tag-none-link" href="/tech/tags/Flash/" rel="tag">Flash</a> <a class="tag-none-link" href="/tech/tags/JavaScript/" rel="tag">JavaScript</a> <a class="tag-none-link" href="/tech/tags/%E4%BF%AE%E6%AD%A3/" rel="tag">修正</a></span>
+        
+    </div>
+</div>
+
+    
+    
+    <div class="mdui-divider"></div>
+    <div class="mdui-card-content mdui-typo">
+        
+        <div class="p-summary" style="display:none"></div>
+        <main class="e-content"><p><a target="_blank" rel="noopener" href="http://www.anychart.com/blog/projects/acprintmanager/">ACPrintManager</a>を使ってFlashを含むコンテンツをプリント可能にするにあたって、いくつか問題点が出てきたんです。（<a href="/tech/2009/03/%E3%81%9F%E3%83%BC%E3%81%AE%E3%81%97%E3%83%BC%E3%81%84%EF%BC%882%E5%9B%9E%E7%9B%AE%EF%BC%89">前回記事</a>）</p>
+<p>Flashコンテンツって大抵は動的コンテンツじゃないですか。</p>
+<p>例えば画面遷移した時とか、プリント用の画像を生成するメソッドを呼ぶ度に、プリント用画像が上書きされずに、どんどん下へ追加されていっちゃうんですよ。ずらーっと。</p>
+<p>そこでACPrintManager.jsを修正。<br>jsが画像を受け取って表示する辺りのコードをちょいと弄ります。（103行目辺り）</p>
+<p>&#x2F;&#x2F;step #5: get image<br>if(parent.imgObj){<br>parent.imgObj.src&#x3D;null;<br>}<br>（中略…画像を表示したり処理するコード）<br>parent.imgObj &#x3D; img;</p>
+<p>色々試したんだけどこうするのが一番確実だった。<br>ていうかJavaScriptの勉強になった。asの兄弟だけあって理解しやすい。jsも楽しいなあー</p>
+</main>
+        
+
+        
+
+        
+    </div>
+    
+</article>
+
+    
+        <article class="h-entry mdui-card mdui-hoverable mdui-shadow-1 mdui-m-y-2" style="opacity: 1; border-radius: 4px"
+>
+    
+    <div class="mdui-card-primary mdui-ripple">
+    <div class="mdui-card-primary-title">
         <a role="heading" aria-level="1" class="u-url p-name mdui-text-color-theme-text" href="/tech/2009/03/40/">cronうまくいってるっぽい</a>
         <a class="p-author h-card" style="display:none" href="https://junka.net/tech">Junka</a>
         
@@ -320,9 +371,9 @@ pre{border: 1px solid #303030}
     
         <div class="mdui-text-color-theme-text category">
             
-                <a href="/tech/categories/Flash/">Flash</a>
-            
                 <a href="/tech/categories/%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88/">イベント</a>
+            
+                <a href="/tech/categories/Flash/">Flash</a>
             
         </div>
     
@@ -606,55 +657,6 @@ pre{border: 1px solid #303030}
 <p>という自分メモ。</p>
 <p>どこにイベントリスナーを登録するかとか、しっかり考えておかないとごっちゃごっちゃになるよね。という話。</p>
 <p>3月初にリリース予定の新サービス制作がいよいよ大詰めなのでした。</p>
-</main>
-        
-
-        
-
-        
-    </div>
-    
-</article>
-
-    
-        <article class="h-entry mdui-card mdui-hoverable mdui-shadow-1 mdui-m-y-2" style="opacity: 1; border-radius: 4px"
->
-    
-    <div class="mdui-card-primary mdui-ripple">
-    <div class="mdui-card-primary-title">
-        <a role="heading" aria-level="1" class="u-url p-name mdui-text-color-theme-text" href="/tech/2009/02/31/">Math.polar</a>
-        <a class="p-author h-card" style="display:none" href="https://junka.net/tech">Junka</a>
-        
-    </div>
-    <div class="mdui-card-primary-subtitle mdui-typo">
-    
-        <div class="mdui-text-color-theme-text category">
-            
-                <a href="/tech/categories/AS3/">AS3</a>
-            
-                <a href="/tech/categories/Flash/">Flash</a>
-            
-        </div>
-    
-        <time class="dt-published" mdui-tooltip="{content:'投稿日：2009-02-25 01:13<br>編集日：2024-04-16 12:44'}" datetime="2009-02-24T16:13:18.000Z">2009-02-25</time>
-        
-        
-        <span>-</span>
-        <span><a class="tag-none-link" href="/tech/tags/AS3/" rel="tag">AS3</a> <a class="tag-none-link" href="/tech/tags/Math/" rel="tag">Math</a> <a class="tag-none-link" href="/tech/tags/oop/" rel="tag">oop</a> <a class="tag-none-link" href="/tech/tags/sketchbook/" rel="tag">sketchbook</a> <a class="tag-none-link" href="/tech/tags/%E3%83%A9%E3%82%A4%E3%83%96%E3%83%A9%E3%83%AA/" rel="tag">ライブラリ</a></span>
-        
-    </div>
-</div>
-
-    
-    
-    <div class="mdui-divider"></div>
-    <div class="mdui-card-content mdui-typo">
-        
-        <div class="p-summary" style="display:none"></div>
-        <main class="e-content"><p>Flashを使って円グラフを描く仕事をしていました。</p>
-<p>まだよく調べてないけど、扇形を描くしくみが元々あったっぽいのだけど、円グラフの描画はfladdictさんの<a target="_blank" rel="noopener" href="http://sketchbook.libspark.org/">Sketchbook</a>とゆーライブラリを使いました。</p>
-<p>んでマウスオーバーでデータの内容っぽいものを吹き出しで出す時に、吹き出しの位置をどうやって計算しよう、って小一時間悩んで、帰ってお風呂入ってたら円周上の座標を求めればいいんだっ、と閃いたのでそこから調べていったらMath関数にpolarとゆーのがあってコレを使えばオッケー的なことがわかったのでそのように実装しました。</p>
-<p>まだまだ知らないことがいっぱいだけど、AS3やOOPにも慣れてきて、着実に力がついてきているのを実感しています。</p>
 </main>
         
 

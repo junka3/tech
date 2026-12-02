@@ -10,7 +10,22 @@
   <rights>All rights reserved 2026, Junka</rights>
   <subtitle>専門的なことを書くよ</subtitle>
   <title>なんでもやりたい</title>
-  <updated>2026-12-01T23:56:27.377Z</updated>
+  <updated>2026-12-02T01:20:24.573Z</updated>
+  <entry>
+    <author>
+      <name>Junka</name>
+    </author>
+    <category term="web-develop" scheme="https://junka.net/tech/categories/web-develop/"/>
+    <category term="Hexo" scheme="https://junka.net/tech/tags/Hexo/"/>
+    <category term="canonical" scheme="https://junka.net/tech/tags/canonical/"/>
+    <category term="SEO対策" scheme="https://junka.net/tech/tags/SEO%E5%AF%BE%E7%AD%96/"/>
+    <id>https://junka.net/tech/2026/12/257/</id>
+    <link href="https://junka.net/tech/2026/12/257/"/>
+    <published>2026-12-02T01:16:22.000Z</published>
+    <summary>Hexoでcanonical設定を見直しました。</summary>
+    <title>ページにCanonicalを設定</title>
+    <updated>2026-12-02T01:20:24.573Z</updated>
+  </entry>
   <entry>
     <author>
       <name>Junka</name>
@@ -360,27 +375,6 @@
 <p>ってエラーが出た。<br>コード内のエラーではなくて、ビルドした後、シミュレータで動かしている途中でシミュレータが落ちて、main.mの中に出てくる。]]>
     </summary>
     <title>Thread 1:signal SIGABRT</title>
-    <updated>2024-04-17T06:54:32.000Z</updated>
-  </entry>
-  <entry>
-    <author>
-      <name>Junka</name>
-    </author>
-    <category term="メモ" scheme="https://junka.net/tech/categories/%E3%83%A1%E3%83%A2/"/>
-    <category term="sm-app" scheme="https://junka.net/tech/categories/sm-app/"/>
-    <category term="iOS" scheme="https://junka.net/tech/categories/sm-app/iOS/"/>
-    <category term="objective-c" scheme="https://junka.net/tech/tags/objective-c/"/>
-    <category term="ステータス" scheme="https://junka.net/tech/tags/%E3%82%B9%E3%83%86%E3%83%BC%E3%82%BF%E3%82%B9/"/>
-    <category term="バー" scheme="https://junka.net/tech/tags/%E3%83%90%E3%83%BC/"/>
-    <category term="文字" scheme="https://junka.net/tech/tags/%E6%96%87%E5%AD%97/"/>
-    <id>https://junka.net/tech/2014/02/197/</id>
-    <link href="https://junka.net/tech/2014/02/197/"/>
-    <published>2014-02-06T05:17:00.000Z</published>
-    <summary>
-      <![CDATA[<p>掲題の件、自分用のメモです。  </p>
-<p>1.p-listに「View controller-based status bar appearance」を追加して、Valueを「YES」に設定する。<br>p-listっていうのは、Supporting]]>
-    </summary>
-    <title>ステータスバーの文字を白っぽくする</title>
     <updated>2024-04-17T06:54:32.000Z</updated>
   </entry>
 </feed>

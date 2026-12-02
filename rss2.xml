@@ -6,9 +6,20 @@
     <description>専門的なことを書くよ</description>
     <language>ja</language>
     <copyright>All rights reserved 2026, Junka</copyright>
-    <lastBuildDate>Tue, 01 Dec 2026 23:56:27 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 01:20:24 GMT</lastBuildDate>
     <generator>Hexo</generator>
     <atom:link href="https://junka.net/tech/rss2.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>ページにCanonicalを設定</title>
+      <link>https://junka.net/tech/2026/12/257/</link>
+      <description>Hexoでcanonical設定を見直しました。</description>
+      <author>Junka</author>
+      <category domain="https://junka.net/tech/categories/web-develop/">web-develop</category>
+      <category domain="https://junka.net/tech/tags/Hexo/">Hexo</category>
+      <category domain="https://junka.net/tech/tags/canonical/">canonical</category>
+      <category domain="https://junka.net/tech/tags/SEO%E5%AF%BE%E7%AD%96/">SEO対策</category>
+      <pubDate>Wed, 02 Dec 2026 01:16:22 GMT</pubDate>
+    </item>
     <item>
       <title>RSSフィードとサイトマップを作ろう</title>
       <link>https://junka.net/tech/2026/12/256/</link>
@@ -283,23 +294,6 @@
       <category domain="https://junka.net/tech/tags/signal/">signal</category>
       <category domain="https://junka.net/tech/tags/Thread/">Thread</category>
       <pubDate>Thu, 06 Feb 2014 05:37:04 GMT</pubDate>
-    </item>
-    <item>
-      <title>ステータスバーの文字を白っぽくする</title>
-      <link>https://junka.net/tech/2014/02/197/</link>
-      <description>
-        <![CDATA[<p>掲題の件、自分用のメモです。  </p>
-<p>1.p-listに「View controller-based status bar appearance」を追加して、Valueを「YES」に設定する。<br>p-listっていうのは、Supporting]]>
-      </description>
-      <author>Junka</author>
-      <category domain="https://junka.net/tech/categories/%E3%83%A1%E3%83%A2/">メモ</category>
-      <category domain="https://junka.net/tech/categories/sm-app/">sm-app</category>
-      <category domain="https://junka.net/tech/categories/sm-app/iOS/">iOS</category>
-      <category domain="https://junka.net/tech/tags/objective-c/">objective-c</category>
-      <category domain="https://junka.net/tech/tags/%E3%82%B9%E3%83%86%E3%83%BC%E3%82%BF%E3%82%B9/">ステータス</category>
-      <category domain="https://junka.net/tech/tags/%E3%83%90%E3%83%BC/">バー</category>
-      <category domain="https://junka.net/tech/tags/%E6%96%87%E5%AD%97/">文字</category>
-      <pubDate>Thu, 06 Feb 2014 05:17:00 GMT</pubDate>
     </item>
   </channel>
 </rss>

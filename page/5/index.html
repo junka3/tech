@@ -154,6 +154,75 @@ pre{border: 1px solid #303030}
     
     <div class="mdui-card-primary mdui-ripple">
     <div class="mdui-card-primary-title">
+        <a role="heading" aria-level="1" class="u-url p-name mdui-text-color-theme-text" href="/tech/2009/07/51/">ProgressionコマンドにおけるTextFieldのリサイズ</a>
+        <a class="p-author h-card" style="display:none" href="https://junka.net/tech">Junka</a>
+        
+    </div>
+    <div class="mdui-card-primary-subtitle mdui-typo">
+    
+        <div class="mdui-text-color-theme-text category">
+            
+                <a href="/tech/categories/AS3/">AS3</a>
+            
+                <a href="/tech/categories/%E3%83%A1%E3%83%A2/">メモ</a>
+            
+        </div>
+    
+        <time class="dt-published" mdui-tooltip="{content:'投稿日：2009-07-17 12:58<br>編集日：2024-04-17 03:54'}" datetime="2009-07-16T15:58:37.000Z">2009-07-17</time>
+        
+        
+        <span>-</span>
+        <span><a class="tag-none-link" href="/tech/tags/Progression/" rel="tag">Progression</a> <a class="tag-none-link" href="/tech/tags/TextField/" rel="tag">TextField</a> <a class="tag-none-link" href="/tech/tags/%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89/" rel="tag">コマンド</a> <a class="tag-none-link" href="/tech/tags/%E3%83%AA%E3%82%B5%E3%82%A4%E3%82%BA/" rel="tag">リサイズ</a></span>
+        
+    </div>
+</div>
+
+    
+    
+    <div class="mdui-divider"></div>
+    <div class="mdui-card-content mdui-typo">
+        
+        <div class="p-summary" style="display:none"></div>
+        <main class="e-content"><p>TextField。  </p>
+<p>って、AS内でnewした時は、プロパティをwidth→wordWrap→autoSizeの順で設定してあげないと、狙い通りの挙動をしてくれない、ってのはなんとなく知ってたんですよ。  </p>
+<p>ProgressionのSerialList内でPropコマンドを使って順に設定しても、思ったように動いてくれなくてプチハマりました。  </p>
+<p>コマンドリスト内ではなく普通に１個ずつプロパティ設定してやったら大丈夫でした。  </p>
+<p>改行なしの右側可変TextFieldを作りたい場合。  </p>
+<pre class="language-as3" data-language="as3"><code class="language-as3">var _tf:TextField&#x3D;new TextField();  
+var sList:SerialList&#x3D;new SerialList();  
+sList.addCommand(null  
+,new Prop(_tf,&#123;width:10&#125;)  
+,new Prop(_tf,&#123;wordWrap:false&#125;)  
+,new Prop(_tf,&#123;autoSize:TextFieldAutoSize.LEFT&#125;)  
+,new Prop(_tf,&#123;text:&#39;ほげほげ&#39;&#125;)  </code></pre>
+<p>〜中略〜<br>[as3 firstline&#x3D;”10”]<br>);<br>sList.execute();  </p>
+<pre class="language-none"><code class="language-none">  
+↑これだとTextFieldのサイズはデフォルトの100x100のままだった。  
+  
+[as3 language&#x3D;&quot;gutter:false&quot;]  
+var _tf:TextField&#x3D;new TextField();  
+_tf.width&#x3D;10;  
+_tf.wordWrap&#x3D;false;  
+_tf.autoSize&#x3D;TextFieldAutoSize.LEFT;  
+_tf.text&#x3D;&#39;ほげほげ&#39;;  </code></pre>
+<p>〜以下略〜  </p>
+<p>普通にこうしてあげれば、あとはコマンドで色々やっても大丈夫でした。</p>
+</main>
+        
+
+        
+
+        
+    </div>
+    
+</article>
+
+    
+        <article class="h-entry mdui-card mdui-hoverable mdui-shadow-1 mdui-m-y-2" style="opacity: 1; border-radius: 4px"
+>
+    
+    <div class="mdui-card-primary mdui-ripple">
+    <div class="mdui-card-primary-title">
         <a role="heading" aria-level="1" class="u-url p-name mdui-text-color-theme-text" href="/tech/2009/07/50/">CastImageLoaderをリサイズ</a>
         <a class="p-author h-card" style="display:none" href="https://junka.net/tech">Junka</a>
         
@@ -611,57 +680,6 @@ pre{border: 1px solid #303030}
 <p>サンプルをダウンロードしてドキュメント見ながらhello world的な物を作ったんだけど、予想以上に簡単にできちゃったよ！</p>
 <p>非同期処理とか簡単だし、swfAdressとか何にも意識しなくても自動的に実装されちゃう。すげえ。</p>
 <p>よーし父さん張り切ってイロイロ作っちゃうぞー</p>
-</main>
-        
-
-        
-
-        
-    </div>
-    
-</article>
-
-    
-        <article class="h-entry mdui-card mdui-hoverable mdui-shadow-1 mdui-m-y-2" style="opacity: 1; border-radius: 4px"
->
-    
-    <div class="mdui-card-primary mdui-ripple">
-    <div class="mdui-card-primary-title">
-        <a role="heading" aria-level="1" class="u-url p-name mdui-text-color-theme-text" href="/tech/2009/03/41/">ACPrintManagerを修正</a>
-        <a class="p-author h-card" style="display:none" href="https://junka.net/tech">Junka</a>
-        
-    </div>
-    <div class="mdui-card-primary-subtitle mdui-typo">
-    
-        <div class="mdui-text-color-theme-text category">
-            
-                <a href="/tech/categories/JavaScript/">JavaScript</a>
-            
-                <a href="/tech/categories/%E3%83%A1%E3%83%A2/">メモ</a>
-            
-        </div>
-    
-        <time class="dt-published" mdui-tooltip="{content:'投稿日：2009-03-24 10:33<br>編集日：2024-04-17 03:54'}" datetime="2009-03-24T01:33:31.000Z">2009-03-24</time>
-        
-        
-        <span>-</span>
-        <span><a class="tag-none-link" href="/tech/tags/ACPrintManager/" rel="tag">ACPrintManager</a> <a class="tag-none-link" href="/tech/tags/Flash/" rel="tag">Flash</a> <a class="tag-none-link" href="/tech/tags/JavaScript/" rel="tag">JavaScript</a> <a class="tag-none-link" href="/tech/tags/%E4%BF%AE%E6%AD%A3/" rel="tag">修正</a></span>
-        
-    </div>
-</div>
-
-    
-    
-    <div class="mdui-divider"></div>
-    <div class="mdui-card-content mdui-typo">
-        
-        <div class="p-summary" style="display:none"></div>
-        <main class="e-content"><p><a target="_blank" rel="noopener" href="http://www.anychart.com/blog/projects/acprintmanager/">ACPrintManager</a>を使ってFlashを含むコンテンツをプリント可能にするにあたって、いくつか問題点が出てきたんです。（<a href="/tech/2009/03/%E3%81%9F%E3%83%BC%E3%81%AE%E3%81%97%E3%83%BC%E3%81%84%EF%BC%882%E5%9B%9E%E7%9B%AE%EF%BC%89">前回記事</a>）</p>
-<p>Flashコンテンツって大抵は動的コンテンツじゃないですか。</p>
-<p>例えば画面遷移した時とか、プリント用の画像を生成するメソッドを呼ぶ度に、プリント用画像が上書きされずに、どんどん下へ追加されていっちゃうんですよ。ずらーっと。</p>
-<p>そこでACPrintManager.jsを修正。<br>jsが画像を受け取って表示する辺りのコードをちょいと弄ります。（103行目辺り）</p>
-<p>&#x2F;&#x2F;step #5: get image<br>if(parent.imgObj){<br>parent.imgObj.src&#x3D;null;<br>}<br>（中略…画像を表示したり処理するコード）<br>parent.imgObj &#x3D; img;</p>
-<p>色々試したんだけどこうするのが一番確実だった。<br>ていうかJavaScriptの勉強になった。asの兄弟だけあって理解しやすい。jsも楽しいなあー</p>
 </main>
         
 
