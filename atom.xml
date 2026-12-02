@@ -118,8 +118,8 @@
     </author>
     <category term="web-develop" scheme="https://junka.net/tech/categories/web-develop/"/>
     <category term="JavaScript" scheme="https://junka.net/tech/tags/JavaScript/"/>
-    <category term="tags" scheme="https://junka.net/tech/tags/tags/"/>
     <category term="Hexo" scheme="https://junka.net/tech/tags/Hexo/"/>
+    <category term="tags" scheme="https://junka.net/tech/tags/tags/"/>
     <id>https://junka.net/tech/2024/04/250/</id>
     <link href="https://junka.net/tech/2024/04/250/"/>
     <published>2024-04-24T14:28:45.000Z</published>
@@ -346,8 +346,8 @@
     <category term="メモ" scheme="https://junka.net/tech/categories/%E3%83%A1%E3%83%A2/"/>
     <category term="sm-app" scheme="https://junka.net/tech/categories/sm-app/"/>
     <category term="iOS" scheme="https://junka.net/tech/categories/sm-app/iOS/"/>
-    <category term="1" scheme="https://junka.net/tech/tags/1/"/>
     <category term="objective-c" scheme="https://junka.net/tech/tags/objective-c/"/>
+    <category term="1" scheme="https://junka.net/tech/tags/1/"/>
     <category term="SIGABRT" scheme="https://junka.net/tech/tags/SIGABRT/"/>
     <category term="signal" scheme="https://junka.net/tech/tags/signal/"/>
     <category term="Thread" scheme="https://junka.net/tech/tags/Thread/"/>
