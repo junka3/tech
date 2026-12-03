@@ -6,9 +6,22 @@
     <description>専門的なことを書くよ</description>
     <language>ja</language>
     <copyright>All rights reserved 2026, Junka</copyright>
-    <lastBuildDate>Wed, 02 Dec 2026 01:20:24 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 00:25:24 GMT</lastBuildDate>
     <generator>Hexo</generator>
     <atom:link href="https://junka.net/tech/rss2.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>【Hexo】関連記事を表示する</title>
+      <link>https://junka.net/tech/2026/12/258/</link>
+      <description>関連記事を探して表示してくれるプラグイン「hexo-related-posts」</description>
+      <author>Junka</author>
+      <category domain="https://junka.net/tech/categories/web-develop/">web-develop</category>
+      <category domain="https://junka.net/tech/tags/JavaScript/">JavaScript</category>
+      <category domain="https://junka.net/tech/tags/Hexo/">Hexo</category>
+      <category domain="https://junka.net/tech/tags/%E9%96%A2%E9%80%A3%E8%A8%98%E4%BA%8B/">関連記事</category>
+      <category domain="https://junka.net/tech/tags/%E3%83%97%E3%83%A9%E3%82%B0%E3%82%A4%E3%83%B3/">プラグイン</category>
+      <category domain="https://junka.net/tech/tags/related-posts/">related posts</category>
+      <pubDate>Thu, 03 Dec 2026 00:15:43 GMT</pubDate>
+    </item>
     <item>
       <title>ページにCanonicalを設定</title>
       <link>https://junka.net/tech/2026/12/257/</link>
@@ -275,25 +288,6 @@
       <category domain="https://junka.net/tech/tags/%E3%82%B9%E3%82%AF%E3%83%AD%E3%83%BC%E3%83%AB/">スクロール</category>
       <category domain="https://junka.net/tech/tags/%E6%9C%AB%E5%B0%BE/">末尾</category>
       <pubDate>Mon, 10 Feb 2014 01:39:38 GMT</pubDate>
-    </item>
-    <item>
-      <title>Thread 1:signal SIGABRT</title>
-      <link>https://junka.net/tech/2014/02/200/</link>
-      <description>
-        <![CDATA[<p>絶賛iOSアプリを初心者開発中。  </p>
-<p>Thread 1:signal SIGABRT  </p>
-<p>ってエラーが出た。<br>コード内のエラーではなくて、ビルドした後、シミュレータで動かしている途中でシミュレータが落ちて、main.mの中に出てくる。]]>
-      </description>
-      <author>Junka</author>
-      <category domain="https://junka.net/tech/categories/%E3%83%A1%E3%83%A2/">メモ</category>
-      <category domain="https://junka.net/tech/categories/sm-app/">sm-app</category>
-      <category domain="https://junka.net/tech/categories/sm-app/iOS/">iOS</category>
-      <category domain="https://junka.net/tech/tags/1/">1</category>
-      <category domain="https://junka.net/tech/tags/objective-c/">objective-c</category>
-      <category domain="https://junka.net/tech/tags/SIGABRT/">SIGABRT</category>
-      <category domain="https://junka.net/tech/tags/signal/">signal</category>
-      <category domain="https://junka.net/tech/tags/Thread/">Thread</category>
-      <pubDate>Thu, 06 Feb 2014 05:37:04 GMT</pubDate>
     </item>
   </channel>
 </rss>

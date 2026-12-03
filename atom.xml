@@ -10,7 +10,24 @@
   <rights>All rights reserved 2026, Junka</rights>
   <subtitle>専門的なことを書くよ</subtitle>
   <title>なんでもやりたい</title>
-  <updated>2026-12-02T01:20:24.573Z</updated>
+  <updated>2026-12-03T00:25:24.474Z</updated>
+  <entry>
+    <author>
+      <name>Junka</name>
+    </author>
+    <category term="web-develop" scheme="https://junka.net/tech/categories/web-develop/"/>
+    <category term="JavaScript" scheme="https://junka.net/tech/tags/JavaScript/"/>
+    <category term="Hexo" scheme="https://junka.net/tech/tags/Hexo/"/>
+    <category term="関連記事" scheme="https://junka.net/tech/tags/%E9%96%A2%E9%80%A3%E8%A8%98%E4%BA%8B/"/>
+    <category term="プラグイン" scheme="https://junka.net/tech/tags/%E3%83%97%E3%83%A9%E3%82%B0%E3%82%A4%E3%83%B3/"/>
+    <category term="related posts" scheme="https://junka.net/tech/tags/related-posts/"/>
+    <id>https://junka.net/tech/2026/12/258/</id>
+    <link href="https://junka.net/tech/2026/12/258/"/>
+    <published>2026-12-03T00:15:43.000Z</published>
+    <summary>関連記事を探して表示してくれるプラグイン「hexo-related-posts」</summary>
+    <title>【Hexo】関連記事を表示する</title>
+    <updated>2026-12-03T00:25:24.474Z</updated>
+  </entry>
   <entry>
     <author>
       <name>Junka</name>
@@ -352,29 +369,6 @@
 <pre class="language-c"]]>
     </summary>
     <title>UITextViewを末尾へスクロールさせる</title>
-    <updated>2024-04-17T06:54:32.000Z</updated>
-  </entry>
-  <entry>
-    <author>
-      <name>Junka</name>
-    </author>
-    <category term="メモ" scheme="https://junka.net/tech/categories/%E3%83%A1%E3%83%A2/"/>
-    <category term="sm-app" scheme="https://junka.net/tech/categories/sm-app/"/>
-    <category term="iOS" scheme="https://junka.net/tech/categories/sm-app/iOS/"/>
-    <category term="1" scheme="https://junka.net/tech/tags/1/"/>
-    <category term="objective-c" scheme="https://junka.net/tech/tags/objective-c/"/>
-    <category term="SIGABRT" scheme="https://junka.net/tech/tags/SIGABRT/"/>
-    <category term="signal" scheme="https://junka.net/tech/tags/signal/"/>
-    <category term="Thread" scheme="https://junka.net/tech/tags/Thread/"/>
-    <id>https://junka.net/tech/2014/02/200/</id>
-    <link href="https://junka.net/tech/2014/02/200/"/>
-    <published>2014-02-06T05:37:04.000Z</published>
-    <summary>
-      <![CDATA[<p>絶賛iOSアプリを初心者開発中。  </p>
-<p>Thread 1:signal SIGABRT  </p>
-<p>ってエラーが出た。<br>コード内のエラーではなくて、ビルドした後、シミュレータで動かしている途中でシミュレータが落ちて、main.mの中に出てくる。]]>
-    </summary>
-    <title>Thread 1:signal SIGABRT</title>
     <updated>2024-04-17T06:54:32.000Z</updated>
   </entry>
 </feed>
