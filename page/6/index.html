@@ -158,6 +158,9 @@ pre{border: 1px solid #303030}
     <a href="https://junka.net/tech" class="p-name u-url" style="display:none">なんでもやりたい</a>
     
         <style>
+        .index-cover {
+          position: relative;
+        }
         .index-cover-image {
             display: block;
             width: 100%;
@@ -166,8 +169,19 @@ pre{border: 1px solid #303030}
             border-radius: 5px;
             object-fit: cover;
         }
+        .index-cover-subtitle {
+            position: absolute;
+            top: calc(50% - 1em);
+            transform: translateY(-50%);
+            padding-left: 1em;
+            color: #fff;
+            text-shadow: 0 1px 3px #000;
+        }
         </style>
-        <img class="index-cover-image" src="/tech/assets/images/index_cover.jpg" alt="cover image">
+        <div class="index-cover">
+            <img class="index-cover-image" src="/tech/assets/images/index_cover.jpg" alt="cover image">
+            <p class="index-cover-subtitle">技術的なことを書くよ</p>
+        </div>
     
     
         <article class="h-entry mdui-card mdui-hoverable mdui-shadow-1 mdui-m-y-2" style="opacity: 1; border-radius: 4px"
@@ -345,9 +359,9 @@ pre{border: 1px solid #303030}
     
         <div class="mdui-text-color-theme-text category">
             
-                <a href="/tech/categories/JavaScript/">JavaScript</a>
-            
                 <a href="/tech/categories/%E3%83%A1%E3%83%A2/">メモ</a>
+            
+                <a href="/tech/categories/JavaScript/">JavaScript</a>
             
         </div>
     
