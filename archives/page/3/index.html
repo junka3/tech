@@ -152,6 +152,109 @@ pre{border: 1px solid #303030}
         <section class="h-feed mdui-theme-layout-dark mdui-color-transparent">
     <a href="https://junka.net/tech" class="p-name u-url" style="display:none">なんでもやりたい</a>
     
+    
+        <article class="h-entry mdui-card mdui-hoverable mdui-shadow-1 mdui-m-y-2" style="opacity: 1; border-radius: 4px"
+>
+    
+    <div class="mdui-card-primary mdui-ripple">
+    <div class="mdui-card-primary-title">
+        <a role="heading" aria-level="1" class="u-url p-name mdui-text-color-theme-text" href="/tech/2014/02/201/">UITextViewを末尾へスクロールさせる</a>
+        <a class="p-author h-card" style="display:none" href="https://junka.net/tech">Junka</a>
+        
+    </div>
+    <div class="mdui-card-primary-subtitle mdui-typo">
+    
+        <div class="mdui-text-color-theme-text category">
+            
+                <a href="/tech/categories/%E3%83%A1%E3%83%A2/">メモ</a>
+            
+                <a href="/tech/categories/sm-app/">sm-app</a>
+            
+                <a href="/tech/categories/sm-app/iOS/">iOS</a>
+            
+        </div>
+    
+        <time class="dt-published" mdui-tooltip="{content:'投稿日：2014-02-10 10:39<br>編集日：2024-04-17 03:54'}" datetime="2014-02-10T01:39:38.000Z">2014-02-10</time>
+        
+        
+        <span>-</span>
+        <span><a class="tag-none-link" href="/tech/tags/UITextView/" rel="tag">UITextView</a> <a class="tag-none-link" href="/tech/tags/objective-c/" rel="tag">objective-c</a> <a class="tag-none-link" href="/tech/tags/%E3%82%B9%E3%82%AF%E3%83%AD%E3%83%BC%E3%83%AB/" rel="tag">スクロール</a> <a class="tag-none-link" href="/tech/tags/%E6%9C%AB%E5%B0%BE/" rel="tag">末尾</a></span>
+        
+    </div>
+</div>
+
+    
+    
+    <div class="mdui-divider"></div>
+    <div class="mdui-card-content mdui-typo">
+        
+        <div class="p-summary" style="display:none"></div>
+        <main class="e-content"><p>UITextFieldのtext内容をUITextViewにどんどん追加していくということをやりたい時。<br>行数が増えても自動的にスクロールして一番下の行が表示されるようにしたい。  </p>
+<pre class="language-c" data-language="c"><code class="language-c">@interface <span class="token function">MyViewController</span> <span class="token punctuation">(</span><span class="token punctuation">)</span>  
+  
+@<span class="token function">property</span> <span class="token punctuation">(</span>weak<span class="token punctuation">,</span> nonatomic<span class="token punctuation">)</span> IBOutlet UITextField <span class="token operator">*</span>myTextField<span class="token punctuation">;</span>  
+@<span class="token function">property</span> <span class="token punctuation">(</span>weak<span class="token punctuation">,</span> nonatomic<span class="token punctuation">)</span> IBOutlet UITextView <span class="token operator">*</span>myTextView<span class="token punctuation">;</span>  
+  
+@end  </code></pre>
+<p>UITextViewのtextプロパティを変更する前に、scrollEnabledをNOにしておくところがポイントらしい。  </p>
+<p>あと、テキストの選択位置（カーソル位置？）にスクロールする機能もあるらしくて、その辺りの設定もしてあげると幸せになるっぽい。  </p>
+<p>よくわからないけど←  </p>
+<p>以下は@implementationの中身  </p>
+<pre class="language-c" data-language="c"><code class="language-c">  
+<span class="token operator">-</span> <span class="token punctuation">(</span><span class="token keyword">void</span><span class="token punctuation">)</span>viewDidAppear<span class="token operator">:</span><span class="token punctuation">(</span>BOOL<span class="token punctuation">)</span>animated  
+<span class="token punctuation">&#123;</span>  
+  
+<span class="token comment">//予めテキストビューの選択位置を設定  </span>
+NSString <span class="token operator">*</span>viewText <span class="token operator">=</span> _myTextView<span class="token punctuation">.</span>text<span class="token punctuation">;</span>  
+NSRange range<span class="token punctuation">;</span>  
+range<span class="token punctuation">.</span>location <span class="token operator">=</span> <span class="token punctuation">[</span>viewText length<span class="token punctuation">]</span><span class="token punctuation">;</span>  
+_myTextView<span class="token punctuation">.</span>selectedRange <span class="token operator">=</span> range<span class="token punctuation">;</span>  
+  
+<span class="token punctuation">&#125;</span>  
+<span class="token operator">-</span> <span class="token punctuation">(</span><span class="token keyword">void</span><span class="token punctuation">)</span>makeMyText <span class="token punctuation">&#123;</span>  
+  
+_myTextView<span class="token punctuation">.</span>scrollEnabled <span class="token operator">=</span> NO<span class="token punctuation">;</span>  
+  
+NSString <span class="token operator">*</span>newText <span class="token operator">=</span> _myTextField<span class="token punctuation">.</span>text<span class="token punctuation">;</span>  
+NSString <span class="token operator">*</span>oldText <span class="token operator">=</span> _myTextView<span class="token punctuation">.</span>text<span class="token punctuation">;</span>  
+NSString <span class="token operator">*</span>modifiedText <span class="token operator">=</span> <span class="token punctuation">[</span>NSString stringWithFormat<span class="token operator">:</span>@<span class="token string">"%@%@n"</span><span class="token punctuation">,</span> oldText<span class="token punctuation">,</span> newText<span class="token punctuation">]</span><span class="token punctuation">;</span>  
+  
+_myTextView<span class="token punctuation">.</span>text <span class="token operator">=</span> modifiedText<span class="token punctuation">;</span>  
+_myTextField<span class="token punctuation">.</span>text <span class="token operator">=</span> @<span class="token string">""</span><span class="token punctuation">;</span>  
+  
+<span class="token punctuation">[</span>self scrollText<span class="token punctuation">]</span><span class="token punctuation">;</span>  
+  
+<span class="token punctuation">&#125;</span>  
+  
+<span class="token operator">-</span> <span class="token punctuation">(</span><span class="token keyword">void</span><span class="token punctuation">)</span>scrollText <span class="token punctuation">&#123;</span>  
+NSRange range<span class="token punctuation">;</span>  
+range<span class="token punctuation">.</span>location <span class="token operator">=</span> <span class="token punctuation">[</span>_myTextView<span class="token punctuation">.</span>text length<span class="token punctuation">]</span><span class="token punctuation">;</span>  
+_myTextView<span class="token punctuation">.</span>selectedRange <span class="token operator">=</span> range<span class="token punctuation">;</span>  
+_myTextView<span class="token punctuation">.</span>scrollEnabled <span class="token operator">=</span> YES<span class="token punctuation">;</span>  
+  
+CGFloat scrollY <span class="token operator">=</span> _myTextView<span class="token punctuation">.</span>contentSize<span class="token punctuation">.</span>height <span class="token operator">+</span> _myTextView<span class="token punctuation">.</span>font<span class="token punctuation">.</span>pointSize <span class="token operator">-</span> _myTextView<span class="token punctuation">.</span>bounds<span class="token punctuation">.</span>size<span class="token punctuation">.</span>height<span class="token punctuation">;</span>  
+CGPoint scrollPoint<span class="token punctuation">;</span>  
+  
+<span class="token keyword">if</span> <span class="token punctuation">(</span>scrollY <span class="token operator">&lt;</span> <span class="token number">0</span><span class="token punctuation">)</span> <span class="token punctuation">&#123;</span>  
+scrollY <span class="token operator">=</span> <span class="token number">0</span><span class="token punctuation">;</span>  
+<span class="token punctuation">&#125;</span>  
+scrollPoint <span class="token operator">=</span> <span class="token function">CGPointMake</span><span class="token punctuation">(</span><span class="token number">0.0</span><span class="token punctuation">,</span> scrollY<span class="token punctuation">)</span><span class="token punctuation">;</span>  
+  
+<span class="token punctuation">[</span>_myTextView setContentOffset<span class="token operator">:</span>scrollPoint animated<span class="token operator">:</span>YES<span class="token punctuation">]</span><span class="token punctuation">;</span>  
+  
+<span class="token punctuation">&#125;</span>  </code></pre>
+<p>あとはテキスト送信時にmakeMyTextメソッドを呼べばOK。</p>
+</main>
+        
+
+        
+
+        
+    </div>
+    
+</article>
+
+    
         <article class="h-entry mdui-card mdui-hoverable mdui-shadow-1 mdui-m-y-2" style="opacity: 1; border-radius: 4px"
 >
     
@@ -669,67 +772,6 @@ var newText:String&#x3D;tf.text;  </code></pre>
 <p>クラスファイルは拡張子.as<br>文字コードはUTF-8であること。  </p>
 <p>動作：メソッド（as1でいうところのファンクション）<br>性質：プロパティ（as1でいうところの変数）<br>　　　コンストラクタ（つまり初期化）  </p>
 <p>※クラスを使う時の概念は、<br>ライブラリからMCをステージに配置する概念と同じ。</p>
-</main>
-        
-
-        
-
-        
-    </div>
-    
-</article>
-
-    
-        <article class="h-entry mdui-card mdui-hoverable mdui-shadow-1 mdui-m-y-2" style="opacity: 1; border-radius: 4px"
->
-    
-    <div class="mdui-card-primary mdui-ripple">
-    <div class="mdui-card-primary-title">
-        <a role="heading" aria-level="1" class="u-url p-name mdui-text-color-theme-text" href="/tech/2010/08/63/">XcodeでActionScript</a>
-        <a class="p-author h-card" style="display:none" href="https://junka.net/tech">Junka</a>
-        
-    </div>
-    <div class="mdui-card-primary-subtitle mdui-typo">
-    
-        <div class="mdui-text-color-theme-text category">
-            
-                <a href="/tech/categories/AS3/">AS3</a>
-            
-                <a href="/tech/categories/Flash/">Flash</a>
-            
-                <a href="/tech/categories/%E3%83%A1%E3%83%A2/">メモ</a>
-            
-        </div>
-    
-        <time class="dt-published" mdui-tooltip="{content:'投稿日：2010-08-17 11:31<br>編集日：2024-04-17 03:54'}" datetime="2010-08-17T14:31:05.000Z">2010-08-17</time>
-        
-        
-        <span>-</span>
-        <span><a class="tag-none-link" href="/tech/tags/AS3/" rel="tag">AS3</a> <a class="tag-none-link" href="/tech/tags/ActionScript/" rel="tag">ActionScript</a> <a class="tag-none-link" href="/tech/tags/Xcode/" rel="tag">Xcode</a> <a class="tag-none-link" href="/tech/tags/%E5%82%99%E5%BF%98%E9%8C%B2/" rel="tag">備忘録</a></span>
-        
-    </div>
-</div>
-
-    
-    
-    <div class="mdui-divider"></div>
-    <div class="mdui-card-content mdui-typo">
-        
-        <div class="p-summary" style="display:none"></div>
-        <main class="e-content"><p>こんばんは。<br>ActionScript書くなら、FlashDevelopが鉄板なわけですが、Macユーザーなコードの書き手だったら、Xcodeも使えた方が、後々お得かも。という気がしたので、試しにちょっとXcodeでの開発環境を整えてみました。  </p>
-<p>Xcodeっていうのは、Macを買ったら必ずついてくる、総合開発環境（IDE）とゆーやつです。最初からインストールされているものではなく、付属のCD（DVD?）から追加インストールします。  </p>
-<p>Xcodeには、標準でActionScriptのテンプレートがついていないのですが、それを自作して公開してくださったかたがいらっしゃいます。↓こちらです。  </p>
-<p><a target="_blank" rel="noopener" href="http://shin-ishimaru.cocolog-nifty.com/blog/2007/04/xcodeactionscri_0097.html">Xcode用のActionScript 3.0テンプレートを作った - シン石丸の電脳芸事ニッキ</a>  </p>
-<p>ありがたや、ありがたや。  </p>
-<p>しかしこちらの記事、少々古くてですね、最近のXcodeだとインストールするディレクトリが違ってたりします。  </p>
-<p>私の環境に入ってるXcodeのバージョンは3なのですが…Project Templatesディレクトリは、  </p>
-<p>&#x2F;Developer&#x2F;Library&#x2F;Xcode&#x2F;Project Templates  </p>
-<p>になります。  </p>
-<p>Flex SDKの設定は、どこでやるのかわからなかったので、ひとまず言われた通りのディレクトリ（&#x2F;Developer&#x2F;SDKs&#x2F;Flex）にFlex SDKをコピれば、普通にビルドできるようになる。  </p>
-<p>コードのオートコンプリートについての情報は、上記からだとNotFoundになってたので調べ直したら、<a target="_blank" rel="noopener" href="http://enefekt.com/sansbrowser/2007/11/29/flex-support-for-xcode-3/">こちら</a>からダウンロードしたファイルを「&#x2F;Developer&#x2F;Library&#x2F;Xcode&#x2F;Specifications&#x2F;」にコピーすればいいらしかった。  </p>
-<p>オートコンプリートってか、カラーリングじゃね？と思った。  </p>
-<p>既に作成されたプロジェクトには適用されないようだった。  </p>
-<p>以上備忘録。</p>
 </main>
         
 

@@ -152,6 +152,80 @@ pre{border: 1px solid #303030}
         <section class="h-feed mdui-theme-layout-dark mdui-color-transparent">
     <a href="https://junka.net/tech" class="p-name u-url" style="display:none">なんでもやりたい</a>
     
+        <style>
+        .index-cover-image {
+            display: block;
+            width: 100%;
+            height: auto;
+            margin-bottom: 16px;
+            border-radius: 5px;
+            object-fit: cover;
+        }
+        </style>
+        <img class="index-cover-image" src="/tech/assets/images/index_cover.jpg" alt="cover image">
+    
+    
+        <article class="h-entry mdui-card mdui-hoverable mdui-shadow-1 mdui-m-y-2" style="opacity: 1; border-radius: 4px"
+>
+    
+    <div class="mdui-card-primary mdui-ripple">
+    <div class="mdui-card-primary-title">
+        <a role="heading" aria-level="1" class="u-url p-name mdui-text-color-theme-text" href="/tech/2010/08/63/">XcodeでActionScript</a>
+        <a class="p-author h-card" style="display:none" href="https://junka.net/tech">Junka</a>
+        
+    </div>
+    <div class="mdui-card-primary-subtitle mdui-typo">
+    
+        <div class="mdui-text-color-theme-text category">
+            
+                <a href="/tech/categories/AS3/">AS3</a>
+            
+                <a href="/tech/categories/Flash/">Flash</a>
+            
+                <a href="/tech/categories/%E3%83%A1%E3%83%A2/">メモ</a>
+            
+        </div>
+    
+        <time class="dt-published" mdui-tooltip="{content:'投稿日：2010-08-17 11:31<br>編集日：2024-04-17 03:54'}" datetime="2010-08-17T14:31:05.000Z">2010-08-17</time>
+        
+        
+        <span>-</span>
+        <span><a class="tag-none-link" href="/tech/tags/AS3/" rel="tag">AS3</a> <a class="tag-none-link" href="/tech/tags/ActionScript/" rel="tag">ActionScript</a> <a class="tag-none-link" href="/tech/tags/Xcode/" rel="tag">Xcode</a> <a class="tag-none-link" href="/tech/tags/%E5%82%99%E5%BF%98%E9%8C%B2/" rel="tag">備忘録</a></span>
+        
+    </div>
+</div>
+
+    
+    
+    <div class="mdui-divider"></div>
+    <div class="mdui-card-content mdui-typo">
+        
+        <div class="p-summary" style="display:none"></div>
+        <main class="e-content"><p>こんばんは。<br>ActionScript書くなら、FlashDevelopが鉄板なわけですが、Macユーザーなコードの書き手だったら、Xcodeも使えた方が、後々お得かも。という気がしたので、試しにちょっとXcodeでの開発環境を整えてみました。  </p>
+<p>Xcodeっていうのは、Macを買ったら必ずついてくる、総合開発環境（IDE）とゆーやつです。最初からインストールされているものではなく、付属のCD（DVD?）から追加インストールします。  </p>
+<p>Xcodeには、標準でActionScriptのテンプレートがついていないのですが、それを自作して公開してくださったかたがいらっしゃいます。↓こちらです。  </p>
+<p><a target="_blank" rel="noopener" href="http://shin-ishimaru.cocolog-nifty.com/blog/2007/04/xcodeactionscri_0097.html">Xcode用のActionScript 3.0テンプレートを作った - シン石丸の電脳芸事ニッキ</a>  </p>
+<p>ありがたや、ありがたや。  </p>
+<p>しかしこちらの記事、少々古くてですね、最近のXcodeだとインストールするディレクトリが違ってたりします。  </p>
+<p>私の環境に入ってるXcodeのバージョンは3なのですが…Project Templatesディレクトリは、  </p>
+<p>&#x2F;Developer&#x2F;Library&#x2F;Xcode&#x2F;Project Templates  </p>
+<p>になります。  </p>
+<p>Flex SDKの設定は、どこでやるのかわからなかったので、ひとまず言われた通りのディレクトリ（&#x2F;Developer&#x2F;SDKs&#x2F;Flex）にFlex SDKをコピれば、普通にビルドできるようになる。  </p>
+<p>コードのオートコンプリートについての情報は、上記からだとNotFoundになってたので調べ直したら、<a target="_blank" rel="noopener" href="http://enefekt.com/sansbrowser/2007/11/29/flex-support-for-xcode-3/">こちら</a>からダウンロードしたファイルを「&#x2F;Developer&#x2F;Library&#x2F;Xcode&#x2F;Specifications&#x2F;」にコピーすればいいらしかった。  </p>
+<p>オートコンプリートってか、カラーリングじゃね？と思った。  </p>
+<p>既に作成されたプロジェクトには適用されないようだった。  </p>
+<p>以上備忘録。</p>
+</main>
+        
+
+        
+
+        
+    </div>
+    
+</article>
+
+    
         <article class="h-entry mdui-card mdui-hoverable mdui-shadow-1 mdui-m-y-2" style="opacity: 1; border-radius: 4px"
 >
     
@@ -650,61 +724,6 @@ return retArr;
 <p>知らなかったけどこれって結構知られてる話でした？？？  </p>
 <p>不勉強ですみません。  </p>
 <p>実は半年前ぐらいに、あれーなんかparentしないと上手くいかない時があるゃぁとか思ってたんですが、原因がはっきりしたのでメモしただよ。</p>
-</main>
-        
-
-        
-
-        
-    </div>
-    
-</article>
-
-    
-        <article class="h-entry mdui-card mdui-hoverable mdui-shadow-1 mdui-m-y-2" style="opacity: 1; border-radius: 4px"
->
-    
-    <div class="mdui-card-primary mdui-ripple">
-    <div class="mdui-card-primary-title">
-        <a role="heading" aria-level="1" class="u-url p-name mdui-text-color-theme-text" href="/tech/2009/07/53/">ProgressionとTextField ほか</a>
-        <a class="p-author h-card" style="display:none" href="https://junka.net/tech">Junka</a>
-        
-    </div>
-    <div class="mdui-card-primary-subtitle mdui-typo">
-    
-        <div class="mdui-text-color-theme-text category">
-            
-                <a href="/tech/categories/AS3/">AS3</a>
-            
-                <a href="/tech/categories/%E3%83%A1%E3%83%A2/">メモ</a>
-            
-        </div>
-    
-        <time class="dt-published" mdui-tooltip="{content:'投稿日：2009-07-31 01:23<br>編集日：2024-04-17 03:54'}" datetime="2009-07-30T16:23:38.000Z">2009-07-31</time>
-        
-        
-        <span>-</span>
-        <span><a class="tag-none-link" href="/tech/tags/AS3/" rel="tag">AS3</a> <a class="tag-none-link" href="/tech/tags/AddChild/" rel="tag">AddChild</a> <a class="tag-none-link" href="/tech/tags/AddChildAt/" rel="tag">AddChildAt</a> <a class="tag-none-link" href="/tech/tags/CastSprite/" rel="tag">CastSprite</a> <a class="tag-none-link" href="/tech/tags/Progression/" rel="tag">Progression</a> <a class="tag-none-link" href="/tech/tags/TextField/" rel="tag">TextField</a> <a class="tag-none-link" href="/tech/tags/htmlText/" rel="tag">htmlText</a> <a class="tag-none-link" href="/tech/tags/%E3%81%BB%E3%81%8B/" rel="tag">ほか</a></span>
-        
-    </div>
-</div>
-
-    
-    
-    <div class="mdui-divider"></div>
-    <div class="mdui-card-content mdui-typo">
-        
-        <div class="p-summary" style="display:none"></div>
-        <main class="e-content"><p>Progressionで、CastSpriteクラスを使って、テキストを渡して表示するだけのクラスを作ろうとしたんですよ。そしたらうまくいかない。  </p>
-<p>テキスト流し込んだTextFIeldをaddChildしてるのに表示されないんです。んでプロパティをチェックしたら、インスタンスのwidth,heightが共に0。addChildした（はずの）TextFieldのwidth,heightはちゃんとしてた。ってことは、addChildの辺りで何か問題が起きてるのか？それともフォントの埋め込みが問題なのかな？  </p>
-<p>よくわからないけど、CastSpriteをやめてただのSpriteにしたら全く問題なかったです。  </p>
-<p>§</p>
-<p>で、そのフォント埋め込みなんですが、flaファイル上で作ったTextFieldにembedFonts&#x3D;trueでhtmlTextを設定した場合、<font face='hoge' size='14'></font>でテキストを囲まないとフォントが埋め込まれないけど、TextFieldを最初からas3でnewしてあげるとfontタグが不要に。  </p>
-<p>んーふっ  </p>
-<p>§</p>
-<p>で、前にも同じことがあったけど改めてメモなんだけど。  </p>
-<p>ProgressionでAddChildAtコマンドを使うときは、AddChildと混在させずにAddChildAtで統一しないと、配置するものの重なり順が思い通りになってくれません。  </p>
-<p>以上、そんなメモ書き。</p>
 </main>
         
 

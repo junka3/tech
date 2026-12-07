@@ -10,7 +10,22 @@
   <rights>All rights reserved 2026, Junka</rights>
   <subtitle>専門的なことを書くよ</subtitle>
   <title>なんでもやりたい</title>
-  <updated>2026-12-03T00:25:24.474Z</updated>
+  <updated>2026-12-07T04:18:48.160Z</updated>
+  <entry>
+    <author>
+      <name>Junka</name>
+    </author>
+    <category term="web-develop" scheme="https://junka.net/tech/categories/web-develop/"/>
+    <category term="JavaScript" scheme="https://junka.net/tech/tags/JavaScript/"/>
+    <category term="Hexo" scheme="https://junka.net/tech/tags/Hexo/"/>
+    <category term="カバー画像" scheme="https://junka.net/tech/tags/%E3%82%AB%E3%83%90%E3%83%BC%E7%94%BB%E5%83%8F/"/>
+    <id>https://junka.net/tech/2026/12/259/</id>
+    <link href="https://junka.net/tech/2026/12/259/"/>
+    <published>2026-12-07T04:16:44.000Z</published>
+    <summary>Hexoのテーマ「M」で、トップページにカバー画像を設定してみた。</summary>
+    <title>【Hexo】カバー画像を設定する【M】</title>
+    <updated>2026-12-07T04:18:48.160Z</updated>
+  </entry>
   <entry>
     <author>
       <name>Junka</name>
@@ -348,27 +363,6 @@
 <p>UIViewを親クラスとしたカスタムクラスを作って、storyboardに配置したインスタンスに関連付けました。]]>
     </summary>
     <title>カスタムUIViewクラスの初期化処理</title>
-    <updated>2024-04-17T06:54:32.000Z</updated>
-  </entry>
-  <entry>
-    <author>
-      <name>Junka</name>
-    </author>
-    <category term="メモ" scheme="https://junka.net/tech/categories/%E3%83%A1%E3%83%A2/"/>
-    <category term="sm-app" scheme="https://junka.net/tech/categories/sm-app/"/>
-    <category term="iOS" scheme="https://junka.net/tech/categories/sm-app/iOS/"/>
-    <category term="objective-c" scheme="https://junka.net/tech/tags/objective-c/"/>
-    <category term="UITextView" scheme="https://junka.net/tech/tags/UITextView/"/>
-    <category term="スクロール" scheme="https://junka.net/tech/tags/%E3%82%B9%E3%82%AF%E3%83%AD%E3%83%BC%E3%83%AB/"/>
-    <category term="末尾" scheme="https://junka.net/tech/tags/%E6%9C%AB%E5%B0%BE/"/>
-    <id>https://junka.net/tech/2014/02/201/</id>
-    <link href="https://junka.net/tech/2014/02/201/"/>
-    <published>2014-02-10T01:39:38.000Z</published>
-    <summary>
-      <![CDATA[<p>UITextFieldのtext内容をUITextViewにどんどん追加していくということをやりたい時。<br>行数が増えても自動的にスクロールして一番下の行が表示されるようにしたい。  </p>
-<pre class="language-c"]]>
-    </summary>
-    <title>UITextViewを末尾へスクロールさせる</title>
     <updated>2024-04-17T06:54:32.000Z</updated>
   </entry>
 </feed>

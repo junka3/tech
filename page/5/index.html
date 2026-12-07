@@ -152,6 +152,74 @@ pre{border: 1px solid #303030}
         <section class="h-feed mdui-theme-layout-dark mdui-color-transparent">
     <a href="https://junka.net/tech" class="p-name u-url" style="display:none">なんでもやりたい</a>
     
+        <style>
+        .index-cover-image {
+            display: block;
+            width: 100%;
+            height: auto;
+            margin-bottom: 16px;
+            border-radius: 5px;
+            object-fit: cover;
+        }
+        </style>
+        <img class="index-cover-image" src="/tech/assets/images/index_cover.jpg" alt="cover image">
+    
+    
+        <article class="h-entry mdui-card mdui-hoverable mdui-shadow-1 mdui-m-y-2" style="opacity: 1; border-radius: 4px"
+>
+    
+    <div class="mdui-card-primary mdui-ripple">
+    <div class="mdui-card-primary-title">
+        <a role="heading" aria-level="1" class="u-url p-name mdui-text-color-theme-text" href="/tech/2009/07/53/">ProgressionとTextField ほか</a>
+        <a class="p-author h-card" style="display:none" href="https://junka.net/tech">Junka</a>
+        
+    </div>
+    <div class="mdui-card-primary-subtitle mdui-typo">
+    
+        <div class="mdui-text-color-theme-text category">
+            
+                <a href="/tech/categories/AS3/">AS3</a>
+            
+                <a href="/tech/categories/%E3%83%A1%E3%83%A2/">メモ</a>
+            
+        </div>
+    
+        <time class="dt-published" mdui-tooltip="{content:'投稿日：2009-07-31 01:23<br>編集日：2024-04-17 03:54'}" datetime="2009-07-30T16:23:38.000Z">2009-07-31</time>
+        
+        
+        <span>-</span>
+        <span><a class="tag-none-link" href="/tech/tags/AS3/" rel="tag">AS3</a> <a class="tag-none-link" href="/tech/tags/AddChild/" rel="tag">AddChild</a> <a class="tag-none-link" href="/tech/tags/AddChildAt/" rel="tag">AddChildAt</a> <a class="tag-none-link" href="/tech/tags/CastSprite/" rel="tag">CastSprite</a> <a class="tag-none-link" href="/tech/tags/Progression/" rel="tag">Progression</a> <a class="tag-none-link" href="/tech/tags/TextField/" rel="tag">TextField</a> <a class="tag-none-link" href="/tech/tags/htmlText/" rel="tag">htmlText</a> <a class="tag-none-link" href="/tech/tags/%E3%81%BB%E3%81%8B/" rel="tag">ほか</a></span>
+        
+    </div>
+</div>
+
+    
+    
+    <div class="mdui-divider"></div>
+    <div class="mdui-card-content mdui-typo">
+        
+        <div class="p-summary" style="display:none"></div>
+        <main class="e-content"><p>Progressionで、CastSpriteクラスを使って、テキストを渡して表示するだけのクラスを作ろうとしたんですよ。そしたらうまくいかない。  </p>
+<p>テキスト流し込んだTextFIeldをaddChildしてるのに表示されないんです。んでプロパティをチェックしたら、インスタンスのwidth,heightが共に0。addChildした（はずの）TextFieldのwidth,heightはちゃんとしてた。ってことは、addChildの辺りで何か問題が起きてるのか？それともフォントの埋め込みが問題なのかな？  </p>
+<p>よくわからないけど、CastSpriteをやめてただのSpriteにしたら全く問題なかったです。  </p>
+<p>§</p>
+<p>で、そのフォント埋め込みなんですが、flaファイル上で作ったTextFieldにembedFonts&#x3D;trueでhtmlTextを設定した場合、<font face='hoge' size='14'></font>でテキストを囲まないとフォントが埋め込まれないけど、TextFieldを最初からas3でnewしてあげるとfontタグが不要に。  </p>
+<p>んーふっ  </p>
+<p>§</p>
+<p>で、前にも同じことがあったけど改めてメモなんだけど。  </p>
+<p>ProgressionでAddChildAtコマンドを使うときは、AddChildと混在させずにAddChildAtで統一しないと、配置するものの重なり順が思い通りになってくれません。  </p>
+<p>以上、そんなメモ書き。</p>
+</main>
+        
+
+        
+
+        
+    </div>
+    
+</article>
+
+    
         <article class="h-entry mdui-card mdui-hoverable mdui-shadow-1 mdui-m-y-2" style="opacity: 1; border-radius: 4px"
 >
     
@@ -628,65 +696,6 @@ _tf.text&#x3D;&#39;ほげほげ&#39;;  </code></pre>
 <p>まー、今すぐは買いませんけどねー  </p>
 <p>てか今使ってるMac買うの、あとちょっと遅けりゃインテルMacだったのにね。  </p>
 <p>あっそうだ、前回のFlashDevelopから直接パブリッシュの話。<br>設定弄ったらCS4起動するようになりましたよ。今おうちでFlashDevelopが無いので、詳しいことはまた今度。</p>
-</main>
-        
-
-        
-
-        
-    </div>
-    
-</article>
-
-    
-        <article class="h-entry mdui-card mdui-hoverable mdui-shadow-1 mdui-m-y-2" style="opacity: 1; border-radius: 4px"
->
-    
-    <div class="mdui-card-primary mdui-ripple">
-    <div class="mdui-card-primary-title">
-        <a role="heading" aria-level="1" class="u-url p-name mdui-text-color-theme-text" href="/tech/2009/03/43/">Compile without Flash</a>
-        <a class="p-author h-card" style="display:none" href="https://junka.net/tech">Junka</a>
-        
-    </div>
-    <div class="mdui-card-primary-subtitle mdui-typo">
-    
-        <div class="mdui-text-color-theme-text category">
-            
-                <a href="/tech/categories/Flash/">Flash</a>
-            
-                <a href="/tech/categories/%E3%83%A1%E3%83%A2/">メモ</a>
-            
-        </div>
-    
-        <time class="dt-published" mdui-tooltip="{content:'投稿日：2009-03-30 05:01<br>編集日：2024-04-16 12:44'}" datetime="2009-03-30T08:01:31.000Z">2009-03-30</time>
-        
-        
-        <span>-</span>
-        <span><a class="tag-none-link" href="/tech/tags/Flash/" rel="tag">Flash</a> <a class="tag-none-link" href="/tech/tags/FlashDevelop/" rel="tag">FlashDevelop</a> <a class="tag-none-link" href="/tech/tags/Flex3IDE/" rel="tag">Flex3IDE</a></span>
-        
-    </div>
-</div>
-
-    
-    
-    <div class="mdui-divider"></div>
-    <div class="mdui-card-content mdui-typo">
-        
-        <div class="p-summary" style="display:none"></div>
-        <main class="e-content"><p>今さらながら、FlashDevelop開発環境をカスタマイズして、Flashなしでコンパイルできるようにしてみたよ。</p>
-<p><a target="_blank" rel="noopener" href="http://www15.plala.or.jp/kichijitsu/as/flex_ide.html">こちら</a>を参考にしたのですが、簡単にメモっておくならば</p>
-<ul>
-<li>Flash IDEをインストール</li>
-<li>Flash Developを起動</li>
-<li>Tools＞Program Settings…を開く</li>
-<li>Main＞FlashDevelop＞Fallback CodePage　を「EightBits」から「UTF-8」に変更</li>
-<li>Plugins＞AS3Context＞FlexSDK Location　に、Flex 3 IDEのインストール先を設定</li>
-</ul>
-<p>んで適当なプロジェクトをビルドしたらできちゃった。</p>
-<p>flaファイル作ったら紐づけできないのかな？と思って今調べてるところ。</p>
-<p>（17:43追記）<br>プロジェクトのプロパティを開いて「No output, only run&#x2F;pre post build commands」にチェックを入れたらFlash IDEでアクティブになっているflaファイルがコンパイルされるとのこと。</p>
-<p>でもCS3が起動した。flaファイル使ってグラフィックシンボルとか作ったならば、結局flash起動しなきゃいけないだろうってのは想像ついたけども。</p>
-<p>ていうかCS4ではコンパイルしてくれないんスかね。</p>
 </main>
         
 
