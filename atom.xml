@@ -10,7 +10,22 @@
   <rights>All rights reserved 2026, Junka</rights>
   <subtitle>専門的なことを書くよ</subtitle>
   <title>なんでもやりたい</title>
-  <updated>2026-12-07T04:18:48.160Z</updated>
+  <updated>2026-12-07T06:52:42.883Z</updated>
+  <entry>
+    <author>
+      <name>Junka</name>
+    </author>
+    <category term="web-develop" scheme="https://junka.net/tech/categories/web-develop/"/>
+    <category term="JavaScript" scheme="https://junka.net/tech/tags/JavaScript/"/>
+    <category term="Hexo" scheme="https://junka.net/tech/tags/Hexo/"/>
+    <category term="config" scheme="https://junka.net/tech/tags/config/"/>
+    <id>https://junka.net/tech/2026/12/260/</id>
+    <link href="https://junka.net/tech/2026/12/260/"/>
+    <published>2026-12-07T06:40:04.000Z</published>
+    <summary>Mには、設定項目だけあって、機能が実装されていないところがいくつかあるみたい。</summary>
+    <title>【Hexo】テーマ「M」の_config.yml</title>
+    <updated>2026-12-07T06:52:42.883Z</updated>
+  </entry>
   <entry>
     <author>
       <name>Junka</name>
@@ -113,7 +128,7 @@
     <published>2026-11-30T07:56:22.000Z</published>
     <summary>OGPって大事だよね。メインブログ側の修正メモだよ。</summary>
     <title>OGP画像を良い感じに設定する：テーマ「Cards」編</title>
-    <updated>2026-11-30T08:42:51.982Z</updated>
+    <updated>2026-12-07T06:55:40.422Z</updated>
   </entry>
   <entry>
     <author>
@@ -127,7 +142,7 @@
     <published>2026-11-29T09:57:54.000Z</published>
     <summary>当ブログでOGP画像を設定した時のメモ</summary>
     <title>Hexoのテーマ「M」でOGP画像を良い感じに設定する</title>
-    <updated>2026-11-29T13:35:00.629Z</updated>
+    <updated>2026-12-07T06:51:30.819Z</updated>
   </entry>
   <entry>
     <author>
@@ -165,8 +180,8 @@
     </author>
     <category term="web-develop" scheme="https://junka.net/tech/categories/web-develop/"/>
     <category term="JavaScript" scheme="https://junka.net/tech/tags/JavaScript/"/>
-    <category term="tags" scheme="https://junka.net/tech/tags/tags/"/>
     <category term="Hexo" scheme="https://junka.net/tech/tags/Hexo/"/>
+    <category term="tags" scheme="https://junka.net/tech/tags/tags/"/>
     <id>https://junka.net/tech/2024/04/250/</id>
     <link href="https://junka.net/tech/2024/04/250/"/>
     <published>2024-04-24T14:28:45.000Z</published>
@@ -339,30 +354,6 @@
 <pre class="language-c" data-language="c"><code]]>
     </summary>
     <title>NSStringをdoubleにキャストする方法</title>
-    <updated>2024-04-17T06:54:32.000Z</updated>
-  </entry>
-  <entry>
-    <author>
-      <name>Junka</name>
-    </author>
-    <category term="メモ" scheme="https://junka.net/tech/categories/%E3%83%A1%E3%83%A2/"/>
-    <category term="sm-app" scheme="https://junka.net/tech/categories/sm-app/"/>
-    <category term="iOS" scheme="https://junka.net/tech/categories/sm-app/iOS/"/>
-    <category term="Xcode" scheme="https://junka.net/tech/tags/Xcode/"/>
-    <category term="iOS" scheme="https://junka.net/tech/tags/iOS/"/>
-    <category term="UIView" scheme="https://junka.net/tech/tags/UIView/"/>
-    <category term="カスタム" scheme="https://junka.net/tech/tags/%E3%82%AB%E3%82%B9%E3%82%BF%E3%83%A0/"/>
-    <category term="クラス" scheme="https://junka.net/tech/tags/%E3%82%AF%E3%83%A9%E3%82%B9/"/>
-    <category term="処理" scheme="https://junka.net/tech/tags/%E5%87%A6%E7%90%86/"/>
-    <category term="初期" scheme="https://junka.net/tech/tags/%E5%88%9D%E6%9C%9F/"/>
-    <id>https://junka.net/tech/2014/02/202/</id>
-    <link href="https://junka.net/tech/2014/02/202/"/>
-    <published>2014-02-25T01:29:48.000Z</published>
-    <summary>
-      <![CDATA[<p>だんだんObjective-CというかXcodeの気持ちがわかってきた順加です。  </p>
-<p>UIViewを親クラスとしたカスタムクラスを作って、storyboardに配置したインスタンスに関連付けました。]]>
-    </summary>
-    <title>カスタムUIViewクラスの初期化処理</title>
     <updated>2024-04-17T06:54:32.000Z</updated>
   </entry>
 </feed>

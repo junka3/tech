@@ -6,9 +6,20 @@
     <description>専門的なことを書くよ</description>
     <language>ja</language>
     <copyright>All rights reserved 2026, Junka</copyright>
-    <lastBuildDate>Mon, 07 Dec 2026 04:18:48 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 06:52:42 GMT</lastBuildDate>
     <generator>Hexo</generator>
     <atom:link href="https://junka.net/tech/rss2.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>【Hexo】テーマ「M」の_config.yml</title>
+      <link>https://junka.net/tech/2026/12/260/</link>
+      <description>Mには、設定項目だけあって、機能が実装されていないところがいくつかあるみたい。</description>
+      <author>Junka</author>
+      <category domain="https://junka.net/tech/categories/web-develop/">web-develop</category>
+      <category domain="https://junka.net/tech/tags/JavaScript/">JavaScript</category>
+      <category domain="https://junka.net/tech/tags/Hexo/">Hexo</category>
+      <category domain="https://junka.net/tech/tags/config/">config</category>
+      <pubDate>Mon, 07 Dec 2026 06:40:04 GMT</pubDate>
+    </item>
     <item>
       <title>【Hexo】カバー画像を設定する【M】</title>
       <link>https://junka.net/tech/2026/12/259/</link>
@@ -124,8 +135,8 @@
       <author>Junka</author>
       <category domain="https://junka.net/tech/categories/web-develop/">web-develop</category>
       <category domain="https://junka.net/tech/tags/JavaScript/">JavaScript</category>
-      <category domain="https://junka.net/tech/tags/tags/">tags</category>
       <category domain="https://junka.net/tech/tags/Hexo/">Hexo</category>
+      <category domain="https://junka.net/tech/tags/tags/">tags</category>
       <pubDate>Wed, 24 Apr 2024 14:28:45 GMT</pubDate>
     </item>
     <item>
@@ -262,26 +273,6 @@
       <category domain="https://junka.net/tech/tags/%E3%82%AD%E3%83%A3%E3%82%B9%E3%83%88/">キャスト</category>
       <category domain="https://junka.net/tech/tags/%E6%96%B9%E6%B3%95/">方法</category>
       <pubDate>Tue, 25 Feb 2014 09:17:42 GMT</pubDate>
-    </item>
-    <item>
-      <title>カスタムUIViewクラスの初期化処理</title>
-      <link>https://junka.net/tech/2014/02/202/</link>
-      <description>
-        <![CDATA[<p>だんだんObjective-CというかXcodeの気持ちがわかってきた順加です。  </p>
-<p>UIViewを親クラスとしたカスタムクラスを作って、storyboardに配置したインスタンスに関連付けました。]]>
-      </description>
-      <author>Junka</author>
-      <category domain="https://junka.net/tech/categories/%E3%83%A1%E3%83%A2/">メモ</category>
-      <category domain="https://junka.net/tech/categories/sm-app/">sm-app</category>
-      <category domain="https://junka.net/tech/categories/sm-app/iOS/">iOS</category>
-      <category domain="https://junka.net/tech/tags/Xcode/">Xcode</category>
-      <category domain="https://junka.net/tech/tags/iOS/">iOS</category>
-      <category domain="https://junka.net/tech/tags/UIView/">UIView</category>
-      <category domain="https://junka.net/tech/tags/%E3%82%AB%E3%82%B9%E3%82%BF%E3%83%A0/">カスタム</category>
-      <category domain="https://junka.net/tech/tags/%E3%82%AF%E3%83%A9%E3%82%B9/">クラス</category>
-      <category domain="https://junka.net/tech/tags/%E5%87%A6%E7%90%86/">処理</category>
-      <category domain="https://junka.net/tech/tags/%E5%88%9D%E6%9C%9F/">初期</category>
-      <pubDate>Tue, 25 Feb 2014 01:29:48 GMT</pubDate>
     </item>
   </channel>
 </rss>
