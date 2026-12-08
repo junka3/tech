@@ -143,11 +143,16 @@ pre{border: 1px solid #303030}
 
     <div class="mdui-divider"></div>
     <footer class="mdui-m-l-2 mdui-m-t-1 mdui-typo mdui-text-color-theme-disabled">
+        
         <p class="mdui-m-b-0">
             other sites..<br>
+            
             - <a href="/" style="opacity:.54">順加の巣</a><br>
+            
             - <a href="/games/" style="opacity:.54">2コン</a><br>
+            
         </p>
+        
         <p class="mdui-m-b-0">
             
             ©
@@ -292,8 +297,8 @@ pre{border: 1px solid #303030}
 <p>そのため、<code>config.root</code> を利用して、画像パスにルートパスが含まれている場合は重複部分を取り除いてから <code>full_url_for()</code> に渡す処理を追加する。</p>
 <h3 id="4-必要に応じて、Front-Matterで個別画像を指定"><a href="#4-必要に応じて、Front-Matterで個別画像を指定" class="headerlink" title="4. 必要に応じて、Front Matterで個別画像を指定"></a>4. 必要に応じて、Front Matterで個別画像を指定</h3><p>記事ごとにOGP画像を指定する場合は、Front Matterに <code>og_image</code> を追加する。</p>
 <pre class="language-markdown" data-language="markdown"><code class="language-markdown"><span class="token front-matter-block"><span class="token punctuation">---</span>
-<span class="token front-matter yaml language-yaml">title: 記事タイトル
-og_image: /images/custom-ogp.png</span>
+<span class="token front-matter yaml language-yaml"><span class="token key atrule">title</span><span class="token punctuation">:</span> 記事タイトル
+<span class="token key atrule">og_image</span><span class="token punctuation">:</span> /images/custom<span class="token punctuation">-</span>ogp.png</span>
 <span class="token punctuation">---</span></span></code></pre>
 
 <p><code>og_image</code> は今回独自に追加する項目であり、テーマの標準機能ではない。</p>
