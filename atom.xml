@@ -180,8 +180,8 @@
     </author>
     <category term="web-develop" scheme="https://junka.net/tech/categories/web-develop/"/>
     <category term="JavaScript" scheme="https://junka.net/tech/tags/JavaScript/"/>
-    <category term="tags" scheme="https://junka.net/tech/tags/tags/"/>
     <category term="Hexo" scheme="https://junka.net/tech/tags/Hexo/"/>
+    <category term="tags" scheme="https://junka.net/tech/tags/tags/"/>
     <id>https://junka.net/tech/2024/04/250/</id>
     <link href="https://junka.net/tech/2024/04/250/"/>
     <published>2024-04-24T14:28:45.000Z</published>
@@ -236,7 +236,6 @@
     </author>
     <category term="cms" scheme="https://junka.net/tech/categories/cms/"/>
     <category term="WordPress" scheme="https://junka.net/tech/categories/cms/WordPress/"/>
-    <category term="CMS" scheme="https://junka.net/tech/categories/CMS/"/>
     <category term="件" scheme="https://junka.net/tech/tags/%E4%BB%B6/"/>
     <category term="アップロード" scheme="https://junka.net/tech/tags/%E3%82%A2%E3%83%83%E3%83%97%E3%83%AD%E3%83%BC%E3%83%89/"/>
     <category term="WordPress" scheme="https://junka.net/tech/tags/WordPress/"/>
@@ -250,7 +249,7 @@
       <![CDATA[<p>当サイトはWordPressのマルチブログで運営しているのだけど、妊娠出産やら子育てやらでサブブログを放置していて、久しぶりに触ってみたら、なんだかサブブログだけ、画像がアップロードできない！]]>
     </summary>
     <title>WordPressのマルチブログで画像がアップロードできなかった件</title>
-    <updated>2024-04-17T06:54:32.000Z</updated>
+    <updated>2026-12-19T10:14:51.581Z</updated>
   </entry>
   <entry>
     <author>
